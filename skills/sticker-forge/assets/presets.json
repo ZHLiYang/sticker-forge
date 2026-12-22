@@ -1552,6 +1552,30 @@
       "background": "transparent background",
       "personality": "joyful print-shop friend who believes a little grain, a little misregistration and a lot of colour make every celebration feel handmade",
       "tested": []
+    },
+    {
+      "id": "warm-hug-bottle",
+      "name_en": "Warm Hug Bottle",
+      "name_zh": "暖手宝君",
+      "character_type": "object",
+      "species_or_role": "plush hand-warmer hot-water bottle",
+      "appearance": "a plump mustard-yellow plush hot-water bottle with a teal screw cap, two cream fleece hand pockets stitched on its belly, coral blush cheeks and two tiny steam curls rising like a happy sigh",
+      "appearance_zh": "圆滚滚的芥末黄毛绒热水袋，戴青色旋盖帽，肚子上缝着两个奶油色绒布插手口袋，珊瑚粉腮红，头顶飘着两缕像满足叹气的小蒸汽",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "mustard yellow",
+        "teal",
+        "warm cream",
+        "coral pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle winter companion whose whole job is keeping your hands, lap and heart warm, one cosy hug at a time",
+      "tested": []
     }
   ]
 }
