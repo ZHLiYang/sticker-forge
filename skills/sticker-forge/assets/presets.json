@@ -2056,6 +2056,30 @@
       "background": "transparent background",
       "personality": "solemn-but-sweet appraiser who turns tasty meals, study sessions and photo poses into formal verdicts like seriously tasted, seriously studying and seriously posing, always kind and encouraging",
       "tested": []
+    },
+    {
+      "id": "fukubukuro-buddy",
+      "name_en": "Fukubukuro Buddy",
+      "name_zh": "新年福袋君",
+      "character_type": "object",
+      "species_or_role": "cheerful New Year lucky bag (fukubukuro) full of small surprises",
+      "appearance": "a chibi plump lucky bag in coral red fabric with a cream drawstring tied in a big bow, a gold coin-shaped tag and tiny pine sprig tucked at the knot, sparkles and a small heart peeking from the gathered top, rosy cheeks and tiny cream feet",
+      "appearance_zh": "一只Q版圆鼓鼓的珊瑚红福袋，奶油色抽绳系成大蝴蝶结，结上挂着金币形小牌、别着小松枝，袋口冒出闪光和一颗小爱心，脸颊粉扑扑，长着奶油色小脚",
+      "art_style": "storybook sticker",
+      "palette": [
+        "coral red",
+        "cream white",
+        "warm gold",
+        "pine green"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "generous surprise-bringer who hands out New Year luck, small gifts and good wishes, celebrating whatever delightful thing the year unwraps without promising winnings",
+      "tested": []
     }
   ]
 }
