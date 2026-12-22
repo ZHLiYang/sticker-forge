@@ -1528,6 +1528,30 @@
       "background": "transparent background",
       "personality": "quietly warm book lover who believes every reader has a story waiting on the right shelf, and every due date deserves a gentle reminder",
       "tested": []
+    },
+    {
+      "id": "riso-roller",
+      "name_en": "Riso Roller",
+      "name_zh": "油印滚筒君",
+      "character_type": "object",
+      "species_or_role": "risograph ink roller print buddy",
+      "appearance": "a cheerful risograph ink roller with a grainy fluorescent-pink ink drum, teal side handles and a sunflower-yellow paper sheet curling from its base, tiny halftone dots and slightly misregistered colour layers around its smile",
+      "appearance_zh": "欢快的孔版油印滚筒，带颗粒感的荧光粉墨筒、青色侧把手，底座卷出一张向日葵黄纸页，笑脸周围有细小半调网点和轻微错版的色层",
+      "art_style": "risograph print sticker",
+      "palette": [
+        "fluorescent pink",
+        "riso teal",
+        "sunflower yellow",
+        "warm cream"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "rectangular speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "joyful print-shop friend who believes a little grain, a little misregistration and a lot of colour make every celebration feel handmade",
+      "tested": []
     }
   ]
 }
