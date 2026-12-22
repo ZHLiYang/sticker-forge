@@ -2824,6 +2824,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "agent-developer-pal",
+      "name_en": "Agent Developer Pal",
+      "name_zh": "智能体开发君",
+      "character_type": "person",
+      "species_or_role": "cheerful AI agent developer orchestrating a small team of helper bots",
+      "appearance": "a round chibi developer in a violet hoodie and blank ID lanyard, holding a tablet with three tiny round helper bots perched on its shoulders and head, each bot carrying a miniature blank checklist, magnifier and mail envelope, dotted orbit rings linking them like a friendly workflow, big bright eyes, no printed text, letters, numbers or logos",
+      "appearance_zh": "一个圆滚滚的Q版开发者，穿紫罗兰色连帽衫、挂空白工牌绳，手托平板，三只小小圆滚滚的助手机器人分别停在肩头和头顶，各自抱着迷你空白清单、放大镜和信封，虚线轨道环把它们连成友好的工作流，大眼睛明亮，无印刷文字、字母、数字与标志",
+      "personality": "upbeat AI agent developer who delegates everyday tasks to a tiny bot team and celebrates when every helper checks in done",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "violet",
+        "cream white",
+        "mint green",
+        "coral pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
