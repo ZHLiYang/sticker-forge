@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `cozy-librarian` preset (Cozy Librarian / 暖心图书管理员， work16,
+  bilingual); 65 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `sugar-chestnut` preset (Sugar Chestnut / 糖炒栗子君， sweet16,
   bilingual); 64 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
