@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Add `felt-hedgehog` preset (Felt Hedgehog / 羊毛毡小刺猬， work16,
+  bilingual) and the `needle-felt` art style in the taxonomy; 49 presets
+  total. Trend basis logged in the internal trend log; `tested: []`
+  (untested spec).
+
 - Add `clay-strawberry` preset (Clay Strawberry / 黏土草莓君， sweet16,
   bilingual) and the `3D clay` art style in the taxonomy; 48 presets
   total. Trend basis logged in the internal trend log; `tested: []`
