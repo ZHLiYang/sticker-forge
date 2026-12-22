@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `incense-artisan-pal` preset (Incense Artisan Pal / 制香香艺师君，
+  work16, bilingual); 132 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `tempura-shrimp-pal` preset (Tempura Shrimp Pal / 天妇罗虾君，
   meme16, bilingual); 131 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
