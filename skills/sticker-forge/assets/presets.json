@@ -3016,6 +3016,30 @@
       "background": "transparent background",
       "personality": "squishy, glossy and affectionate, sent for sweet greetings, thank-yous and soft encouragement that should feel like a squeezable puffy sticker",
       "tested": []
+    },
+    {
+      "id": "typhoon-home-pal",
+      "name_en": "Typhoon Home Pal",
+      "name_zh": "台风宅家平安君",
+      "character_type": "person",
+      "species_or_role": "cheerful ageless chibi stay-home character in a raincoat hugging a house cushion",
+      "appearance": "a small round-cheeked ageless chibi character in a mustard-yellow hooded raincoat and coral rain boots, hugging a tiny cream house-shaped cushion with a teal roof, a soft spiral wind swirl and three rounded raindrops curling safely around them, rosy cheeks and a calm reassuring smile, no printed text, letters, numbers or logos",
+      "appearance_zh": "一个圆脸的无年龄感 Q 版小人，穿芥末黄连帽雨衣与珊瑚色雨靴，抱着一颗奶油色小房子抱枕（青绿色屋顶），身边环绕一圈柔和的螺旋风纹与三滴圆润雨滴，脸颊粉红、笑容安心，无印刷文字、字母、数字与标志",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "mustard yellow",
+        "teal",
+        "coral pink",
+        "cream white"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm and reassuring, sent on stormy stay-home days to check in on family and friends, share day-off news and remind everyone to stay safe indoors",
+      "tested": []
     }
   ]
 }
