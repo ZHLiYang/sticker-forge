@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `doodle-crayon-pal` preset (Doodle Crayon Pal / 手绘涂鸦蜡笔君，
+  sweet16, bilingual); 109 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `tidy-organizer-pal` preset (Tidy Organizer Pal / 整理收纳师小齐，
   work16, bilingual); 108 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
