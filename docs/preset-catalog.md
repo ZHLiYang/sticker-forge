@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-67 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 67 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+68 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 68 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -71,9 +71,10 @@
 | `cozy-librarian` | Cozy Librarian | 暖心图书管理员 | person | work16 | bilingual |
 | `riso-roller` | Riso Roller | 油印滚筒君 | object | festive16 | bilingual |
 | `warm-hug-bottle` | Warm Hug Bottle | 暖手宝君 | object | sweet16 | bilingual |
+| `calm-congee` | Calm Congee | 不烧心小米粥 | food | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 13, 'person': 14, 'object': 12}
-- By expression set: {'daily16': 15, 'meme16': 13, 'work16': 13, 'festive16': 13, 'sweet16': 13}
-- By text language: {'bilingual': 59, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 14, 'person': 14, 'object': 12}
+- By expression set: {'daily16': 15, 'meme16': 14, 'work16': 13, 'festive16': 13, 'sweet16': 13}
+- By text language: {'bilingual': 60, 'zh': 5, 'en': 3}
