@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `whimsy-maxxer` preset (Whimsy Maxxer / 快乐拉满君， meme16,
+  bilingual); 38 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `otter-hug` preset (Hug Otter / 抱抱水獭， sweet16,
   bilingual); 37 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
