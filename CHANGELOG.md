@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `thousand-day-blanket-pal` preset (Thousand-Day Blanket Pal / 小被被君，
+  meme16, bilingual); 111 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `sound-bubble-pal` preset (Sound Bubble Pal / 声音气泡君，
   daily16, bilingual); 110 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
