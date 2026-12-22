@@ -88,9 +88,10 @@
 | `solid-mango-sago` | Solid Mango Sago | 挖着吃杨枝甘露君 | food | daily16 | bilingual |
 | `birding-pal` | Birding Pal | 鸟门观鸟搭子 | person | meme16 | bilingual |
 | `gummy-jelly-buddy` | Gummy Jelly Buddy | 软糖果冻君 | object | sweet16 | bilingual |
+| `big-reply-toast` | Big Reply Toast | 大字回复吐司 | food | work16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 18, 'person': 19, 'object': 19}
-- By expression set: {'daily16': 17, 'meme16': 17, 'work16': 16, 'festive16': 17, 'sweet16': 17}
-- By text language: {'bilingual': 76, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 19, 'person': 19, 'object': 19}
+- By expression set: {'daily16': 17, 'meme16': 17, 'work16': 17, 'festive16': 17, 'sweet16': 17}
+- By text language: {'bilingual': 77, 'zh': 5, 'en': 3}
