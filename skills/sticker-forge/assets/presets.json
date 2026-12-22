@@ -2416,6 +2416,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "nine-grid-sheet-pal",
+      "name_en": "Nine-Grid Sheet Pal",
+      "name_zh": "九宫格贴纸君",
+      "character_type": "object",
+      "species_or_role": "cheerful die-cut sticker sheet with nine mini expression cells",
+      "appearance": "a rounded cream die-cut sticker sheet character with one big smiling face in the centre cell and eight tiny expression icons in the surrounding grid cells (laugh, sleepy Z, heart eyes, thumbs-up, wink, surprised, cool sunglasses, wave), one corner peeling up to show a coral underside, tiny stubby arms giving a thumbs-up, soft drop shadow along the perforated edges",
+      "appearance_zh": "圆角奶油色模切贴纸整版角色，中央格是一张大大的笑脸，周围八格是小小的表情图标（大笑、困倦Z、爱心眼、大拇指、眨眼、惊讶、墨镜酷脸、挥手），一角微微翘起露出珊瑚粉背面，短短小手竖起大拇指，齿孔边缘带柔和投影",
+      "personality": "expressive group-chat mood board who always has the exact reaction ready, one cell for every mood",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "cream white",
+        "coral pink",
+        "sky blue",
+        "sunny yellow"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
