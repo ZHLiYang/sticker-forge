@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `agent-developer-pal` preset (Agent Developer Pal / 智能体开发君，
+  work16, bilingual); 120 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `snow-leopard-pal` preset (Snow Leopard Pal / 雪豹伸爪君，
   daily16, bilingual); 119 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
