@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `yule-log-pal` preset (Yule Log Pal / 圣诞树头蛋糕君，
+  festive16, bilingual); 106 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `odyssey-years-pal` preset (Odyssey Years Pal / 奥德赛时期君，
   meme16, bilingual); 105 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
