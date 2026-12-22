@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-79 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 79 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+80 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 80 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -83,9 +83,10 @@
 | `bouldering-pal` | Bouldering Pal | 抱石搭子 | person | meme16 | bilingual |
 | `crochet-charm` | Crochet Charm | 钩针团子 | object | sweet16 | bilingual |
 | `akeome-postcard` | Akeome Postcard | 新年明信片君 | object | festive16 | bilingual |
+| `solo-company-founder` | Solo Company Founder | 一人公司主理人 | person | work16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 17, 'person': 17, 'object': 17}
-- By expression set: {'daily16': 16, 'meme16': 16, 'sweet16': 16, 'work16': 15, 'festive16': 16}
-- By text language: {'bilingual': 71, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 17, 'person': 18, 'object': 17}
+- By expression set: {'daily16': 16, 'meme16': 16, 'work16': 16, 'festive16': 16, 'sweet16': 16}
+- By text language: {'bilingual': 72, 'zh': 5, 'en': 3}
