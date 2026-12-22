@@ -22,7 +22,7 @@ def run_cli(*args):
 
 class TestLibrary(unittest.TestCase):
     def test_preset_count(self):
-        self.assertEqual(len(PRESETS), 57)
+        self.assertEqual(len(PRESETS), 58)
 
     def test_unique_ids(self):
         ids = [p["id"] for p in PRESETS]
@@ -168,7 +168,7 @@ class TestCLI(unittest.TestCase):
     def test_list(self):
         r = run_cli("--list")
         self.assertEqual(r.returncode, 0)
-        self.assertIn("57 preset(s)", r.stdout)
+        self.assertIn("58 preset(s)", r.stdout)
 
     def test_list_type_filter(self):
         r = run_cli("--list", "--type", "food")
