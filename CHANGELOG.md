@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `toshikoshi-soba-pal` preset (Toshikoshi Soba Pal / 跨年荞麦面君，
+  festive16, bilingual); 118 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `token-pal` preset (Token Pal / 词元君，
   meme16, bilingual); 117 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
