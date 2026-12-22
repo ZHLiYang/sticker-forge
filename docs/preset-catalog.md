@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-53 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 53 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+54 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 54 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -57,9 +57,10 @@
 | `countdown-host` | Countdown Host | 跨年倒数员 | person | festive16 | bilingual |
 | `gentle-pharmacist` | Gentle Pharmacist | 温柔药剂师 | person | work16 | bilingual |
 | `spell-tanghulu` | Spell Tanghulu | 咒语糖葫芦君 | food | sweet16 | bilingual |
+| `pixel-gamepad` | Pixel Gamepad | 像素手柄君 | object | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 26, 'food': 9, 'person': 10, 'object': 8}
-- By expression set: {'daily16': 15, 'meme16': 11, 'work16': 9, 'festive16': 9, 'sweet16': 9}
-- By text language: {'bilingual': 45, 'zh': 5, 'en': 3}
+- By type: {'animal': 26, 'food': 9, 'person': 10, 'object': 9}
+- By expression set: {'daily16': 15, 'meme16': 12, 'work16': 9, 'festive16': 9, 'sweet16': 9}
+- By text language: {'bilingual': 46, 'zh': 5, 'en': 3}
