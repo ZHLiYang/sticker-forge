@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `no-heartburn-pal` preset (No-Heartburn Pal / 不烧心君，
+  daily16, bilingual); 123 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `melting-potato-pal` preset (Melting Potato Pal / 熔化土豆君，
   meme16, bilingual); 122 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
