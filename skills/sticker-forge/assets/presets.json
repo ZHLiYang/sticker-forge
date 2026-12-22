@@ -1288,6 +1288,30 @@
       "background": "transparent background",
       "personality": "quietly determined little fish who tries its best every day, celebrates tiny progress and never gives up after a wobbly start",
       "tested": []
+    },
+    {
+      "id": "lao-ji-buddy",
+      "name_en": "Old Self Buddy",
+      "name_zh": "爱你老己",
+      "character_type": "person",
+      "species_or_role": "cozy young adult treating their own self like an old friend",
+      "appearance": "a cozy chibi young adult with a messy topknot and a heart hairpin, wearing a pomelo-yellow hoodie and sage-green lounge pants, holding a small plate of neatly peeled pomelo segments out toward the viewer with both hands and a soft proud smile",
+      "appearance_zh": "穿柚子黄连帽衫、鼠尾草绿家居裤的Q版年轻人：松松的丸子头别着爱心发夹，双手捧着一小盘剥得整整齐齐的柚子瓣递向画面，带着软乎乎的得意微笑",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "pomelo yellow",
+        "warm cream",
+        "sage green",
+        "coral pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle self-care friend who celebrates small treats, forgives rough days and signs off with love-you-old-self warmth",
+      "tested": []
     }
   ]
 }
