@@ -2752,6 +2752,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "token-pal",
+      "name_en": "Token Pal",
+      "name_zh": "词元君",
+      "character_type": "object",
+      "species_or_role": "cheerful word-token buddy made of little language chunks",
+      "appearance": "a round cream token coin character with a segmented teal-and-coral ring like little language chunks clicking together, three tiny blank speech-bubble tabs on its head, small arms holding two blank mini speech bubbles that fit together like puzzle pieces, and a blank mustard tag at its side, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只圆滚滚的奶油色词元币角色，外圈是青绿与珊瑚色分段拼成的语言小块，头顶有三个空白小气泡页签，小手举着两枚能像拼图一样拼合的空白迷你气泡，侧边挂一块空白芥末色标签，无印刷文字、字母、数字与标志",
+      "personality": "bright little language chunk who loves turning one small word into a whole friendly reply and believes every big conversation starts with a single token",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "cream white",
+        "teal",
+        "coral pink",
+        "mustard gold"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
