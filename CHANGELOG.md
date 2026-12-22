@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Add `pixel-gamepad` preset (Pixel Gamepad / 像素手柄君， meme16,
+  bilingual) and the `pixel art` art style in the taxonomy; 54 presets
+  total. Trend basis logged in the internal trend log; `tested: []`
+  (untested spec).
+
 - Add `spell-tanghulu` preset (Spell Tanghulu / 咒语糖葫芦君， sweet16,
   bilingual); 53 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
