@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `morning-bouquet-pal` preset (Morning Bouquet Pal / 早安花束君，
+  daily16, bilingual); 104 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `nine-grid-sheet-pal` preset (Nine-Grid Sheet Pal / 九宫格贴纸君，
   meme16, bilingual); 103 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
