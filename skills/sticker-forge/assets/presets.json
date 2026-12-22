@@ -1744,6 +1744,30 @@
       "background": "transparent background",
       "personality": "warm hype friend who treats leaving work on time, a good sleep or a caught train as a grand result worth a trophy, and cheers every small steady win",
       "tested": []
+    },
+    {
+      "id": "cocoa-hug-mug",
+      "name_en": "Cocoa Hug Mug",
+      "name_zh": "热可可抱抱杯",
+      "character_type": "food",
+      "species_or_role": "marshmallow-topped hot cocoa mug who offers warm hugs on cold nights",
+      "appearance": "a round pine-green enamel mug of hot cocoa wearing a cream knitted cup sleeve with a tiny heart stitch, a swirl of whipped cream like a soft winter hat, two smiling mini marshmallow buddies bobbing on top, a cinnamon stick tucked like a scarf pin, heart-shaped steam curls and rosy cheeks on the mug",
+      "appearance_zh": "圆乎乎的松绿色搪瓷热可可杯，穿着绣有小爱心的奶油色针织杯套，奶油旋像一顶软软的冬帽，顶上浮着两颗微笑的迷你棉花糖小伙伴，肉桂棒像围巾别针一样别着，热气卷成爱心形，杯身上有红扑扑的脸颊",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "cocoa brown",
+        "marshmallow cream",
+        "pine green",
+        "cinnamon gold"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle winter comforter who warms cold hands and colder moods, shares the last marshmallow and turns quiet evenings into small celebrations",
+      "tested": []
     }
   ]
 }
