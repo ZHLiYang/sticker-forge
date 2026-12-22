@@ -2488,6 +2488,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "yule-log-pal",
+      "name_en": "Yule Log Pal",
+      "name_zh": "圣诞树头蛋糕君",
+      "character_type": "food",
+      "species_or_role": "cheerful chocolate yule log cake",
+      "appearance": "a chubby chocolate Swiss-roll log cake with bark-textured ganache, a cut end showing a cream spiral, tiny meringue mushrooms, holly leaves and red berries, a dusting of powdered-sugar snow and a small gold star candle",
+      "appearance_zh": "胖乎乎的巧克力瑞士卷树头蛋糕，甘纳许表面带树皮纹理，切面露出奶油旋涡，点缀小蛋白霜蘑菇、冬青叶与红浆果，撒着糖粉雪，插一支小金星蜡烛",
+      "personality": "cosy Christmas Eve host who brings the centrepiece dessert, wishes everyone a warm holiday and saves the last slice for a friend",
+      "art_style": "storybook sticker",
+      "palette": [
+        "chocolate brown",
+        "cream white",
+        "holly green",
+        "berry red"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
