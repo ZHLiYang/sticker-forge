@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-63 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 63 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+64 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 64 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -67,9 +67,10 @@
 | `puffy-puffer` | Puffy Puffer | 鼓气河豚 | animal | meme16 | bilingual |
 | `shoucuo-maker` | Shoucuo Maker | 手搓匠人 | person | work16 | bilingual |
 | `dongzhi-tangyuan` | Dongzhi Tangyuan | 冬至汤圆 | food | festive16 | bilingual |
+| `sugar-chestnut` | Sugar Chestnut | 糖炒栗子君 | food | sweet16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 12, 'person': 13, 'object': 10}
-- By expression set: {'daily16': 15, 'meme16': 13, 'work16': 12, 'festive16': 12, 'sweet16': 11}
-- By text language: {'bilingual': 55, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 13, 'person': 13, 'object': 10}
+- By expression set: {'daily16': 15, 'meme16': 13, 'work16': 12, 'festive16': 12, 'sweet16': 12}
+- By text language: {'bilingual': 56, 'zh': 5, 'en': 3}
