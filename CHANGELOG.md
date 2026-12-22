@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `snow-leopard-pal` preset (Snow Leopard Pal / 雪豹伸爪君，
+  daily16, bilingual); 119 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `toshikoshi-soba-pal` preset (Toshikoshi Soba Pal / 跨年荞麦面君，
   festive16, bilingual); 118 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
