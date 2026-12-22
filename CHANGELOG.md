@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `advent-calendar-buddy` preset (Advent Calendar Buddy /
+  圣诞倒数日历君， festive16, bilingual); 100 presets total. Trend basis
+  logged in the internal trend log; `tested: []` (untested spec).
+
 - Add `everyday-days-pal` preset (Everyday Days Pal / 纯过日子君，
   daily16, bilingual); 99 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
