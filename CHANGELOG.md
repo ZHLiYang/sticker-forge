@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `otter-hug` preset (Hug Otter / 抱抱水獭， sweet16,
+  bilingual); 37 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `cottage-mushroom` preset (Cottage Mushroom / 田园小蘑菇， sweet16,
   bilingual); 36 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
