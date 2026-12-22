@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `spell-tanghulu` preset (Spell Tanghulu / 咒语糖葫芦君， sweet16,
+  bilingual); 53 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `gentle-pharmacist` preset (Gentle Pharmacist / 温柔药剂师， work16,
   bilingual); 52 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
