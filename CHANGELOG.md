@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `odyssey-years-pal` preset (Odyssey Years Pal / 奥德赛时期君，
+  meme16, bilingual); 105 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `morning-bouquet-pal` preset (Morning Bouquet Pal / 早安花束君，
   daily16, bilingual); 104 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
