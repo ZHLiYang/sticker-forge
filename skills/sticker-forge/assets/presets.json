@@ -1816,6 +1816,30 @@
       "background": "transparent background",
       "personality": "encouraging climbing buddy who celebrates every attempt, reads the route out loud, cheers friends through the crux and always suggests one more try together",
       "tested": []
+    },
+    {
+      "id": "crochet-charm",
+      "name_en": "Crochet Charm",
+      "name_zh": "钩针团子",
+      "character_type": "object",
+      "species_or_role": "handmade crocheted yarn-ball bag charm who stitches small warm wishes for friends one loop at a time",
+      "appearance": "a round cream crocheted yarn-ball charm with visible V-shaped stitches, wearing a tiny sage-green granny-square scarf, peach-pink yarn cheeks, a small gold bag-charm ring and clasp on top, holding a bamboo crochet hook while a loose honey-yellow yarn strand curls into a heart beside it",
+      "appearance_zh": "圆滚滚的奶油色钩针毛线团挂件，身上有清晰的 V 形针脚，围着鼠尾草绿祖母格小围巾，脸颊是蜜桃粉毛线腮红，头顶有金色包包挂环和龙虾扣，手里拿着竹制钩针，一根蜜黄毛线在旁边卷成爱心",
+      "art_style": "crochet amigurumi sticker",
+      "palette": [
+        "warm cream",
+        "sage green",
+        "peach pink",
+        "honey yellow"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle handmade friend who hangs on your bag, cheers you on quietly, celebrates small finished things and believes every loop counts",
+      "tested": []
     }
   ]
 }
