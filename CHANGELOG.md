@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `kagami-mochi-buddy` preset (Kagami Mochi Buddy / 镜饼君， festive16,
+  bilingual); 94 presets total. Trend basis logged in the internal trend
+  log; `tested: []` (untested spec).
+
 - Add `no-pressure-pal` preset (No-Pressure Pal / 不吃压力君， meme16,
   bilingual); 93 presets total. Trend basis logged in the internal trend
   log; `tested: []` (untested spec).
