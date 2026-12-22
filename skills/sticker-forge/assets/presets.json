@@ -1000,6 +1000,30 @@
       "background": "transparent background",
       "personality": "gentle, considerate and quietly cheerful, sends warm caring messages and shares snacks with friends",
       "tested": []
+    },
+    {
+      "id": "beginner-adult",
+      "name_en": "Beginner Adult",
+      "name_zh": "初级大人",
+      "character_type": "person",
+      "species_or_role": "young adult learning everyday life skills",
+      "appearance": "a cheerful chibi young adult in an oversized denim-blue blazer with sleeves slightly too long, cream sweater underneath, a tiny green sprout hairclip, and a pocket life-skills checklist notebook with a tomato-red bookmark ribbon",
+      "appearance_zh": "元气满满的Q版年轻人，穿着袖子略长的宽松牛仔蓝西装外套，内搭奶油色毛衣，别着小小绿芽发夹，口袋里揣着系番茄红书签带的生活技能清单小本子",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "denim blue",
+        "warm cream",
+        "tomato red",
+        "sage green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "capable at work but still learning taxes, bills and hospital queues, laughs at small adulting stumbles and keeps levelling up one checklist at a time",
+      "tested": []
     }
   ]
 }
