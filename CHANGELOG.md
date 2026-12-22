@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `wish-stocking` preset (Wish Stocking / 圣诞愿望袜， festive16,
+  bilingual); 69 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `calm-congee` preset (Calm Congee / 不烧心小米粥， meme16,
   bilingual); 68 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
