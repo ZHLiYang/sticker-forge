@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `speedy-rider` preset (Speedy Rider / 飞奔骑手， work16,
+  bilingual); 46 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `lucky-lamb` preset (Lucky Lamb / 好运小羊， festive16,
   bilingual); 45 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
