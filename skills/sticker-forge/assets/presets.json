@@ -904,6 +904,30 @@
       "background": "transparent background",
       "personality": "warm, sweet and festive, loves sharing holiday treats and greetings",
       "tested": []
+    },
+    {
+      "id": "sunny-teacher",
+      "name_en": "Sunny Teacher",
+      "name_zh": "阳光老师",
+      "character_type": "person",
+      "species_or_role": "cheerful chibi school teacher",
+      "appearance": "a cheerful chibi school teacher with round glasses and a mustard-yellow cardigan, holding a pointer stick and a small red apple, a star hairpin in her bob haircut",
+      "appearance_zh": "戴圆框眼镜、穿芥末黄开衫的阳光小老师，手持教鞭和小红苹果，波波头别着星星发夹",
+      "art_style": "flat vector sticker",
+      "palette": [
+        "mustard yellow",
+        "chalkboard green",
+        "cream",
+        "coral red"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rectangular speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm, encouraging and organised, cheers students and parents on in class chats",
+      "tested": []
     }
   ]
 }
