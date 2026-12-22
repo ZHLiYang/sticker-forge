@@ -47,9 +47,10 @@
 | `cozy-dumpling` | Cozy Dumpling | 暖暖饺子君 | food | sweet16 | bilingual |
 | `retro-cassette` | Retro Cassette | 复古磁带君 | object | meme16 | bilingual |
 | `maple-red-panda` | Maple Red Panda | 枫叶小熊猫 | animal | sweet16 | bilingual |
+| `beginner-adult` | Beginner Adult | 初级大人 | person | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 24, 'food': 6, 'person': 6, 'object': 7}
-- By expression set: {'daily16': 14, 'meme16': 9, 'work16': 6, 'festive16': 7, 'sweet16': 7}
-- By text language: {'bilingual': 35, 'zh': 5, 'en': 3}
+- By type: {'animal': 24, 'food': 6, 'person': 7, 'object': 7}
+- By expression set: {'daily16': 14, 'meme16': 10, 'work16': 6, 'festive16': 7, 'sweet16': 7}
+- By text language: {'bilingual': 36, 'zh': 5, 'en': 3}
