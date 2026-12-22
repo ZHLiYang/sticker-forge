@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `monday-coffee` preset (Monday Coffee / 周一咖啡人， work16,
+  bilingual); 35 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `cozy-snowman` preset (Cozy Snowman / 暖围巾雪人， festive16,
   bilingual); 34 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
