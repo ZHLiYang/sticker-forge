@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `dna-awakening-pal` preset (DNA Awakening Pal / 中式DNA觉醒君，
+  meme16, bilingual); 135 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `omikuji-fortune-pal` preset (Omikuji Fortune Pal / 御神签好运君，
   daily16, bilingual); 134 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
