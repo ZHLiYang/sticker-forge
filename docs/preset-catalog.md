@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-108 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 108 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+115 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 115 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -120,9 +120,10 @@
 
 | `candy-apple-cup-pal` | Candy Apple Cup Pal | 奶油苹果糖君 | food | sweet16 | bilingual |
 | `robot-trainer-pal` | Robot Trainer Pal | 机器人训练师小训 | person | work16 | bilingual |
+| `paper-cut-bunny` | Paper-Cut Bunny | 剪纸小兔君 | animal | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 27, 'person': 29, 'object': 30}
-- By expression set: {'daily16': 22, 'meme16': 23, 'work16': 23, 'festive16': 24, 'sweet16': 22}
-- By text language: {'bilingual': 106, 'zh': 5, 'en': 3}
+- By type: {'animal': 29, 'food': 27, 'person': 29, 'object': 30}
+- By expression set: {'daily16': 23, 'meme16': 23, 'work16': 23, 'festive16': 24, 'sweet16': 22}
+- By text language: {'bilingual': 107, 'zh': 5, 'en': 3}
