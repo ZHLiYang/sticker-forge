@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `burger-cashier-pal` preset (Burger Cashier Pal / 汉堡收银员君，
+  work16, bilingual); 125 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `mince-pie-pal` preset (Mince Pie Pal / 圣诞百果馅饼君，
   festive16, bilingual); 124 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
