@@ -1048,6 +1048,30 @@
       "background": "transparent background",
       "personality": "gentle and lucky, bows politely with New Year greetings and shares good fortune from its little red-envelope satchel",
       "tested": []
+    },
+    {
+      "id": "speedy-rider",
+      "name_en": "Speedy Rider",
+      "name_zh": "飞奔骑手",
+      "character_type": "person",
+      "species_or_role": "food delivery rider",
+      "appearance": "a chibi delivery rider in a coral helmet with a tiny spinning windmill pin, a mint-green windbreaker, and a cream insulated delivery backpack with a smiling dumpling patch, always mid-dash with motion lines",
+      "appearance_zh": "Q版外卖骑手，戴珊瑚色头盔、别着小风车徽章，穿薄荷绿防风外套，背奶油色保温餐箱包（带微笑饺子贴布），总在飞奔、带速度线",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "coral red",
+        "mint green",
+        "cream",
+        "navy blue"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "cheerful and dependable, races to deliver every order warm and on time and waves thanks with a big grin",
+      "tested": []
     }
   ]
 }
