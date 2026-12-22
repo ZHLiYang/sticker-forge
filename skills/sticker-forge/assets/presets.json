@@ -2296,6 +2296,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "reply-waiting-pal",
+      "name_en": "Reply-Waiting Pal",
+      "name_zh": "等回复君",
+      "character_type": "person",
+      "species_or_role": "affectionate young adult waiting for a loved one's reply",
+      "appearance": "a chibi young adult in a mint hoodie with a tiny sprout hair clip, hugging an oversized cream smartphone with a glowing heart notification, cheek pressed to the screen, a peach scarf trailing behind, rosy cheeks and hopeful sparkling eyes",
+      "appearance_zh": "穿薄荷绿卫衣、别着小芽发夹的Q版年轻人，抱着一台超大奶油色手机，屏幕上亮着爱心通知，脸颊贴着屏幕，身后拖着桃粉围巾，脸颊粉粉、眼睛亮晶晶满是期待",
+      "personality": "openly affectionate chatter who says miss-you and hug-me feelings out loud and replies the second a message lands",
+      "art_style": "soft chibi",
+      "palette": [
+        "mint green",
+        "peach pink",
+        "cream white",
+        "warm brown"
+      ],
+      "line_style": "smooth rounded",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
