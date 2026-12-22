@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `poinsettia-pal` preset (Poinsettia Pal / 一品红君，
+  festive16, bilingual); 112 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `thousand-day-blanket-pal` preset (Thousand-Day Blanket Pal / 小被被君，
   meme16, bilingual); 111 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
