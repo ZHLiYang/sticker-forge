@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `nine-grid-sheet-pal` preset (Nine-Grid Sheet Pal / 九宫格贴纸君，
+  meme16, bilingual); 103 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `medical-escort-pal` preset (Medical Escort Pal / 陪诊师小暖，
   work16, bilingual); 102 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
