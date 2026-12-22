@@ -2872,6 +2872,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "melting-potato-pal",
+      "name_en": "Melting Potato Pal",
+      "name_zh": "熔化土豆君",
+      "character_type": "food",
+      "species_or_role": "round potato buddy with over-the-top reaction faces for text-light meme replies",
+      "appearance": "a round golden-brown potato with speckled skin, a tiny green sprout on top and stubby arms, its soft bottom melting into a glossy puddle, huge exaggerated reaction face with wide eyes and an open wailing mouth, rosy cheeks, no printed text, letters, numbers or logos",
+      "appearance_zh": "一颗圆滚滚的金棕色土豆，表皮带小斑点，头顶一株嫩绿小芽，两只小短手，柔软的底部熔化成一摊亮晶晶的水洼，脸上是夸张的大反应表情——瞪圆的眼睛和张开大喊的嘴，脸颊粉红，无印刷文字、字母、数字与标志",
+      "personality": "dramatic little potato who melts, wails and celebrates at maximum volume so friends never need words, then bounces back cheerful for the next reply",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "golden brown",
+        "cream white",
+        "sprout green",
+        "coral pink"
+      ],
+      "line_style": "bold clean outlines with simple expressive line work",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
