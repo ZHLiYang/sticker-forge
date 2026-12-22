@@ -1408,6 +1408,30 @@
       "background": "transparent background",
       "personality": "sparkly celebration-bringer who flutters in with congratulations, birthday wishes and good-luck sparkles for every party and milestone",
       "tested": []
+    },
+    {
+      "id": "puffy-puffer",
+      "name_en": "Puffy Puffer",
+      "name_zh": "鼓气河豚",
+      "character_type": "animal",
+      "species_or_role": "pufferfish who inflates with feelings",
+      "appearance": "a round mint-teal pufferfish with a cream belly, tiny coral star spots and soft rounded spines, a navy sailor collar with a coral neckerchief, little fins pressed to its cheeks as it puffs up round with emotion, a trail of tiny bubbles",
+      "appearance_zh": "圆滚滚的薄荷青河豚：奶油色肚皮、珊瑚色小星星斑点、软软的圆刺，系着海军蓝水手领与珊瑚色领巾，小鱼鳍贴在脸颊边，情绪一来就鼓成一颗圆球，身后拖着一串小泡泡",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "mint teal",
+        "cream white",
+        "coral pink",
+        "navy blue"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "expressive little puffer whose whole body inflates or deflates with every mood, turning big feelings into round, harmless comedy for everyday replies",
+      "tested": []
     }
   ]
 }
