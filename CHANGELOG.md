@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `cozy-pear-soup` preset (Cozy Pear Soup / 小吊梨汤君， sweet16,
+  bilingual); 70 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `wish-stocking` preset (Wish Stocking / 圣诞愿望袜， festive16,
   bilingual); 69 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
