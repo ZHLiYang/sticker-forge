@@ -2224,6 +2224,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "strawberry-yogurt-mochi",
+      "name_en": "Strawberry Yogurt Mochi",
+      "name_zh": "草莓酸奶糯米糍君",
+      "character_type": "food",
+      "species_or_role": "cheerful halved strawberry yogurt rice-cake mochi showing its cross-section",
+      "appearance": "a plump halved white rice-cake mochi character with a soft chewy skin, its cut face showing a clean red whole-strawberry circle ringed by tangy white yogurt cream, a tiny green strawberry leaf tilted like a hairpin, powdery rice-flour dusting on its cheeks, stubby arms holding a small wooden pick, bright proud smile",
+      "appearance_zh": "胖乎乎的半切白色糯米糍，软糯外皮切面露出整颗草莓的红色圆心，外圈是酸奶油，头顶斜别一片小草莓叶像发卡，脸颊沾着糯米粉，双手举着小木签，笑得明亮又自豪",
+      "personality": "fresh and encouraging friend who believes a small sweet treat, shared at the right moment, can brighten an ordinary winter day",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "mochi white",
+        "strawberry red",
+        "yogurt cream",
+        "leaf green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
