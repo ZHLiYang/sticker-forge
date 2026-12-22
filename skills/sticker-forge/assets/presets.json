@@ -1096,6 +1096,30 @@
       "background": "transparent background",
       "personality": "warm and hospitable, always bubbling with joy and inviting everyone to gather round the table together",
       "tested": []
+    },
+    {
+      "id": "clay-strawberry",
+      "name_en": "Clay Strawberry",
+      "name_zh": "黏土草莓君",
+      "character_type": "food",
+      "species_or_role": "strawberry",
+      "appearance": "a plump glossy clay strawberry character with tiny cream seed freckles, a leafy green cap tilted like a beret, a small white strawberry-flower hairpin, stubby arms and rosy cheeks, soft matte 3D clay surface with gentle studio-light sheen",
+      "appearance_zh": "圆润的亮面黏土草莓君，奶油色小籽雀斑，绿叶帽斜戴像贝雷帽，别一朵白色草莓花发夹，小短手臂配红晕脸颊，柔和哑光 3D 黏土质感带棚拍光泽",
+      "art_style": "3D clay sticker",
+      "palette": [
+        "strawberry red",
+        "leaf green",
+        "cream white",
+        "blush pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "sweet and sunny, always ready with a kind word, a hug and a little burst of berry-bright encouragement",
+      "tested": []
     }
   ]
 }
