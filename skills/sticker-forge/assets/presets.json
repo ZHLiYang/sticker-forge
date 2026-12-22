@@ -880,6 +880,30 @@
       "background": "transparent background",
       "personality": "earnestly joyful and playfully over-the-top, turns ordinary moments into tiny celebrations",
       "tested": []
+    },
+    {
+      "id": "gingerbread-pal",
+      "name_en": "Gingerbread Pal",
+      "name_zh": "姜饼小伙伴",
+      "character_type": "food",
+      "species_or_role": "gingerbread cookie character",
+      "appearance": "a round-bellied gingerbread cookie character with white icing freckles and trim, three gumdrop buttons, a candy-cane striped scarf and a tiny pine-green bow tie, waving one stubby arm",
+      "appearance_zh": "圆肚子姜饼小人，白色糖霜雀斑和描边，三颗软糖纽扣，围着拐杖糖条纹围巾，系松绿色小领结，挥着一只小短手",
+      "art_style": "storybook sticker",
+      "palette": [
+        "ginger brown",
+        "icing white",
+        "cranberry red",
+        "pine green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm, sweet and festive, loves sharing holiday treats and greetings",
+      "tested": []
     }
   ]
 }
