@@ -2392,6 +2392,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "medical-escort-pal",
+      "name_en": "Medical Escort Pal",
+      "name_zh": "陪诊师小暖",
+      "character_type": "person",
+      "species_or_role": "warm professional medical escort who accompanies patients through hospital visits, registration, queues and pharmacy pickup",
+      "appearance": "a kind young medical escort with a neat low bun and a small sunflower hair clip, wearing a soft teal vest over a cream sweater with a blank ID badge on a lanyard, one hand gently holding a folder of clipped medical documents, the other giving a reassuring thumbs-up, a tote bag with a water bottle and spare mask at her side, calm encouraging smile",
+      "appearance_zh": "扎着整齐低发髻、别着小向日葵发卡的年轻陪诊师，穿奶油色毛衣外搭柔和青绿马甲，挂着空白工牌，一手稳稳抱着夹好的就医资料夹，另一手竖起令人安心的大拇指，身侧帆布包里露出水杯和备用口罩，笑容平静又鼓励人",
+      "personality": "patient and organised companion who turns a confusing hospital day into a clear step-by-step plan and keeps family updated along the way",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "soft teal",
+        "cream white",
+        "sunflower yellow",
+        "warm coral"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
