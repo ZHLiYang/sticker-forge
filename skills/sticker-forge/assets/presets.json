@@ -1144,6 +1144,30 @@
       "background": "transparent background",
       "personality": "gentle and diligent, a soft-spoken office buddy who keeps every to-do noted and cheers coworkers on quietly",
       "tested": []
+    },
+    {
+      "id": "hang-bao-rammer",
+      "name_en": "Hang-Bao Rammer",
+      "name_zh": "夯爆小夯锤",
+      "character_type": "object",
+      "species_or_role": "earth-rammer mascot of top-tier praise",
+      "appearance": "a chubby round stone earth-rammer with a short wooden handle tuft on top like a topknot, tiny arms raised in a victory pose, a gold number-one medal on its belly, little flame-orange starbursts popping around it and rosy cheeks, celebrating anything next-level",
+      "appearance_zh": "圆滚滚的石夯小夯锤，头顶短木柄像个小发髻，两只小手高举庆祝，肚子上挂一枚金色第一名奖牌，身边冒着火焰橙小星爆，脸颊红扑扑，专夸一切夯爆了的好东西",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "flame orange",
+        "medal gold",
+        "warm cream",
+        "teal green"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "an unstoppable hype buddy who rates everything top-tier and cheers friends on at full volume",
+      "tested": []
     }
   ]
 }
