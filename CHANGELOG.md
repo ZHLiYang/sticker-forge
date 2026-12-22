@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Add `holo-butterfly` preset (Holo Butterfly / 镭射蝴蝶君，
+  festive16, bilingual) and the `holographic chrome` art style in the
+  taxonomy; 60 presets total. Trend basis logged in the internal trend
+  log; `tested: []` (untested spec).
+
 - Add `brave-firefighter` preset (Brave Firefighter / 勇敢消防员，
   work16, bilingual); 59 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
