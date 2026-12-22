@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-98 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 98 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+99 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 99 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -103,9 +103,10 @@
 | `pet-sitter-pal` | Pet Sitter Pal | 上门喂养师 | person | work16 | bilingual |
 | `pocket-journal-pal` | Pocket Journal Pal | 手账本君 | object | daily16 | bilingual |
 | `reply-waiting-pal` | Reply-Waiting Pal | 等回复君 | person | sweet16 | bilingual |
+| `everyday-days-pal` | Everyday Days Pal | 纯过日子君 | person | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 23, 'person': 24, 'object': 23}
-- By expression set: {'daily16': 19, 'meme16': 19, 'work16': 19, 'festive16': 21, 'sweet16': 20}
-- By text language: {'bilingual': 90, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 23, 'person': 25, 'object': 23}
+- By expression set: {'daily16': 20, 'meme16': 19, 'work16': 19, 'festive16': 21, 'sweet16': 20}
+- By text language: {'bilingual': 91, 'zh': 5, 'en': 3}
