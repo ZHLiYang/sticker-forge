@@ -736,6 +736,30 @@
       "background": "transparent background",
       "personality": "warm, steady and encouraging",
       "tested": []
+    },
+    {
+      "id": "midnight-ramen",
+      "name_en": "Midnight Ramen",
+      "name_zh": "深夜拉面",
+      "character_type": "food",
+      "species_or_role": "steaming ramen bowl",
+      "appearance": "a round steaming ramen bowl with wavy noodles lifted by chopsticks, a halved soft egg and green onion curls on top, tiny arms holding the chopsticks",
+      "appearance_zh": "圆滚滚的冒热气拉面碗，筷子挑起波浪面条，顶上有对半溏心蛋和葱花卷，小手握着筷子",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "warm cream",
+        "chili red",
+        "egg yolk gold",
+        "spring onion green"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "sleepy, hungry and dramatically satisfied",
+      "tested": []
     }
   ]
 }
