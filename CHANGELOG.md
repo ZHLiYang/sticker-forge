@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `botanical-snail-pal` preset (Botanical Snail Pal / 植物水彩小蜗牛君，
+  sweet16, bilingual); 133 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `incense-artisan-pal` preset (Incense Artisan Pal / 制香香艺师君，
   work16, bilingual); 132 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
