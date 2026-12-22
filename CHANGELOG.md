@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `cozy-dumpling` preset (Cozy Dumpling / 暖暖饺子君， sweet16,
+  bilingual); 41 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `sunny-teacher` preset (Sunny Teacher / 阳光老师， work16,
   bilingual); 40 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
