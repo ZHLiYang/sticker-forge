@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `cozy-snowman` preset (Cozy Snowman / 暖围巾雪人， festive16,
+  bilingual); 34 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `midnight-ramen` preset (Midnight Ramen / 深夜拉面， meme16,
   bilingual); 33 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
