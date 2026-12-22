@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `typhoon-home-pal` preset (Typhoon Home Pal / 台风宅家平安君，
+  daily16, bilingual); 128 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `puffy-vinyl-seal-pal` preset (Puffy Vinyl Seal Pal /
   充气乙烯基小海豹君， sweet16, bilingual); 127 presets total. Trend basis
   logged in the internal trend log; `tested: []` (untested spec).
