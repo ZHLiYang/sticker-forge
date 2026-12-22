@@ -808,6 +808,30 @@
       "background": "transparent background",
       "personality": "sleepy on Monday morning but warm, funny and quietly determined after coffee",
       "tested": []
+    },
+    {
+      "id": "cottage-mushroom",
+      "name_en": "Cottage Mushroom",
+      "name_zh": "田园小蘑菇",
+      "character_type": "object",
+      "species_or_role": "storybook mushroom sprite with a watering can",
+      "appearance": "a tiny cream mushroom sprite with a berry-red spotted cap, moss-green scarf and a miniature watering can, rosy cheeks and leaf-shaped shoes",
+      "appearance_zh": "奶油色小蘑菇精灵，莓果红斑点菌盖、苔绿围巾，提着迷你洒水壶，脸颊粉红，穿叶形小鞋",
+      "art_style": "storybook sticker",
+      "palette": [
+        "cream",
+        "berry red",
+        "moss green",
+        "warm brown"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle, cozy and quietly encouraging, like a garden friend",
+      "tested": []
     }
   ]
 }
