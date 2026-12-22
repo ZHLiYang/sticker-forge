@@ -2632,6 +2632,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "poinsettia-pal",
+      "name_en": "Poinsettia Pal",
+      "name_zh": "一品红君",
+      "character_type": "object",
+      "species_or_role": "cheerful potted poinsettia Christmas flower",
+      "appearance": "a small potted poinsettia character with star-shaped scarlet bracts around tiny golden buds, deep green leaves, rosy cheeks, a cream ceramic pot wrapped with a gold ribbon bow and a blank gift tag, no brand logos",
+      "appearance_zh": "一个小小的一品红盆栽君，星形鲜红苞片围着金色小花苞，深绿色叶子、粉红脸颊，奶油色陶盆系着金色蝴蝶结丝带，挂一张空白礼物小牌，无任何品牌标志",
+      "personality": "warm festive greeter who arrives right on time for Christmas Eve, handing out bright red good wishes and cosy holiday cheer",
+      "art_style": "storybook sticker",
+      "palette": [
+        "scarlet red",
+        "deep green",
+        "cream white",
+        "golden yellow"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
