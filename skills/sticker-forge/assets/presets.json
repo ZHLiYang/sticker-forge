@@ -2536,6 +2536,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "tidy-organizer-pal",
+      "name_en": "Tidy Organizer Pal",
+      "name_zh": "整理收纳师小齐",
+      "character_type": "person",
+      "species_or_role": "cheerful professional home organizer",
+      "appearance": "a bright young home organizer with a neat bob and a measuring-tape hair ribbon, wearing a sage-green apron with labeled pockets, holding a clear storage box of rainbow-folded clothes and a clipboard with a blank room plan",
+      "appearance_zh": "一位明亮利落的年轻整理收纳师，齐肩短发系着卷尺发带，穿鼠尾草绿围裙、口袋贴着空白标签，抱着装有彩虹折叠衣物的透明收纳盒，另一手拿空白户型图夹板",
+      "personality": "calm space-planning pro who turns clutter into labeled calm, cheers seasonal wardrobe swaps and reminds clients that every item deserves a home",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "sage green",
+        "cream white",
+        "rainbow pastel",
+        "warm oak brown"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
