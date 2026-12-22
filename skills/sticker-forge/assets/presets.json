@@ -1312,6 +1312,30 @@
       "background": "transparent background",
       "personality": "gentle self-care friend who celebrates small treats, forgives rough days and signs off with love-you-old-self warmth",
       "tested": []
+    },
+    {
+      "id": "peace-apple",
+      "name_en": "Peace Apple",
+      "name_zh": "平安果君",
+      "character_type": "food",
+      "species_or_role": "Christmas Eve peace apple gift",
+      "appearance": "a glossy round red apple character nestled in a crinkle of clear cellophane tied with a gold ribbon bow at its stem, a single green leaf tilted like a tiny hat, a pale heart-shaped patch on its cheek where the peel stayed light, holding out a small handwritten-style wish card with both stubby arms and a warm hopeful smile",
+      "appearance_zh": "裹在透明玻璃纸里、果柄系着金色蝴蝶结的圆润红苹果：单片绿叶斜戴像小帽子，脸颊有一块浅色爱心形果皮，双手捧着一张小小的心愿卡递向画面，笑得温暖又期待",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "apple red",
+        "leaf green",
+        "ribbon gold",
+        "warm cream"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle well-wisher who turns a small gift into a safe-and-sound blessing for friends, classmates and colleagues on Christmas Eve",
+      "tested": []
     }
   ]
 }
