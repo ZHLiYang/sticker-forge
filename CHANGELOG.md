@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `big-result-buddy` preset (Big Result Buddy / 大结果搭子， work16,
+  bilingual); 74 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `lucky-raffle-wheel` preset (Lucky Raffle Wheel / 幸运转盘君，
   festive16, bilingual); 73 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
