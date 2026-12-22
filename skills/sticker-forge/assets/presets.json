@@ -2800,6 +2800,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "snow-leopard-pal",
+      "name_en": "Snow Leopard Pal",
+      "name_zh": "雪豹伸爪君",
+      "character_type": "animal",
+      "species_or_role": "gentle wide-eyed snow leopard cub reaching one paw toward the viewer",
+      "appearance": "a round fluffy snow leopard cub with pale grey-white fur, soft charcoal rosette spots, a thick ringed tail curled around its feet and one oversized front paw stretched toward the viewer as if tapping through the screen, huge glossy pleading eyes, tiny ice-blue scarf, a few soft snowflakes around its ears, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只圆滚滚毛茸茸的雪豹幼崽，浅灰白毛色带柔和炭灰玫瑰斑纹，粗粗的环纹长尾卷在脚边，一只大大的前爪朝观众伸来像要隔着屏幕轻敲，圆睁着水汪汪的恳求大眼睛，围一条小小冰蓝围巾，耳边飘着几片柔软雪花，无印刷文字、字母、数字与标志",
+      "personality": "shy but persistent snow leopard cub who taps the screen with one paw whenever it wants a friend to come online, play, or simply pay attention",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "snow white",
+        "mist grey",
+        "charcoal",
+        "ice blue"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
