@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `retro-cassette` preset (Retro Cassette / 复古磁带君， meme16,
+  bilingual); 42 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `cozy-dumpling` preset (Cozy Dumpling / 暖暖饺子君， sweet16,
   bilingual); 41 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
