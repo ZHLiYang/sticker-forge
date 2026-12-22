@@ -856,6 +856,30 @@
       "background": "transparent background",
       "personality": "affectionate, soothing and playful, always ready with a hug and a kind word",
       "tested": []
+    },
+    {
+      "id": "whimsy-maxxer",
+      "name_en": "Whimsy Maxxer",
+      "name_zh": "快乐拉满君",
+      "character_type": "person",
+      "species_or_role": "joy-maxxing sticker collector",
+      "appearance": "a cheerful chibi person with rainbow-streaked bob hair, a denim jacket covered in star and heart charms, rhinestone hair clips and a sticker-covered water bottle, arms raised in maximalist joy",
+      "appearance_zh": "快乐的Q版小人，彩虹挑染波波头，牛仔外套挂满星星爱心小挂件，水钻发夹闪闪发亮，抱着贴满贴纸的水杯，双手高举把快乐拉满",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "rainbow coral",
+        "sunny yellow",
+        "sky blue",
+        "hot pink"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "earnestly joyful and playfully over-the-top, turns ordinary moments into tiny celebrations",
+      "tested": []
     }
   ]
 }
