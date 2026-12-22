@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `candy-apple-cup-pal` preset (Candy Apple Cup Pal / 奶油苹果糖君，
+  sweet16, bilingual); 113 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `poinsettia-pal` preset (Poinsettia Pal / 一品红君，
   festive16, bilingual); 112 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
