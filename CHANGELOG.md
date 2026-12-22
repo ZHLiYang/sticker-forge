@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `pickleball-pal` preset (Pickleball Pal / 匹克球搭子， meme16,
+  bilingual); 71 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `cozy-pear-soup` preset (Cozy Pear Soup / 小吊梨汤君， sweet16,
   bilingual); 70 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
