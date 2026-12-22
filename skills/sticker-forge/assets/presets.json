@@ -1264,6 +1264,30 @@
       "background": "transparent background",
       "personality": "upbeat gaming buddy who celebrates every small win like a level-up and invites friends to play one more round",
       "tested": []
+    },
+    {
+      "id": "trying-goldfish",
+      "name_en": "Trying Goldfish",
+      "name_zh": "努力小金鱼",
+      "character_type": "animal",
+      "species_or_role": "round ranchu goldfish doing its best",
+      "appearance": "a round apricot-orange ranchu goldfish with a soft cream head-cap, deadpan half-lidded eyes, a teal knitted scarf, a tiny mint backpack and a trail of three rising bubbles, one small fin raised in a determined wave",
+      "appearance_zh": "圆滚滚的杏橙色兰寿金鱼：奶油色头顶肉瘤、半耷拉的淡定眼睛，围着青绿色针织围巾、背着薄荷绿小书包，身后冒着三颗上升的泡泡，一只小鱼鳍努力挥着",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "apricot orange",
+        "cream white",
+        "teal green",
+        "mint green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "quietly determined little fish who tries its best every day, celebrates tiny progress and never gives up after a wobbly start",
+      "tested": []
     }
   ]
 }
