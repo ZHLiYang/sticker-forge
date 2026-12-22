@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `sound-bubble-pal` preset (Sound Bubble Pal / 声音气泡君，
+  daily16, bilingual); 110 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `doodle-crayon-pal` preset (Doodle Crayon Pal / 手绘涂鸦蜡笔君，
   sweet16, bilingual); 109 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
