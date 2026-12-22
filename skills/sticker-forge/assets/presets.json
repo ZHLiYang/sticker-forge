@@ -2152,6 +2152,30 @@
       "background": "transparent background",
       "personality": "warm scrapbook-style note who turns quick work replies into small handmade kindnesses, cheering teammates on one torn-paper page at a time",
       "tested": []
+    },
+    {
+      "id": "panettone-pal",
+      "name_en": "Panettone Pal",
+      "name_zh": "分享潘娜托尼君",
+      "character_type": "food",
+      "species_or_role": "cheerful panettone loaf sharing festive slices and warm greetings",
+      "appearance": "a chibi domed panettone loaf in a pleated cranberry-red paper mould, golden crust dotted with raisins and candied orange peel, a small pine sprig and gold ribbon bow on top, tiny cream arms offering a warm slice on a plate",
+      "appearance_zh": "一只Q版圆顶潘娜托尼面包，装在褶皱的蔓越莓红纸模里，金黄表皮点缀葡萄干与糖渍橙皮，头顶别着小松枝和金色蝴蝶结，奶油色小手端着一盘温暖的切片分享",
+      "art_style": "storybook sticker",
+      "palette": [
+        "golden crust brown",
+        "cranberry red",
+        "cream white",
+        "pine green"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "generous holiday loaf who believes every good greeting tastes better shared, slicing warm festive wishes for family and friends",
+      "tested": []
     }
   ]
 }
