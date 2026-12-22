@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `sugar-chestnut` preset (Sugar Chestnut / 糖炒栗子君， sweet16,
+  bilingual); 64 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `dongzhi-tangyuan` preset (Dongzhi Tangyuan / 冬至汤圆， festive16,
   bilingual); 63 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
