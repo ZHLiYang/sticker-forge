@@ -713,6 +713,29 @@
       "background": "transparent background",
       "personality": "gentle, shy and affectionate",
       "tested": []
+    },
+    {
+      "id": "caring-nurse",
+      "name_en": "Caring Nurse",
+      "name_zh": "暖心护士",
+      "character_type": "person",
+      "species_or_role": "chibi nurse",
+      "appearance": "a chibi adult nurse in teal scrubs with a stethoscope around the neck, holding a clipboard with a small red heart badge",
+      "appearance_zh": "穿青绿色手术服、脖子挂听诊器、手拿写字板别小红心徽章的Q版成年护士",
+      "art_style": "flat vector sticker",
+      "palette": [
+        "teal",
+        "white",
+        "coral red"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm, steady and encouraging",
+      "tested": []
     }
   ]
 }
