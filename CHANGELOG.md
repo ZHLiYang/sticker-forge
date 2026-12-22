@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `gingerbread-pal` preset (Gingerbread Pal / 姜饼小伙伴， festive16,
+  bilingual); 39 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `whimsy-maxxer` preset (Whimsy Maxxer / 快乐拉满君， meme16,
   bilingual); 38 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
