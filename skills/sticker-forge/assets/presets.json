@@ -1456,6 +1456,30 @@
       "background": "transparent background",
       "personality": "proudly hands-on maker who would rather build it slowly by hand than copy a template, celebrating small imperfect things made with care",
       "tested": []
+    },
+    {
+      "id": "dongzhi-tangyuan",
+      "name_en": "Dongzhi Tangyuan",
+      "name_zh": "冬至汤圆",
+      "character_type": "food",
+      "species_or_role": "winter-solstice glutinous rice ball for family reunion",
+      "appearance": "a plump round white tangyuan with rosy cheeks and a tiny black-sesame beauty mark, wearing a festive red knitted scarf, cradling one small red and one small white tangyuan like family, with a soft curl of steam rising like a winter hat",
+      "appearance_zh": "圆滚滚的白色大汤圆，粉色腮红、一点黑芝麻美人痣，围着喜庆红针织围巾，怀里抱着一红一白两颗小汤圆像一家人，头顶一缕蒸汽卷成冬日小帽",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "glutinous white",
+        "festive red",
+        "sesame black",
+        "ginger gold"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm reunion-bringer who believes the longest night is just an excuse to gather everyone around one steaming bowl and wish them a round, complete year",
+      "tested": []
     }
   ]
 }
