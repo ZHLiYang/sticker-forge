@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `solo-company-founder` preset (Solo Company Founder / 一人公司主理人，
+  work16, bilingual); 80 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `akeome-postcard` preset (Akeome Postcard / 新年明信片君， festive16,
   bilingual); 79 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
