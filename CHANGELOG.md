@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `akeome-postcard` preset (Akeome Postcard / 新年明信片君， festive16,
+  bilingual); 79 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `crochet-charm` preset (Crochet Charm / 钩针团子， sweet16,
   bilingual); 78 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
