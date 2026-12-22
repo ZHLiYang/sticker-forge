@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `countdown-host` preset (Countdown Host / 跨年倒数员， festive16,
+  bilingual); 51 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `hang-bao-rammer` preset (Hang-Bao Rammer / 夯爆小夯锤， meme16,
   bilingual); 50 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
