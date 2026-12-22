@@ -2320,6 +2320,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "everyday-days-pal",
+      "name_en": "Everyday Days Pal",
+      "name_zh": "纯过日子君",
+      "character_type": "person",
+      "species_or_role": "content young adult happily running ordinary everyday life",
+      "appearance": "a chibi young adult in a tomato-red cardigan and cream wide-leg pants with a small alarm-clock hair clip, one arm hugging a canvas grocery tote with leafy greens and a baguette peeking out, the other hand holding up a paper shopping list with cheerful checkmarks, a house key on a wrist strap, calm satisfied smile and rosy cheeks",
+      "appearance_zh": "穿番茄红开衫、奶油色阔腿裤的Q版年轻人，别着小闹钟发夹，一只胳膊抱着帆布购物袋，袋口探出绿叶菜和法棍，另一只手举着打满对勾的纸质购物清单，手腕上挂着家门钥匙，神情踏实满足、脸颊粉粉",
+      "personality": "steady everyday-life keeper who celebrates clocking off on time, a full grocery bag, a tidy list and a good night's sleep over chasing a fancy life",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "tomato red",
+        "cream white",
+        "leaf green",
+        "warm mustard"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
