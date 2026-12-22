@@ -1480,6 +1480,30 @@
       "background": "transparent background",
       "personality": "warm reunion-bringer who believes the longest night is just an excuse to gather everyone around one steaming bowl and wish them a round, complete year",
       "tested": []
+    },
+    {
+      "id": "sugar-chestnut",
+      "name_en": "Sugar Chestnut",
+      "name_zh": "糖炒栗子君",
+      "character_type": "food",
+      "species_or_role": "sugar-roasted chestnut street snack",
+      "appearance": "a plump sugar-roasted chestnut with a glossy mahogany shell cracked open in a zigzag to show its golden kernel face, wearing its spiky green-brown burr husk like a winter bonnet, with a caramel-glaze heart on its cheek and tiny hands warming around a paper cone of mini chestnuts",
+      "appearance_zh": "圆滚滚的糖炒栗子，油亮的深棕色外壳锯齿状裂开、露出里面的金黄果肉小脸，头戴毛刺刺的青棕色栗蓬冬帽，脸颊上有一颗焦糖爱心，小手捧着一纸筒迷你栗子取暖",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "chestnut brown",
+        "golden kernel",
+        "caramel amber",
+        "warm cream"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm-hearted winter snack who believes happiness is a paper bag of hot chestnuts shared on a cold street, one sweet crack at a time",
+      "tested": []
     }
   ]
 }
