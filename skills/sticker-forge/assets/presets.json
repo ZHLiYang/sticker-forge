@@ -2080,6 +2080,30 @@
       "background": "transparent background",
       "personality": "generous surprise-bringer who hands out New Year luck, small gifts and good wishes, celebrating whatever delightful thing the year unwraps without promising winnings",
       "tested": []
+    },
+    {
+      "id": "meringue-roll-buddy",
+      "name_en": "Meringue Roll Buddy",
+      "name_zh": "脆脆蛋白霜卷君",
+      "character_type": "food",
+      "species_or_role": "cheerful pistachio meringue roll cake with a crackly shell and soft cream spiral",
+      "appearance": "a chibi Swiss-roll slice of crisp ivory meringue with fine crackle lines, a pistachio-green cream spiral at the cut face, tiny raspberry and pistachio-crumb sprinkles on top like a hairpin, rosy cheeks and tiny cream feet, holding a small golden fork",
+      "appearance_zh": "一只Q版蛋白霜卷切片，象牙白脆壳带着细细裂纹，切面是开心果绿奶油漩涡，顶上别着小覆盆子和开心果碎发卡，脸颊粉扑扑，长着奶油色小脚，抱着一把小金叉",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "ivory white",
+        "pistachio green",
+        "raspberry pink",
+        "warm gold"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "crisp outside and soft inside, a gentle dessert friend who shares sweet small moments and cozy afternoon-tea encouragement",
+      "tested": []
     }
   ]
 }
