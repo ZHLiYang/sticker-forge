@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `tempura-shrimp-pal` preset (Tempura Shrimp Pal / 天妇罗虾君，
+  meme16, bilingual); 131 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `eggnog-pal` preset (Eggnog Pal / 蛋奶酒君，
   festive16, bilingual); 130 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
