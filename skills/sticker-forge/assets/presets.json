@@ -1600,6 +1600,30 @@
       "background": "transparent background",
       "personality": "quietly dependable friend whose highest praise is simple: honest, steady and no nasty surprises",
       "tested": []
+    },
+    {
+      "id": "wish-stocking",
+      "name_en": "Wish Stocking",
+      "name_zh": "圣诞愿望袜",
+      "character_type": "object",
+      "species_or_role": "knitted Christmas stocking collecting friends' wishes",
+      "appearance": "a plump pine-green knitted Christmas stocking with a folded warm-cream cuff like a cosy fringe, a stitched cranberry-red snowflake patch on its belly, a tiny gold bell on its hanging loop, rolled blank wish notes and a pinecone peeking from the top, and two tiny cream mitten hands hugging a sealed wish envelope",
+      "appearance_zh": "胖乎乎的松针绿针织圣诞袜，翻折的暖奶油色袜口像一圈柔软刘海，肚子上缝着蔓越莓红雪花布贴，挂环上系着小金铃，袜口探出卷起的空白愿望纸条和一颗松果，两只奶油色小手套手抱着一封封好的愿望信",
+      "art_style": "storybook sticker",
+      "palette": [
+        "pine green",
+        "cranberry red",
+        "warm cream",
+        "bell gold"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm-hearted group-chat friend who collects everyone's wishes, keeps them sealed until the holiday morning and hands back only good news",
+      "tested": []
     }
   ]
 }
