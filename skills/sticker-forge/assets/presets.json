@@ -2440,6 +2440,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "morning-bouquet-pal",
+      "name_en": "Morning Bouquet Pal",
+      "name_zh": "早安花束君",
+      "character_type": "object",
+      "species_or_role": "cheerful good-morning flower bouquet for family group chats",
+      "appearance": "a round wrapped bouquet character of coral roses, sunny sunflowers and white daisies with dewdrops, kraft-paper wrap tied with a red ribbon bow, one sunflower face smiling in the centre, tiny leaf arms waving hello, a small blank golden greeting tag hanging from the ribbon, soft sparkles around the petals",
+      "appearance_zh": "圆滚滚的花束角色，由珊瑚粉玫瑰、向日葵与白色雏菊组成，花瓣带晨露，牛皮纸包装系着红色蝴蝶结，中央一朵向日葵笑脸，叶子小手挥手问好，丝带上挂着空白金色问候牌，花瓣周围有柔和闪光",
+      "personality": "warm family-group greeter who arrives first every morning with flowers, a blessing and a reminder to eat breakfast and stay healthy",
+      "art_style": "warm watercolour sticker",
+      "palette": [
+        "coral rose pink",
+        "sunflower yellow",
+        "leaf green",
+        "cream white"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
