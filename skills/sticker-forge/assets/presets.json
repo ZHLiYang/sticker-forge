@@ -1960,6 +1960,30 @@
       "background": "transparent background",
       "personality": "patient dawn-patrol friend who whispers so as not to disturb the birds, celebrates every first sighting like a festival, keeps a respectful distance from nests and invites everyone to slow down and listen",
       "tested": []
+    },
+    {
+      "id": "gummy-jelly-buddy",
+      "name_en": "Gummy Jelly Buddy",
+      "name_zh": "软糖果冻君",
+      "character_type": "object",
+      "species_or_role": "translucent gummy star jelly who bounces through the day with a squishy hello",
+      "appearance": "a plump translucent strawberry-pink gummy star with glossy inflated jelly volume, a tiny cream heart glowing at its centre, sugar-crystal sparkles dusted on its rounded points, soft white highlight bars across its squishy cheeks, two stubby jelly arms waving and a mint-green gummy bow on its top point",
+      "appearance_zh": "一只胖乎乎的半透明草莓粉软糖星星，果冻质感膨润发亮，中心透出一颗小小的奶油色爱心，圆润的星角上撒着糖霜亮晶晶，高光条落在软乎乎的脸颊上，两只短短的果冻小手挥舞着，头顶星角别着薄荷绿软糖蝴蝶结",
+      "art_style": "gummy jelly sticker",
+      "palette": [
+        "strawberry pink",
+        "mint green",
+        "cream white",
+        "lemon yellow"
+      ],
+      "line_style": "soft glossy outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "bouncy sweet-tooth friend who turns every hello into a squishy hug, wobbles back up after every bump and shares its sparkle with anyone having a flat day",
+      "tested": []
     }
   ]
 }
