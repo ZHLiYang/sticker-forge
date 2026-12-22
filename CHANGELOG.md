@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Add `clay-strawberry` preset (Clay Strawberry / 黏土草莓君， sweet16,
+  bilingual) and the `3D clay` art style in the taxonomy; 48 presets
+  total. Trend basis logged in the internal trend log; `tested: []`
+  (untested spec).
+
 - Add `reunion-hotpot` preset (Reunion Hotpot / 团圆火锅君， daily16,
   bilingual); 47 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
