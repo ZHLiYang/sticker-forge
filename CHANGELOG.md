@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `solid-mango-sago` preset (Solid Mango Sago / 挖着吃杨枝甘露君，
+  daily16, bilingual); 82 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `ice-castle-buddy` preset (Ice Castle Buddy / 冰雕城堡君，
   festive16, bilingual); 81 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
