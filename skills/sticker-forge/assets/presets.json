@@ -2512,6 +2512,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "tinned-sardine-pal",
+      "name_en": "Tinned Sardine Pal",
+      "name_zh": "罐头沙丁鱼君",
+      "character_type": "food",
+      "species_or_role": "cheerful sardine in an open tin",
+      "appearance": "a plump silver-blue sardine popping proudly out of a small open oval tin with its curled lid, a lemon wedge hat, a parsley sprig scarf and a tiny fork flag, glistening olive-oil shine",
+      "appearance_zh": "一条胖乎乎的银蓝沙丁鱼得意地从打开的椭圆小罐头里探出头，卷起的罐盖在旁，戴柠檬片帽子、系欧芹围巾，举一面小叉子旗，身上有橄榄油的光泽",
+      "personality": "budget-friendly desk-lunch hero who shares protein tips, celebrates simple pantry wins and reminds everyone to eat well on busy workdays",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "sardine silver blue",
+        "lemon yellow",
+        "parsley green",
+        "tin coral red"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
