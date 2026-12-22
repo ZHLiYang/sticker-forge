@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `warm-hug-bottle` preset (Warm Hug Bottle / 暖手宝君， sweet16,
+  bilingual); 67 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `riso-roller` preset (Riso Roller / 油印滚筒君， festive16,
   bilingual) and the `risograph print` art style in the taxonomy;
   66 presets total. Trend basis logged in the internal trend log;
