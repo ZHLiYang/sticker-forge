@@ -114,9 +114,10 @@
 | `tinned-sardine-pal` | Tinned Sardine Pal | 罐头沙丁鱼君 | food | work16 | bilingual |
 | `tidy-organizer-pal` | Tidy Organizer Pal | 整理收纳师小齐 | person | work16 | bilingual |
 | `doodle-crayon-pal` | Doodle Crayon Pal | 手绘涂鸦蜡笔君 | object | sweet16 | bilingual |
+| `sound-bubble-pal` | Sound Bubble Pal | 声音气泡君 | object | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 26, 'person': 28, 'object': 27}
-- By expression set: {'daily16': 21, 'meme16': 22, 'work16': 22, 'festive16': 23, 'sweet16': 21}
-- By text language: {'bilingual': 101, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 26, 'person': 28, 'object': 28}
+- By expression set: {'daily16': 22, 'meme16': 22, 'work16': 22, 'festive16': 23, 'sweet16': 21}
+- By text language: {'bilingual': 102, 'zh': 5, 'en': 3}
