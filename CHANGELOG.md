@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `torn-paper-note` preset (Torn Paper Note / 撕纸便利贴君， work16,
+  bilingual); 91 presets total. Trend basis logged in the internal trend
+  log; `tested: []` (untested spec).
+
 - Add `mini-scene-crafter` preset (Mini Scene Crafter / 造景贴纸玩家，
   daily16, bilingual); 90 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
