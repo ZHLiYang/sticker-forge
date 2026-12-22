@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-75 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 75 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+76 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 76 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -79,9 +79,10 @@
 | `lucky-raffle-wheel` | Lucky Raffle Wheel | 幸运转盘君 | object | festive16 | bilingual |
 | `big-result-buddy` | Big Result Buddy | 大结果搭子 | person | work16 | bilingual |
 | `cocoa-hug-mug` | Cocoa Hug Mug | 热可可抱抱杯 | food | sweet16 | bilingual |
+| `thick-matcha-buddy` | Thick Matcha Buddy | 厚抹搭子 | food | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 16, 'person': 16, 'object': 15}
-- By expression set: {'daily16': 15, 'meme16': 15, 'work16': 15, 'festive16': 15, 'sweet16': 15}
-- By text language: {'bilingual': 67, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 17, 'person': 16, 'object': 15}
+- By expression set: {'daily16': 16, 'meme16': 15, 'work16': 15, 'festive16': 15, 'sweet16': 15}
+- By text language: {'bilingual': 68, 'zh': 5, 'en': 3}
