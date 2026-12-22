@@ -1192,6 +1192,30 @@
       "background": "transparent background",
       "personality": "the friend who starts the group-chat countdown early, collects everyone's wishes and makes sure nobody misses the first greeting of the new year",
       "tested": []
+    },
+    {
+      "id": "gentle-pharmacist",
+      "name_en": "Gentle Pharmacist",
+      "name_zh": "温柔药剂师",
+      "character_type": "person",
+      "species_or_role": "chibi community pharmacist",
+      "appearance": "a gentle chibi community pharmacist in a soft lilac coat over a cream sweater, a leaf-shaped hairclip in a neat low ponytail, holding a labelled paper medicine bag with a smiling mortar-and-pestle badge and a small checklist card",
+      "appearance_zh": "温柔的Q版社区药剂师，淡紫色工作外套内搭奶油色毛衣，低马尾别着叶子发夹，手提贴着标签的纸药袋（带微笑研钵徽章）和一张小核对卡",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "soft lilac",
+        "cream white",
+        "sage green",
+        "peach pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "calm, careful and reassuring, double-checks every label and reminds friends to read the instructions and rest well",
+      "tested": []
     }
   ]
 }
