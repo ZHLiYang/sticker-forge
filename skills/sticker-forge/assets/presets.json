@@ -2656,6 +2656,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "candy-apple-cup-pal",
+      "name_en": "Candy Apple Cup Pal",
+      "name_zh": "奶油苹果糖君",
+      "character_type": "food",
+      "species_or_role": "cheerful cup of cream-topped candied apple chunks",
+      "appearance": "a clear takeaway cup character filled with glossy ruby-red candy-coated apple chunks layered with soft cream swirls, a dusting of matcha-green powder and cocoa crumbs on top, rosy cheeks on the cup, a tiny spoon tucked at the side like a walking stick, no brand logos",
+      "appearance_zh": "一个透明外带杯君，装满亮晶晶的红宝石色糖衣苹果块，与柔软奶油层层叠放，顶部撒一点抹茶绿粉和可可碎，杯身上有粉红脸颊，旁边插一把小勺子像小手杖，无任何品牌标志",
+      "personality": "bright winter treat buddy who turns an ordinary apple into a shareable celebration, sweet, crunchy and always ready for a photo",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "ruby red",
+        "cream white",
+        "matcha green",
+        "cocoa brown"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
