@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-50 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 50 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+51 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 51 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -54,9 +54,10 @@
 | `clay-strawberry` | Clay Strawberry | 黏土草莓君 | food | sweet16 | bilingual |
 | `felt-hedgehog` | Felt Hedgehog | 羊毛毡小刺猬 | animal | work16 | bilingual |
 | `hang-bao-rammer` | Hang-Bao Rammer | 夯爆小夯锤 | object | meme16 | bilingual |
+| `countdown-host` | Countdown Host | 跨年倒数员 | person | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 26, 'food': 8, 'person': 8, 'object': 8}
-- By expression set: {'daily16': 15, 'meme16': 11, 'work16': 8, 'festive16': 8, 'sweet16': 8}
-- By text language: {'bilingual': 42, 'zh': 5, 'en': 3}
+- By type: {'animal': 26, 'food': 8, 'person': 9, 'object': 8}
+- By expression set: {'daily16': 15, 'meme16': 11, 'work16': 8, 'festive16': 9, 'sweet16': 8}
+- By text language: {'bilingual': 43, 'zh': 5, 'en': 3}
