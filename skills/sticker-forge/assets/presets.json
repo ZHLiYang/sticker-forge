@@ -1024,6 +1024,30 @@
       "background": "transparent background",
       "personality": "capable at work but still learning taxes, bills and hospital queues, laughs at small adulting stumbles and keeps levelling up one checklist at a time",
       "tested": []
+    },
+    {
+      "id": "lucky-lamb",
+      "name_en": "Lucky Lamb",
+      "name_zh": "好运小羊",
+      "character_type": "animal",
+      "species_or_role": "Year of the Goat lamb",
+      "appearance": "a chibi lamb with a cloud of pale apricot wool, tiny curled golden horns, a jade-green mandarin-orange hairclip, and a small lantern-red envelope satchel with a gold coin clasp",
+      "appearance_zh": "Q版小绵羊，一身浅杏色云朵卷毛，长着小小卷曲的金色羊角，别着翠绿柑橘发夹，背着带金币扣的灯笼红红包小挎包",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "apricot cream",
+        "lantern red",
+        "gold",
+        "jade green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "lantern-shaped speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle and lucky, bows politely with New Year greetings and shares good fortune from its little red-envelope satchel",
+      "tested": []
     }
   ]
 }
