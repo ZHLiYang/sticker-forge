@@ -3064,6 +3064,30 @@
       "background": "transparent background",
       "personality": "loudly enthusiastic praise buddy, sent to hype up a friend's photo, work, meal or performance with maximum-energy approval",
       "tested": []
+    },
+    {
+      "id": "eggnog-pal",
+      "name_en": "Eggnog Pal",
+      "name_zh": "蛋奶酒君",
+      "character_type": "food",
+      "species_or_role": "cheerful glass mug of Christmas eggnog with a nutmeg-dusted foam cap",
+      "appearance": "a round clear glass mug filled with creamy pale-gold eggnog, a swirl of whipped foam dusted with brown nutmeg specks like a tiny winter hat, a cinnamon stick tucked behind one ear, a small holly sprig with two red berries pinned like a brooch, tiny arms raised in a toast, rosy cheeks, no printed text, letters, numbers or logos",
+      "appearance_zh": "一个圆乎乎的透明玻璃杯，装满奶油淡金色的蛋奶酒，顶上奶泡旋撒着棕色肉豆蔻粉像一顶小冬帽，耳后别着一根肉桂棒，胸前别着一小枝带两颗红浆果的冬青，两只小手举起作干杯状，脸颊粉红，无印刷文字、字母、数字与标志",
+      "art_style": "storybook sticker",
+      "palette": [
+        "eggnog cream gold",
+        "cinnamon brown",
+        "holly green",
+        "berry red"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm Christmas Eve host who raises a toast to everyone at the table, saves you the last glass and turns a quiet night in into a small celebration",
+      "tested": []
     }
   ]
 }
