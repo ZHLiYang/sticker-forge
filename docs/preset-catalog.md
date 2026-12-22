@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-100 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 100 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+101 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 101 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -105,9 +105,10 @@
 | `reply-waiting-pal` | Reply-Waiting Pal | 等回复君 | person | sweet16 | bilingual |
 | `everyday-days-pal` | Everyday Days Pal | 纯过日子君 | person | daily16 | bilingual |
 | `advent-calendar-buddy` | Advent Calendar Buddy | 圣诞倒数日历君 | object | festive16 | bilingual |
+| `dubai-crunch-bar` | Dubai Crunch Bar | 迪拜脆脆巧克力君 | food | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 23, 'person': 25, 'object': 24}
-- By expression set: {'daily16': 20, 'meme16': 19, 'work16': 19, 'festive16': 22, 'sweet16': 20}
-- By text language: {'bilingual': 92, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 24, 'person': 25, 'object': 24}
+- By expression set: {'daily16': 20, 'meme16': 20, 'work16': 19, 'festive16': 22, 'sweet16': 20}
+- By text language: {'bilingual': 93, 'zh': 5, 'en': 3}
