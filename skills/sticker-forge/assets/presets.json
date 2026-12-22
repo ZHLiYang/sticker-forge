@@ -2248,6 +2248,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "pet-sitter-pal",
+      "name_en": "Pet Sitter Pal",
+      "name_zh": "上门喂养师",
+      "character_type": "person",
+      "species_or_role": "cheerful drop-in pet sitter who feeds cats and walks dogs at home",
+      "appearance": "a friendly young pet sitter with a high ponytail and paw-print hair clip, wearing a sage-green utility vest with treat pouches, one hand holding a cat food bowl, the other holding a dog leash clipped to a tiny happy corgi, a small orange tabby cat rubbing against one ankle, a phone in the vest pocket showing a paw report card, warm reliable smile",
+      "appearance_zh": "扎高马尾、别着爪印发卡的年轻上门喂养师，穿鼠尾草绿多口袋马甲，一手端猫粮碗，一手牵着开心的小柯基，一只小橘猫蹭着脚踝，马甲口袋里的手机显示爪印反馈卡，笑得温暖又靠谱",
+      "personality": "gentle and dependable friend who sends photo updates so pet parents can travel with total peace of mind",
+      "art_style": "warm watercolour sticker",
+      "palette": [
+        "sage green",
+        "cream white",
+        "tabby orange",
+        "soft brown"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
