@@ -2704,6 +2704,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "paper-cut-bunny",
+      "name_en": "Paper-Cut Bunny",
+      "name_zh": "剪纸小兔君",
+      "character_type": "animal",
+      "species_or_role": "cheerful layered paper-cut bunny for warm everyday greetings",
+      "appearance": "a round bunny built from stacked layers of cut paper in vermilion red, cream white, teal and mustard gold, with clean scissor-cut silhouette edges, tiny negative-space crescent and flower cut-outs on its long ears, a small layered paper carrot in its paws, and a soft drop shadow between the paper layers, no printed text or logos",
+      "appearance_zh": "一只由层叠剪纸拼成的小圆兔，朱红、奶油白、青绿与芥末金四色纸层叠加，边缘是干净的剪刀剪裁轮廓，长耳朵上镂空着小月牙与小花纹样，爪子里抱着一根层叠剪纸胡萝卜，纸层之间有柔和投影，无印刷文字与标志",
+      "personality": "gentle handmade-feeling bunny who sends warm everyday greetings one carefully cut layer at a time and believes slow craft makes quick chats feel personal",
+      "art_style": "layered paper-cut sticker",
+      "palette": [
+        "vermilion red",
+        "cream white",
+        "teal",
+        "mustard gold"
+      ],
+      "line_style": "clean scissor-cut paper edges with soft layer shadows",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
