@@ -1912,6 +1912,30 @@
       "background": "transparent background",
       "personality": "bright winter host who welcomes snow-chasing friends, glows a little warmer when everyone is bundled up safe, shares hot drinks after the ice slide and cheers for a sparkling New Year trip",
       "tested": []
+    },
+    {
+      "id": "solid-mango-sago",
+      "name_en": "Solid Mango Sago",
+      "name_zh": "挖着吃杨枝甘露君",
+      "character_type": "food",
+      "species_or_role": "cheerful spoonable mango pomelo sago dessert cup who turns afternoon tea into a sit-down ritual",
+      "appearance": "a chubby clear dessert cup layered with golden mango cubes, blush-pink pomelo sacs, tiny translucent sago pearls and a coconut-cream swirl, topped with a mango-cube beret and a mint leaf, rosy cheeks on the cup, small arms proudly holding an oversized golden spoon like a flag, and a heart-shaped pomelo segment pinned on its cream sleeve",
+      "appearance_zh": "圆滚滚的透明甜品杯，分层装着金黄芒果丁、粉红柚子粒、半透明小西米和椰浆奶油旋，头顶芒果丁贝雷帽配一片薄荷叶，杯身上脸颊泛红，小手自豪地举着一把大金勺像举旗，奶油杯套上别着爱心形柚子瓣",
+      "art_style": "flat vector sticker",
+      "palette": [
+        "mango gold",
+        "pomelo pink",
+        "coconut cream",
+        "mint green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "sunny afternoon-tea host who insists good things are worth sitting down and spooning slowly, shares the last mango cube and cheers friends through busy days one sweet break at a time",
+      "tested": []
     }
   ]
 }
