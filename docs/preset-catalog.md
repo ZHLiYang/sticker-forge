@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-93 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 93 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+94 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 94 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -98,8 +98,10 @@
 | `panettone-pal` | Panettone Pal | 分享潘娜托尼君 | food | festive16 | bilingual |
 | `no-pressure-pal` | No-Pressure Pal | 不吃压力君 | person | meme16 | bilingual |
 
+| `kagami-mochi-buddy` | Kagami Mochi Buddy | 镜饼君 | food | festive16 | bilingual |
+
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 21, 'person': 22, 'object': 22}
-- By expression set: {'daily16': 18, 'meme16': 19, 'work16': 18, 'festive16': 20, 'sweet16': 18}
-- By text language: {'bilingual': 85, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 22, 'person': 22, 'object': 22}
+- By expression set: {'daily16': 18, 'meme16': 19, 'work16': 18, 'festive16': 21, 'sweet16': 18}
+- By text language: {'bilingual': 86, 'zh': 5, 'en': 3}
