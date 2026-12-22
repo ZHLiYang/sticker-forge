@@ -928,6 +928,30 @@
       "background": "transparent background",
       "personality": "warm, encouraging and organised, cheers students and parents on in class chats",
       "tested": []
+    },
+    {
+      "id": "cozy-dumpling",
+      "name_en": "Cozy Dumpling",
+      "name_zh": "暖暖饺子君",
+      "character_type": "food",
+      "species_or_role": "plump boiled dumpling character",
+      "appearance": "a plump crescent-shaped boiled dumpling character with neat pleated crimped edges like a tiny crown, rosy cheeks, a small chive-green bow on one pleat and wisps of warm steam curling above, hugging a tiny red chili-oil dip bowl",
+      "appearance_zh": "胖乎乎的月牙形水饺君，褶边像小皇冠，脸颊粉红，一只褶子上系韭菜绿小蝴蝶结，头顶冒着暖暖蒸汽，抱着一小碗红油蘸料",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "dough cream",
+        "chive green",
+        "chili red",
+        "soy brown"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm, homey and comforting, sends cozy reunion greetings and winter-solstice wishes",
+      "tested": []
     }
   ]
 }
