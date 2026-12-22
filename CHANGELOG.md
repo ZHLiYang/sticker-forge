@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `big-reply-toast` preset (Big Reply Toast / 大字回复吐司，
+  work16, bilingual); 85 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `gummy-jelly-buddy` preset (Gummy Jelly Buddy / 软糖果冻君，
   sweet16, bilingual); 84 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
