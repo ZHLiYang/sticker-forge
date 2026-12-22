@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `eggnog-pal` preset (Eggnog Pal / 蛋奶酒君，
+  festive16, bilingual); 130 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `hang-bao-pal` preset (Hang Bao Pal / 夯爆了君，
   meme16, bilingual); 129 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
