@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `no-pressure-pal` preset (No-Pressure Pal / 不吃压力君， meme16,
+  bilingual); 93 presets total. Trend basis logged in the internal trend
+  log; `tested: []` (untested spec).
+
 - Add `panettone-pal` preset (Panettone Pal / 分享潘娜托尼君， festive16,
   bilingual); 92 presets total. Trend basis logged in the internal trend
   log; `tested: []` (untested spec).
