@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `tidy-organizer-pal` preset (Tidy Organizer Pal / 整理收纳师小齐，
+  work16, bilingual); 108 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `tinned-sardine-pal` preset (Tinned Sardine Pal / 罐头沙丁鱼君，
   work16, bilingual); 107 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
