@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `midnight-ramen` preset (Midnight Ramen / 深夜拉面， meme16,
+  bilingual); 33 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `caring-nurse` preset (Caring Nurse / 暖心护士， work16,
   bilingual); 32 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
