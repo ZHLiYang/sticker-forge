@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `lucky-lamb` preset (Lucky Lamb / 好运小羊， festive16,
+  bilingual); 45 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `beginner-adult` preset (Beginner Adult / 初级大人， meme16,
   bilingual); 44 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
