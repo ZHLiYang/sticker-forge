@@ -2018,7 +2018,12 @@
       "appearance": "a plump three-tier pine-green Christmas tree with a warm gold star on top, cranberry-red and cream baubles, a soft garland scarf, tiny branch arms holding a small gift, rosy cheeks and two stubby feet in cranberry boots beside a tiny wrapped present",
       "appearance_zh": "一棵胖乎乎的三层松绿色圣诞小松树，头顶暖金色星星，挂着蔓越莓红和奶油色小球，围着柔软的花环围巾，两只树枝小手捧着小礼物，脸颊粉扑扑，两只小脚穿蔓越莓红靴子，脚边放着小小包装礼物",
       "art_style": "storybook sticker",
-      "palette": ["pine green", "cranberry red", "warm gold", "cream white"],
+      "palette": [
+        "pine green",
+        "cranberry red",
+        "warm gold",
+        "cream white"
+      ],
       "line_style": "soft textured outlines",
       "expression_set": "festive16",
       "text_language": "bilingual",
@@ -2026,6 +2031,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "personality": "bright winter host who mixes merry Christmas and happy new year greetings with stay-warm, thank-you and good-night replies so the pack stays useful all winter",
+      "tested": []
+    },
+    {
+      "id": "serious-taster",
+      "name_en": "Serious Taster",
+      "name_zh": "严肃品鉴君",
+      "character_type": "person",
+      "species_or_role": "deadpan young reviewer who solemnly appraises everyday meals and small moments",
+      "appearance": "a chibi young reviewer with neat side-parted hair and round gold glasses, wearing a deep teal cardigan over a cream shirt with a coral bow tie, holding a tiny tasting spoon in one hand and a clipboard with a big check mark in the other, rosy cheeks and a perfectly straight, earnest expression",
+      "appearance_zh": "一位头发整齐侧分、戴圆金边眼镜的Q版年轻品鉴员，穿深青色开衫和奶油色衬衫，系珊瑚红领结，一手举小小品尝勺，一手抱着带大对勾的记录板，脸颊粉扑扑，表情一本正经又真诚",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "deep teal",
+        "coral red",
+        "warm gold",
+        "cream white"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "rectangular speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "solemn-but-sweet appraiser who turns tasty meals, study sessions and photo poses into formal verdicts like seriously tasted, seriously studying and seriously posing, always kind and encouraging",
       "tested": []
     }
   ]
