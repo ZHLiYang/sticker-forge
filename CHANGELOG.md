@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `vintage-badge-lemonade-pal` preset (Vintage Badge Lemonade Pal /
+  复古徽章柠檬水君， sweet16, bilingual); 121 presets total. Trend basis
+  logged in the internal trend log; `tested: []` (untested spec).
+
 - Add `agent-developer-pal` preset (Agent Developer Pal / 智能体开发君，
   work16, bilingual); 120 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
