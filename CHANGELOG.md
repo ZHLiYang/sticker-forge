@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `maple-red-panda` preset (Maple Red Panda / 枫叶小熊猫， sweet16,
+  bilingual); 43 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `retro-cassette` preset (Retro Cassette / 复古磁带君， meme16,
   bilingual); 42 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
