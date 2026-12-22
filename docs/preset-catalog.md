@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-76 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 76 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+77 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 77 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -80,9 +80,10 @@
 | `big-result-buddy` | Big Result Buddy | 大结果搭子 | person | work16 | bilingual |
 | `cocoa-hug-mug` | Cocoa Hug Mug | 热可可抱抱杯 | food | sweet16 | bilingual |
 | `thick-matcha-buddy` | Thick Matcha Buddy | 厚抹搭子 | food | daily16 | bilingual |
+| `bouldering-pal` | Bouldering Pal | 抱石搭子 | person | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 17, 'person': 16, 'object': 15}
-- By expression set: {'daily16': 16, 'meme16': 15, 'work16': 15, 'festive16': 15, 'sweet16': 15}
-- By text language: {'bilingual': 68, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 17, 'person': 17, 'object': 15}
+- By expression set: {'daily16': 16, 'meme16': 16, 'work16': 15, 'festive16': 15, 'sweet16': 15}
+- By text language: {'bilingual': 69, 'zh': 5, 'en': 3}
