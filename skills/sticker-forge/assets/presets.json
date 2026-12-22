@@ -1864,6 +1864,30 @@
       "background": "transparent background",
       "personality": "bright first-greeting friend who remembers everyone at New Year, sends warm wishes early, thanks people for the past year and cheers for a kind fresh start",
       "tested": []
+    },
+    {
+      "id": "solo-company-founder",
+      "name_en": "Solo Company Founder",
+      "name_zh": "一人公司主理人",
+      "character_type": "person",
+      "species_or_role": "cheerful one-person company founder who happily wears every hat with a little AI help",
+      "appearance": "a cheerful chibi young founder in a teal blazer and mustard scarf balancing a tiny stack of role hats (a coral cap, mint headphones and a cream sun visor) on their head, hugging a small laptop with a heart sticker, three tiny floating badges beside them showing a design pen, a chat bubble and a parcel box, rosy cheeks and a proud thumbs-up",
+      "appearance_zh": "开朗的Q版年轻主理人，穿青绿西装外套、系芥末黄围巾，头上叠着一摞小小的角色帽子（珊瑚色棒球帽、薄荷绿耳机和奶油色遮阳帽），抱着一台贴着爱心贴纸的小笔记本电脑，身边浮着三枚小徽章，分别画着设计笔、聊天泡泡和包裹箱，脸颊红扑扑，自豪地竖起大拇指",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "teal",
+        "mustard yellow",
+        "coral pink",
+        "warm cream"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "capable solo founder who designs, replies, packs and ships with a smile, asks AI tools for a hand, rests on purpose and cheers fellow one-person companies on",
+      "tested": []
     }
   ]
 }
