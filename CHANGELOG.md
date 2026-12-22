@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `puffy-puffer` preset (Puffy Puffer / 鼓气河豚， meme16,
+  bilingual); 61 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `holo-butterfly` preset (Holo Butterfly / 镭射蝴蝶君，
   festive16, bilingual) and the `holographic chrome` art style in the
   taxonomy; 60 presets total. Trend basis logged in the internal trend
