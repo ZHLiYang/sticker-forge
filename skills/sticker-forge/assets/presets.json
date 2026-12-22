@@ -2920,6 +2920,30 @@
       "background": "transparent background",
       "personality": "the dependable friend who stays cool under pressure and never lets you down, sent to say this choice is safe, reliable and will not burn you",
       "tested": []
+    },
+    {
+      "id": "mince-pie-pal",
+      "name_en": "Mince Pie Pal",
+      "name_zh": "圣诞百果馅饼君",
+      "character_type": "food",
+      "species_or_role": "cheerful Christmas mince pie with a pistachio and sour-cherry twist, the festive treat left out on Christmas Eve",
+      "appearance": "a round golden-brown pastry mince pie with a crimped fluted edge and a pastry star lid, topped with chopped green pistachios and two glossy sour cherries, tiny stubby arms waving, rosy cheeks and a warm welcoming smile, a dusting of icing-sugar snow and small sparkles around it, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只圆圆的金棕色圣诞百果馅饼，边缘是捏褶波浪纹，饼面盖着星形酥皮，撒着切碎的绿色开心果、点缀两颗亮泽的酸樱桃，两只小短手挥舞着，脸颊粉红、笑容温暖好客，周围飘着糖霜雪粉与小星光，无印刷文字、字母、数字与标志",
+      "art_style": "storybook sticker",
+      "palette": [
+        "golden pastry brown",
+        "pistachio green",
+        "sour cherry red",
+        "cream white"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "the cosy host of the festive table who welcomes everyone in from the cold, sent for Christmas greetings, party invites and warm seasonal thanks",
+      "tested": []
     }
   ]
 }
