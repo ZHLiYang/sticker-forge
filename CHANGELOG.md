@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `pocket-journal-pal` preset (Pocket Journal Pal / 手账本君，
+  daily16, bilingual); 97 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `pet-sitter-pal` preset (Pet Sitter Pal / 上门喂养师， work16,
   bilingual); 96 presets total. Trend basis logged in the internal trend
   log; `tested: []` (untested spec).
