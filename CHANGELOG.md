@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `robot-trainer-pal` preset (Robot Trainer Pal / 机器人训练师小训，
+  work16, bilingual); 114 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `candy-apple-cup-pal` preset (Candy Apple Cup Pal / 奶油苹果糖君，
   sweet16, bilingual); 113 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
