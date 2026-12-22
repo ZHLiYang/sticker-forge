@@ -1,0 +1,18 @@
+# Changelog
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-22
+
+- Initial release: structured sticker-pack design skill （表情包）.
+- 30 character presets (animal / person / food / object), honestly
+  untested (`tested: []`).
+- 5 expression sets × 16 with bilingual bubble text: daily, work,
+  festive, sweet, meme.
+- Deterministic adapter `scripts/build_prompt.py` (--list / --search /
+  --preset / --random --seed / --platform telegram|whatsapp|line /
+  --format text|json) with consistency-anchor prompts.
+- Taxonomy, expressions and platform references (bilingual).
+- AI discoverability from day one: llms.txt, AGENTS.md, README
+  "For AI agents" section.
+- Licenses: MIT (code & skill text) + CC BY 4.0 (preset data).

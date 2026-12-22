@@ -1,0 +1,32 @@
+# Sticker Forge
+
+> Structured Agent Skill for chat sticker pack （表情包） design: one
+> character spec generates a consistent set of 16 expression stickers
+> with bilingual speech-bubble text, sized for Telegram, WhatsApp and
+> LINE. Consistency is kept by a repeated anchor (appearance + art
+> style + palette + line style + white outline + transparent
+> background) in every prompt.
+
+Install: `npx skills add ZHLiYang/sticker-forge`
+Repository: https://github.com/ZHLiYang/sticker-forge
+
+## Key files
+
+- Skill definition: skills/sticker-forge/SKILL.md
+- Parameter taxonomy (bilingual): skills/sticker-forge/references/taxonomy.md
+- Expression sets (daily/work/festive/sweet/meme × 16): skills/sticker-forge/references/expressions.md
+- Platform specs (Telegram 512x512, WhatsApp 512x512 WebP ≤100KB, LINE ≤370x320): skills/sticker-forge/references/platforms.md
+- 30 structured character presets (JSON): skills/sticker-forge/assets/presets.json
+- Deterministic pack builder CLI: scripts/build_prompt.py
+  (--list, --search, --preset ID --platform telegram|whatsapp|line,
+   --random --seed N, --format text|json)
+- Preset catalog: docs/preset-catalog.md
+- FAQ: docs/faq.md
+
+## Use when
+
+A user wants a sticker pack, emoji stickers, 表情包， Telegram stickers,
+WhatsApp stickers, LINE stickers, a mascot with expressions, or prompts
+for a consistent character sticker set. Original characters only; no
+copyrighted characters or real-person likeness. Presets are design
+specs (tested evidence pending community renderings).
