@@ -2344,6 +2344,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "advent-calendar-buddy",
+      "name_en": "Advent Calendar Buddy",
+      "name_zh": "圣诞倒数日历君",
+      "character_type": "object",
+      "species_or_role": "cheerful little advent calendar house counting down to Christmas with a tiny surprise behind each door",
+      "appearance": "a plump house-shaped advent calendar in cranberry red and cream with a pine-green snowy roof and warm gold star chimney topper, a grid of tiny numbered doors on its belly with one door swung open revealing a glowing mini gift, stubby mitten hands holding a small brass key, rosy cheeks, two tiny feet in pine-green boots and a sprig of holly by the roof",
+      "appearance_zh": "一座胖乎乎的房子造型圣诞倒数日历，蔓越莓红配奶油色，松绿色积雪屋顶，烟囱上顶着暖金色星星，肚子上排着带编号的小门，其中一扇敞开露出发光的小礼物，短短的连指手套小手握着小铜钥匙，脸颊粉扑扑，两只小脚穿松绿色靴子，屋檐边别着一枝冬青",
+      "personality": "patient countdown host who turns waiting into a daily little treat, opening one small surprise at a time and cheering friends through the last days before Christmas",
+      "art_style": "storybook sticker",
+      "palette": [
+        "cranberry red",
+        "cream white",
+        "pine green",
+        "warm gold"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
