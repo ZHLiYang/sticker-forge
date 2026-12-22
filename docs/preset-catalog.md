@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-32 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 32 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+33 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 33 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -36,9 +36,10 @@
 | `newyear-lion` | New Year Lion | 新年舞狮 | animal | festive16 | zh |
 | `axolotl-bubble` | Bubble Axolotl | 泡泡六角恐龙 | animal | sweet16 | bilingual |
 | `caring-nurse` | Caring Nurse | 暖心护士 | person | work16 | bilingual |
+| `midnight-ramen` | Midnight Ramen | 深夜拉面 | food | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 22, 'food': 3, 'person': 3, 'object': 4}
-- By expression set: {'daily16': 14, 'meme16': 6, 'work16': 4, 'festive16': 5, 'sweet16': 3}
-- By text language: {'bilingual': 24, 'zh': 5, 'en': 3}
+- By type: {'animal': 22, 'food': 4, 'person': 3, 'object': 4}
+- By expression set: {'daily16': 14, 'meme16': 7, 'work16': 4, 'festive16': 5, 'sweet16': 3}
+- By text language: {'bilingual': 25, 'zh': 5, 'en': 3}
