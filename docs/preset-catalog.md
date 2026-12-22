@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-37 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 37 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+38 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 38 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -41,9 +41,10 @@
 | `monday-coffee` | Monday Coffee | 周一咖啡人 | person | work16 | bilingual |
 | `cottage-mushroom` | Cottage Mushroom | 田园小蘑菇 | object | sweet16 | bilingual |
 | `otter-hug` | Hug Otter | 抱抱水獭 | animal | sweet16 | bilingual |
+| `whimsy-maxxer` | Whimsy Maxxer | 快乐拉满君 | person | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 23, 'food': 4, 'person': 4, 'object': 6}
-- By expression set: {'daily16': 14, 'meme16': 7, 'work16': 5, 'festive16': 6, 'sweet16': 5}
-- By text language: {'bilingual': 29, 'zh': 5, 'en': 3}
+- By type: {'animal': 23, 'food': 4, 'person': 5, 'object': 6}
+- By expression set: {'daily16': 14, 'meme16': 8, 'festive16': 6, 'work16': 5, 'sweet16': 5}
+- By text language: {'bilingual': 30, 'zh': 5, 'en': 3}
