@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-81 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 81 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+82 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 82 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -85,9 +85,10 @@
 | `akeome-postcard` | Akeome Postcard | 新年明信片君 | object | festive16 | bilingual |
 | `solo-company-founder` | Solo Company Founder | 一人公司主理人 | person | work16 | bilingual |
 | `ice-castle-buddy` | Ice Castle Buddy | 冰雕城堡君 | object | festive16 | bilingual |
+| `solid-mango-sago` | Solid Mango Sago | 挖着吃杨枝甘露君 | food | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 17, 'person': 18, 'object': 18}
-- By expression set: {'daily16': 16, 'meme16': 16, 'work16': 16, 'festive16': 17, 'sweet16': 16}
-- By text language: {'bilingual': 73, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 18, 'person': 18, 'object': 18}
+- By expression set: {'daily16': 17, 'meme16': 16, 'work16': 16, 'festive16': 17, 'sweet16': 16}
+- By text language: {'bilingual': 74, 'zh': 5, 'en': 3}
