@@ -1576,6 +1576,30 @@
       "background": "transparent background",
       "personality": "gentle winter companion whose whole job is keeping your hands, lap and heart warm, one cosy hug at a time",
       "tested": []
+    },
+    {
+      "id": "calm-congee",
+      "name_en": "Calm Congee",
+      "name_zh": "不烧心小米粥",
+      "character_type": "food",
+      "species_or_role": "millet congee bowl of quiet reliability",
+      "appearance": "a round celadon bowl of golden millet congee with a glossy congee-skin cap like a calm beret, two red dates as rosy cheeks, a tiny wooden spoon tucked behind one ear and one gentle steam curl shaped like a contented sigh",
+      "appearance_zh": "圆滚滚的青瓷碗盛着金黄小米粥，亮晶晶的粥油皮像一顶安稳的贝雷帽，两颗红枣当腮红，耳后别着一把小木勺，一缕蒸汽弯成满足的叹气",
+      "art_style": "warm watercolour sticker",
+      "palette": [
+        "millet gold",
+        "celadon green",
+        "date red",
+        "warm cream"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "quietly dependable friend whose highest praise is simple: honest, steady and no nasty surprises",
+      "tested": []
     }
   ]
 }
