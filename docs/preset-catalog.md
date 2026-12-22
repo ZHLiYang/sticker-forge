@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-117 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 117 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+118 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 118 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -123,9 +123,10 @@
 | `paper-cut-bunny` | Paper-Cut Bunny | 剪纸小兔君 | animal | daily16 | bilingual |
 | `mandarin-duck-duo` | Mandarin Duck Duo | 鸳鸯双双君 | animal | sweet16 | bilingual |
 | `token-pal` | Token Pal | 词元君 | object | meme16 | bilingual |
+| `toshikoshi-soba-pal` | Toshikoshi Soba Pal | 跨年荞麦面君 | food | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 30, 'food': 27, 'person': 29, 'object': 31}
-- By expression set: {'daily16': 23, 'meme16': 24, 'work16': 23, 'festive16': 24, 'sweet16': 23}
-- By text language: {'bilingual': 109, 'zh': 5, 'en': 3}
+- By type: {'animal': 30, 'food': 28, 'object': 31, 'person': 29}
+- By expression set: {'daily16': 23, 'meme16': 24, 'work16': 23, 'festive16': 25, 'sweet16': 23}
+- By text language: {'bilingual': 110, 'zh': 5, 'en': 3}
