@@ -2968,6 +2968,30 @@
       "background": "transparent background",
       "personality": "the eager counter buddy who begs, orders and serves all at once, sent for lunch invites, takeout orders, shift jokes and please-and-thank-you replies",
       "tested": []
+    },
+    {
+      "id": "two-mode-office-pal",
+      "name_en": "Two-Mode Office Pal",
+      "name_zh": "双面模式上班君",
+      "character_type": "person",
+      "species_or_role": "office worker with two sticker modes, polished and polite for clients, melting and dramatic with close coworkers",
+      "appearance": "a chibi office worker split down the middle, left half in a neat navy blazer with tidy hair giving a polite professional smile and thumbs-up, right half in a rumpled cream hoodie with messy hair, droopy tired eyes and a melting slouch, holding a small blank phone, rosy cheeks, small sparkles on the polished side and tiny sweat drops on the tired side, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位Q版上班族从中间一分为二：左半边穿整洁的藏青色西装外套、头发梳得整齐，带着礼貌专业的微笑竖起大拇指；右半边穿皱巴巴的奶油色连帽衫、头发乱蓬蓬，眼睛耷拉、整个人软塌塌地融化般驼着背，手里拿着一部空白小手机，脸颊粉红，专业一侧飘着小星光、疲惫一侧冒着小汗滴，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "navy blue",
+        "cream white",
+        "coral pink",
+        "soft grey"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "half gentle professional, half cheerfully collapsing, sent to switch between polite client replies and honest coworker venting in the same workday",
+      "tested": []
     }
   ]
 }
