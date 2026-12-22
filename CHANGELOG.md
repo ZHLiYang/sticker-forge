@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `thick-matcha-buddy` preset (Thick Matcha Buddy / 厚抹搭子， daily16,
+  bilingual); 76 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `cocoa-hug-mug` preset (Cocoa Hug Mug / 热可可抱抱杯， sweet16,
   bilingual); 75 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
