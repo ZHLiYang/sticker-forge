@@ -2728,6 +2728,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "mandarin-duck-duo",
+      "name_en": "Mandarin Duck Duo",
+      "name_zh": "鸳鸯双双君",
+      "character_type": "animal",
+      "species_or_role": "sweet mandarin duck couple always appearing as a pair",
+      "appearance": "two round mandarin ducks side by side as one inseparable pair treated as a single character unit, the drake with a chestnut-orange crest, teal-green crown stripe and sail-like orange wing feathers, the hen in soft grey-brown with a white eye-ring, both wearing matching tiny coral scarves tied in one shared knot between them, wings touching to form a small heart shape, no printed text or logos",
+      "appearance_zh": "两只圆滚滚的鸳鸯并排成形影不离的一对，雄鸳鸯有栗橙色羽冠、青绿色头纹与帆形橙色翅羽，雌鸳鸯是柔和的灰褐色带白色眼圈，两只戴着同款珊瑚色小围巾、围巾在中间系成一个共同的结，翅膀相触拼成小爱心，无印刷文字与标志",
+      "personality": "openly affectionate duo who do everything together and send straight-up sweet replies, believing love is best said plainly and often",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "chestnut orange",
+        "teal green",
+        "coral pink",
+        "cream white"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
