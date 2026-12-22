@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-91 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 91 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+92 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 92 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -95,9 +95,10 @@
 | `meringue-roll-buddy` | Meringue Roll Buddy | 脆脆蛋白霜卷君 | food | sweet16 | bilingual |
 | `mini-scene-crafter` | Mini Scene Crafter | 造景贴纸玩家 | person | daily16 | bilingual |
 | `torn-paper-note` | Torn Paper Note | 撕纸便利贴君 | object | work16 | bilingual |
+| `panettone-pal` | Panettone Pal | 分享潘娜托尼君 | food | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 20, 'person': 21, 'object': 22}
-- By expression set: {'daily16': 18, 'meme16': 18, 'work16': 18, 'festive16': 19, 'sweet16': 18}
-- By text language: {'bilingual': 83, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 21, 'person': 21, 'object': 22}
+- By expression set: {'daily16': 18, 'meme16': 18, 'work16': 18, 'festive16': 20, 'sweet16': 18}
+- By text language: {'bilingual': 84, 'zh': 5, 'en': 3}
