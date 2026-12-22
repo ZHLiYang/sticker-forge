@@ -784,6 +784,30 @@
       "background": "transparent background",
       "personality": "cozy, cheerful and always offering a warm hug",
       "tested": []
+    },
+    {
+      "id": "monday-coffee",
+      "name_en": "Monday Coffee",
+      "name_zh": "周一咖啡人",
+      "character_type": "person",
+      "species_or_role": "sleepy office worker with a giant coffee mug",
+      "appearance": "a chibi adult office worker with messy morning hair and half-open eyes, hugging an oversized coffee mug, wearing a soft beige cardigan and a tiny work badge",
+      "appearance_zh": "顶着清晨乱发、半睁着眼的Q版成年上班族，抱着超大咖啡杯，穿米色针织开衫，挂着小小工牌",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "coffee brown",
+        "cream beige",
+        "sage green",
+        "soft peach"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "sleepy on Monday morning but warm, funny and quietly determined after coffee",
+      "tested": []
     }
   ]
 }
