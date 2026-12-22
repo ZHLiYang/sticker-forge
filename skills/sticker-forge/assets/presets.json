@@ -1768,6 +1768,30 @@
       "background": "transparent background",
       "personality": "gentle winter comforter who warms cold hands and colder moods, shares the last marshmallow and turns quiet evenings into small celebrations",
       "tested": []
+    },
+    {
+      "id": "thick-matcha-buddy",
+      "name_en": "Thick Matcha Buddy",
+      "name_zh": "厚抹搭子",
+      "character_type": "food",
+      "species_or_role": "layered thick matcha latte in a clear glass who turns an ordinary afternoon into a small green ritual",
+      "appearance": "a short clear glass of layered thick matcha latte with vivid matcha green on top and milk cream below, a dusting of matcha powder like a soft beret, a tiny bamboo whisk tucked behind one side like a hairpin, a small strawberry-pink heart on the glass sleeve and rosy cheeks",
+      "appearance_zh": "矮矮的透明玻璃杯装着分层厚抹茶拿铁，上层是鲜亮的抹茶绿、下层是奶油白，抹茶粉轻撒像一顶软贝雷帽，小竹茶筅别在一侧像发夹，杯套上有草莓粉小爱心，脸颊红扑扑",
+      "art_style": "flat vector sticker",
+      "palette": [
+        "matcha green",
+        "milk cream",
+        "bamboo tan",
+        "strawberry pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "calm everyday ritual buddy who whisks slowly, savours the green layers and nudges friends to pause, sip and restart the afternoon gently",
+      "tested": []
     }
   ]
 }
