@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `cottage-mushroom` preset (Cottage Mushroom / 田园小蘑菇， sweet16,
+  bilingual); 36 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `monday-coffee` preset (Monday Coffee / 周一咖啡人， work16,
   bilingual); 35 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
