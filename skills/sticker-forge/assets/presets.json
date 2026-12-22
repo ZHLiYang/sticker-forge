@@ -2776,6 +2776,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "toshikoshi-soba-pal",
+      "name_en": "Toshikoshi Soba Pal",
+      "name_zh": "跨年荞麦面君",
+      "character_type": "food",
+      "species_or_role": "cheerful New Year's Eve buckwheat noodle bowl",
+      "appearance": "a round lacquer-red bowl character brimming with long pale buckwheat noodles lifted in a happy swirl by tiny chopstick arms, topped with a golden shrimp tempura curl, pink-and-white kamaboko slice and chopped green scallions, gentle steam curls forming a small heart, a blank cream noren-style tag at its side, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只圆滚滚的朱红漆碗角色，盛满被小筷子手高高挑起打着旋的浅色长荞麦面，顶着金黄炸虾卷、粉白鱼板片与葱花，袅袅热气卷成小爱心，侧边挂一块空白米色暖帘小标签，无印刷文字、字母、数字与标志",
+      "personality": "warm year-crossing noodle bowl who believes long noodles mean a long happy life and every old worry can be left behind before midnight",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "lacquer red",
+        "buckwheat beige",
+        "tempura gold",
+        "scallion green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
