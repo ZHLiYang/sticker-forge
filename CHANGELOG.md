@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `cocoa-hug-mug` preset (Cocoa Hug Mug / 热可可抱抱杯， sweet16,
+  bilingual); 75 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `big-result-buddy` preset (Big Result Buddy / 大结果搭子， work16,
   bilingual); 74 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
