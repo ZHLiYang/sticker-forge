@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `nutcracker-pal` preset (Nutcracker Pal / 胡桃夹子君，
+  festive16, bilingual); 136 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `dna-awakening-pal` preset (DNA Awakening Pal / 中式DNA觉醒君，
   meme16, bilingual); 135 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
