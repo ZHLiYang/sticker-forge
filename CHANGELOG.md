@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `panettone-pal` preset (Panettone Pal / 分享潘娜托尼君， festive16,
+  bilingual); 92 presets total. Trend basis logged in the internal trend
+  log; `tested: []` (untested spec).
+
 - Add `torn-paper-note` preset (Torn Paper Note / 撕纸便利贴君， work16,
   bilingual); 91 presets total. Trend basis logged in the internal trend
   log; `tested: []` (untested spec).
