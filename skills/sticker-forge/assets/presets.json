@@ -2176,6 +2176,30 @@
       "background": "transparent background",
       "personality": "generous holiday loaf who believes every good greeting tastes better shared, slicing warm festive wishes for family and friends",
       "tested": []
+    },
+    {
+      "id": "no-pressure-pal",
+      "name_en": "No-Pressure Pal",
+      "name_zh": "不吃压力君",
+      "character_type": "person",
+      "species_or_role": "unflappable young adult who politely refuses to swallow other people's pressure",
+      "appearance": "a chibi young adult with a neat low ponytail and a mint-green leaf hairpin, wearing a soft teal hoodie and cream trousers, one open palm raised in a friendly stop gesture while the other hand holds a warm cup of tea, a small grey pressure cloud with a tiny fork being politely pushed aside, calm smile and rosy cheeks",
+      "appearance_zh": "一位扎低马尾、别着薄荷绿叶发夹的Q版年轻人，穿柔和青绿色连帽衫和奶油色长裤，一只手掌友好地举起做暂停手势，另一只手端着一杯热茶，身边一朵带小叉子的灰色压力云被礼貌地推开，笑容平静，脸颊粉扑扑",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "soft teal",
+        "mint green",
+        "warm cream",
+        "coral pink"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "calm boundary-keeper who meets rush, awkwardness and drama with a smile and a sip of tea, happily helping friends without swallowing anyone else's pressure",
+      "tested": []
     }
   ]
 }
