@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `bouldering-pal` preset (Bouldering Pal / 抱石搭子， meme16,
+  bilingual); 77 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `thick-matcha-buddy` preset (Thick Matcha Buddy / 厚抹搭子， daily16,
   bilingual); 76 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
