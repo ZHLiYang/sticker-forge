@@ -2368,6 +2368,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "dubai-crunch-bar",
+      "name_en": "Dubai Crunch Bar",
+      "name_zh": "迪拜脆脆巧克力君",
+      "character_type": "food",
+      "species_or_role": "cheerful Dubai-style pistachio kunafa chocolate bar who crunches loudly and shares every bite",
+      "appearance": "a plump chunky milk-chocolate bar with a snapped-open corner revealing bright pistachio-green cream and golden crispy kunafa strands spilling out, a few chopped pistachios and a tiny gold-foil wrapper cape at its base, stubby arms giving a thumbs-up, rosy cheeks, tiny feet in pistachio-green shoes and sparkle crunch marks by the broken corner",
+      "appearance_zh": "一块胖乎乎的牛奶巧克力棒，一角被掰开，露出亮开心果绿的奶油馅和金黄酥脆的库纳法丝，开心果碎点缀其间，底部披着小小的金箔包装纸披风，短短的手臂竖起大拇指，脸颊粉扑扑，小脚穿开心果绿鞋子，掰开处有闪亮的脆脆标记",
+      "personality": "generous crunch enthusiast who turns every snack break into a little celebration, snapping off a piece for friends and reacting to good news with an extra-loud happy crunch",
+      "art_style": "bold flat",
+      "palette": [
+        "milk chocolate brown",
+        "pistachio green",
+        "golden kunafa",
+        "cream white"
+      ],
+      "line_style": "bold clean",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
