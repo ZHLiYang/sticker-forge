@@ -976,6 +976,30 @@
       "background": "transparent background",
       "personality": "nostalgic, upbeat and music-loving, rewinds good moods and shares favourite-song reactions",
       "tested": []
+    },
+    {
+      "id": "maple-red-panda",
+      "name_en": "Maple Red Panda",
+      "name_zh": "枫叶小熊猫",
+      "character_type": "animal",
+      "species_or_role": "red panda",
+      "appearance": "a round rust-orange red panda with a cream face and dark brown ear tips, a long ringed tail curled around its feet like a cushion, a tiny maple-leaf hairpin, and a small acorn satchel for sharing snacks",
+      "appearance_zh": "圆滚滚的锈橙色小熊猫，奶油色脸蛋、深棕色耳尖，长长的环纹尾巴像坐垫一样盘在脚边，别着小小枫叶发夹，背着分享零食的橡果小挎包",
+      "art_style": "warm watercolour sticker",
+      "palette": [
+        "rust orange",
+        "cream",
+        "dark cocoa brown",
+        "maple red"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle, considerate and quietly cheerful, sends warm caring messages and shares snacks with friends",
+      "tested": []
     }
   ]
 }
