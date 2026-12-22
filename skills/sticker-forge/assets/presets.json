@@ -1120,6 +1120,30 @@
       "background": "transparent background",
       "personality": "sweet and sunny, always ready with a kind word, a hug and a little burst of berry-bright encouragement",
       "tested": []
+    },
+    {
+      "id": "felt-hedgehog",
+      "name_en": "Felt Hedgehog",
+      "name_zh": "羊毛毡小刺猬",
+      "character_type": "animal",
+      "species_or_role": "needle-felt hedgehog",
+      "appearance": "a round handmade needle-felt hedgehog with fuzzy chestnut-brown wool quills tipped in cream, a soft apricot face, tiny round brass glasses, a teal felt bow tie and one mustard sticky note tucked into its quills, visible wool fibres and bead eyes with warm studio macro lighting",
+      "appearance_zh": "圆滚滚的手工羊毛毡小刺猬，栗棕色毛毡刺尖带奶油色，杏色小脸，戴圆框黄铜小眼镜和青绿色毛毡领结，刺间别一张芥末黄便利贴，可见羊毛纤维与珠子眼睛，带温暖棚拍微距光",
+      "art_style": "needle-felt sticker",
+      "palette": [
+        "chestnut brown",
+        "apricot cream",
+        "teal green",
+        "mustard yellow"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle and diligent, a soft-spoken office buddy who keeps every to-do noted and cheers coworkers on quietly",
+      "tested": []
     }
   ]
 }
