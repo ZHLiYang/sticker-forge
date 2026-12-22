@@ -2680,6 +2680,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "robot-trainer-pal",
+      "name_en": "Robot Trainer Pal",
+      "name_zh": "机器人训练师小训",
+      "character_type": "person",
+      "species_or_role": "cheerful embodied-AI robot trainer teaching a small humanoid robot",
+      "appearance": "a cheerful young robot trainer in a teal work jacket and motion-capture marker dots on the sleeves, holding a game-style controller in one hand and demonstrating a gentle pick-and-place gesture with the other, beside a small round-headed white humanoid robot copying the same pose with a tiny apple in its gripper, a blank training checklist tag on the jacket, no brand logos",
+      "appearance_zh": "一位开朗的年轻机器人训练师，穿青色工装外套，袖子上有动作捕捉标记点，一手拿游戏手柄式控制器，一手示范轻柔的抓取放置动作，身旁一台圆头白色小人形机器人模仿同样的姿势，夹爪里有一颗小苹果，外套上有空白训练清单牌，无任何品牌标志",
+      "personality": "patient teacher of machines who repeats one small motion a hundred times with a smile, celebrates every successful grasp, and believes robots learn best with encouragement",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "teal",
+        "cream white",
+        "coral orange",
+        "graphite grey"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
