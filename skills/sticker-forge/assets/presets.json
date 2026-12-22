@@ -2608,6 +2608,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "thousand-day-blanket-pal",
+      "name_en": "Thousand-Day Blanket Pal",
+      "name_zh": "小被被君",
+      "character_type": "object",
+      "species_or_role": "cheerful little blanket hanging on by one corner",
+      "appearance": "a small cream-white quilted blanket character draped over a tiny teal awning bar, holding on with one corner like a brave little flag, stitched patch pockets, rosy cheeks, a tiny blank day-counter tag and wind-blown corner ribbons, no brand logos",
+      "appearance_zh": "一个奶白色小棉被君，搭在一条小小的青色遮雨棚横杆上，只用一角紧紧挂住像一面勇敢的小旗子，身上有缝线补丁口袋、粉红脸颊、一张空白的打卡天数小牌和被风吹起的被角飘带，无任何品牌标志",
+      "personality": "quietly resilient buddy who has weathered wind and rain and still hangs on, cheering everyone to keep going one more day with gentle humour",
+      "art_style": "storybook sticker",
+      "palette": [
+        "cream white",
+        "awning teal",
+        "coral pink",
+        "sunny yellow"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
