@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-34 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 34 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+35 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 35 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -38,9 +38,10 @@
 | `caring-nurse` | Caring Nurse | 暖心护士 | person | work16 | bilingual |
 | `midnight-ramen` | Midnight Ramen | 深夜拉面 | food | meme16 | bilingual |
 | `cozy-snowman` | Cozy Snowman | 暖围巾雪人 | object | festive16 | bilingual |
+| `monday-coffee` | Monday Coffee | 周一咖啡人 | person | work16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 22, 'food': 4, 'person': 3, 'object': 5}
-- By expression set: {'daily16': 14, 'meme16': 7, 'work16': 4, 'festive16': 6, 'sweet16': 3}
-- By text language: {'bilingual': 26, 'zh': 5, 'en': 3}
+- By type: {'animal': 22, 'food': 4, 'person': 4, 'object': 5}
+- By expression set: {'daily16': 14, 'meme16': 7, 'work16': 5, 'festive16': 6, 'sweet16': 3}
+- By text language: {'bilingual': 27, 'zh': 5, 'en': 3}
