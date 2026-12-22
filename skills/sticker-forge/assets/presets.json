@@ -1984,6 +1984,30 @@
       "background": "transparent background",
       "personality": "bouncy sweet-tooth friend who turns every hello into a squishy hug, wobbles back up after every bump and shares its sparkle with anyone having a flat day",
       "tested": []
+    },
+    {
+      "id": "big-reply-toast",
+      "name_en": "Big Reply Toast",
+      "name_zh": "大字回复吐司",
+      "character_type": "food",
+      "species_or_role": "cheerful toast slice who answers chats with huge friendly reply words",
+      "appearance": "a plump golden toast slice with a crisp caramel-brown crust, a wide cream centre kept clear like a sign board for one huge reply word, tiny butter-yellow arms holding the word up, rosy cheeks, a small mint leaf hairpin and two stubby feet in coral socks",
+      "appearance_zh": "一片胖乎乎的金黄吐司，焦糖棕色脆边，中间宽阔的奶油色面心像一块小招牌，专门留给一个大大的回复词，两只黄油色小手把大字举起来，脸颊粉扑扑，别着薄荷叶发夹，两只小脚穿着珊瑚色袜子",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "toast gold",
+        "caramel brown",
+        "cream white",
+        "mint green"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rectangular speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm quick-reply friend who makes OK, got it and thank you readable at a glance, answers elders and coworkers gently and never leaves a kind message hanging",
+      "tested": []
     }
   ]
 }
