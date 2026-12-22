@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `calm-congee` preset (Calm Congee / 不烧心小米粥， meme16,
+  bilingual); 68 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `warm-hug-bottle` preset (Warm Hug Bottle / 暖手宝君， sweet16,
   bilingual); 67 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
