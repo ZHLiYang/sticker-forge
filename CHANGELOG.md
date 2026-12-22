@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `tinned-sardine-pal` preset (Tinned Sardine Pal / 罐头沙丁鱼君，
+  work16, bilingual); 107 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `yule-log-pal` preset (Yule Log Pal / 圣诞树头蛋糕君，
   festive16, bilingual); 106 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
