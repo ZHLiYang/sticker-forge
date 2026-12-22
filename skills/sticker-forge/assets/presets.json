@@ -1432,6 +1432,30 @@
       "background": "transparent background",
       "personality": "expressive little puffer whose whole body inflates or deflates with every mood, turning big feelings into round, harmless comedy for everyday replies",
       "tested": []
+    },
+    {
+      "id": "shoucuo-maker",
+      "name_en": "Shoucuo Maker",
+      "name_zh": "手搓匠人",
+      "character_type": "person",
+      "species_or_role": "proud hands-on maker who builds things from scratch",
+      "appearance": "a cheerful young maker in a terracotta canvas apron with big patch pockets, sleeves rolled up, hands proudly rolling a small clay ball between both palms, a wooden pencil tucked behind one ear and a tiny handmade star badge pinned to the apron",
+      "appearance_zh": "开朗的年轻手作匠人：陶土色帆布围裙、大贴袋、袖子挽起，双手自豪地搓着一颗小陶土球，耳后别一支木铅笔，围裙上别着一枚小小手作星星徽章",
+      "art_style": "warm watercolour sticker",
+      "palette": [
+        "terracotta",
+        "warm cream",
+        "sage green",
+        "mustard yellow"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "proudly hands-on maker who would rather build it slowly by hand than copy a template, celebrating small imperfect things made with care",
+      "tested": []
     }
   ]
 }
