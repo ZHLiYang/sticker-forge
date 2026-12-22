@@ -2992,6 +2992,30 @@
       "background": "transparent background",
       "personality": "half gentle professional, half cheerfully collapsing, sent to switch between polite client replies and honest coworker venting in the same workday",
       "tested": []
+    },
+    {
+      "id": "puffy-vinyl-seal-pal",
+      "name_en": "Puffy Vinyl Seal Pal",
+      "name_zh": "充气乙烯基小海豹君",
+      "character_type": "animal",
+      "species_or_role": "glossy inflated vinyl baby seal pup",
+      "appearance": "a round baby seal pup rendered as an inflated glossy vinyl puffy sticker, plump cushioned body with soft specular highlights and subtle seam-like curves, tiny flippers raised in a happy wave, small heart-shaped nose, rosy cheeks, a pastel pink bow on one side of its head and three tiny glossy bubble hearts floating beside it, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只圆滚滚的小海豹，呈充气光泽乙烯基泡泡贴质感：身体饱满柔软、带柔和反光高光与细微的充气接缝弧线，小鳍肢开心地举起挥动，小小的心形鼻子，脸颊粉红，头侧别着一只粉彩蝴蝶结，身边飘着三颗小小的光泽爱心泡泡，无印刷文字、字母、数字与标志",
+      "art_style": "3D puffy vinyl sticker",
+      "palette": [
+        "pearl white",
+        "pastel pink",
+        "baby blue",
+        "soft mint"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "squishy, glossy and affectionate, sent for sweet greetings, thank-yous and soft encouragement that should feel like a squeezable puffy sticker",
+      "tested": []
     }
   ]
 }
