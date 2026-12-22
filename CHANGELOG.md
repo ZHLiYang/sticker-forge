@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `mandarin-duck-duo` preset (Mandarin Duck Duo / 鸳鸯双双君，
+  sweet16, bilingual); 116 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `paper-cut-bunny` preset (Paper-Cut Bunny / 剪纸小兔君，
   daily16, bilingual); 115 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
