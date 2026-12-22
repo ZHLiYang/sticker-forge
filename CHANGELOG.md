@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `two-mode-office-pal` preset (Two-Mode Office Pal / 双面模式上班君，
+  work16, bilingual); 126 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `burger-cashier-pal` preset (Burger Cashier Pal / 汉堡收银员君，
   work16, bilingual); 125 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
