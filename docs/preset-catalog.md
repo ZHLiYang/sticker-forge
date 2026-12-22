@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-56 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 56 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+57 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 57 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -60,9 +60,10 @@
 | `pixel-gamepad` | Pixel Gamepad | 像素手柄君 | object | meme16 | bilingual |
 | `trying-goldfish` | Trying Goldfish | 努力小金鱼 | animal | work16 | bilingual |
 | `lao-ji-buddy` | Old Self Buddy | 爱你老己 | person | sweet16 | bilingual |
+| `peace-apple` | Peace Apple | 平安果君 | food | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 27, 'food': 9, 'person': 11, 'object': 9}
-- By expression set: {'daily16': 15, 'meme16': 12, 'work16': 10, 'festive16': 9, 'sweet16': 10}
-- By text language: {'bilingual': 48, 'zh': 5, 'en': 3}
+- By type: {'animal': 27, 'food': 10, 'person': 11, 'object': 9}
+- By expression set: {'daily16': 15, 'meme16': 12, 'work16': 10, 'festive16': 10, 'sweet16': 10}
+- By text language: {'bilingual': 49, 'zh': 5, 'en': 3}
