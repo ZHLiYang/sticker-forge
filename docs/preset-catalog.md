@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-43 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 43 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+46 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 46 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -49,9 +49,10 @@
 | `maple-red-panda` | Maple Red Panda | 枫叶小熊猫 | animal | sweet16 | bilingual |
 | `beginner-adult` | Beginner Adult | 初级大人 | person | meme16 | bilingual |
 | `lucky-lamb` | Lucky Lamb | 好运小羊 | animal | festive16 | bilingual |
+| `speedy-rider` | Speedy Rider | 飞奔骑手 | person | work16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 25, 'food': 6, 'person': 7, 'object': 7}
-- By expression set: {'daily16': 14, 'meme16': 10, 'work16': 6, 'festive16': 8, 'sweet16': 7}
-- By text language: {'bilingual': 37, 'zh': 5, 'en': 3}
+- By type: {'animal': 25, 'food': 6, 'person': 8, 'object': 7}
+- By expression set: {'daily16': 14, 'meme16': 10, 'work16': 7, 'festive16': 8, 'sweet16': 7}
+- By text language: {'bilingual': 38, 'zh': 5, 'en': 3}
