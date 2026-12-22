@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `beginner-adult` preset (Beginner Adult / 初级大人， meme16,
+  bilingual); 44 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `maple-red-panda` preset (Maple Red Panda / 枫叶小熊猫， sweet16,
   bilingual); 43 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
