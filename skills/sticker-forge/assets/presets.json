@@ -832,6 +832,30 @@
       "background": "transparent background",
       "personality": "gentle, cozy and quietly encouraging, like a garden friend",
       "tested": []
+    },
+    {
+      "id": "otter-hug",
+      "name_en": "Hug Otter",
+      "name_zh": "抱抱水獭",
+      "character_type": "animal",
+      "species_or_role": "river otter with a mint bandana",
+      "appearance": "a chubby chestnut-brown river otter with a cream belly, mint-green bandana, tiny star hairclip and a long curved tail, rosy cheeks and open paws ready for a hug",
+      "appearance_zh": "圆滚滚的栗棕色河獭，奶油色肚皮、薄荷绿头巾和星星小发夹，长尾巴弯弯，脸颊粉红，张开小爪子准备抱抱",
+      "art_style": "warm watercolour sticker",
+      "palette": [
+        "chestnut brown",
+        "cream",
+        "mint green",
+        "peach pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "affectionate, soothing and playful, always ready with a hug and a kind word",
+      "tested": []
     }
   ]
 }
