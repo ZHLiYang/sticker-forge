@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-133 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 133 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+134 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 134 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -139,9 +139,10 @@
 | `tempura-shrimp-pal` | Tempura Shrimp Pal | 天妇罗虾君 | food | meme16 | bilingual |
 | `incense-artisan-pal` | Incense Artisan Pal | 制香香艺师君 | person | work16 | bilingual |
 | `botanical-snail-pal` | Botanical Snail Pal | 植物水彩小蜗牛君 | animal | sweet16 | bilingual |
+| `omikuji-fortune-pal` | Omikuji Fortune Pal | 御神签好运君 | object | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 33, 'food': 34, 'person': 33, 'object': 33}
-- By expression set: {'daily16': 26, 'meme16': 27, 'work16': 27, 'festive16': 27, 'sweet16': 26}
-- By text language: {'bilingual': 125, 'zh': 5, 'en': 3}
+- By type: {'animal': 33, 'food': 34, 'person': 33, 'object': 34}
+- By expression set: {'daily16': 27, 'meme16': 27, 'work16': 27, 'festive16': 27, 'sweet16': 26}
+- By text language: {'bilingual': 126, 'zh': 5, 'en': 3}
