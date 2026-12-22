@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-105 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 105 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+106 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 106 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -110,9 +110,10 @@
 | `nine-grid-sheet-pal` | Nine-Grid Sheet Pal | 九宫格贴纸君 | object | meme16 | bilingual |
 | `morning-bouquet-pal` | Morning Bouquet Pal | 早安花束君 | object | daily16 | bilingual |
 | `odyssey-years-pal` | Odyssey Years Pal | 奥德赛时期君 | person | meme16 | bilingual |
+| `yule-log-pal` | Yule Log Pal | 圣诞树头蛋糕君 | food | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 24, 'person': 27, 'object': 26}
-- By expression set: {'daily16': 21, 'meme16': 22, 'work16': 20, 'festive16': 22, 'sweet16': 20}
-- By text language: {'bilingual': 97, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 25, 'person': 27, 'object': 26}
+- By expression set: {'daily16': 21, 'meme16': 22, 'work16': 20, 'festive16': 23, 'sweet16': 20}
+- By text language: {'bilingual': 98, 'zh': 5, 'en': 3}
