@@ -2848,6 +2848,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "vintage-badge-lemonade-pal",
+      "name_en": "Vintage Badge Lemonade Pal",
+      "name_zh": "复古徽章柠檬水君",
+      "character_type": "food",
+      "species_or_role": "cheerful retro lemonade jar framed like a vintage badge for warm sweet greetings",
+      "appearance": "a round glass jar of golden lemonade with a lemon slice and striped paper straw, centred inside concentric vintage badge rings with 1970s sunset stripes in mustard, terracotta and olive behind it, a blank cream ribbon banner curving under the jar, rosy cheeks and tiny waving arms, no printed text, letters, numbers or logos",
+      "appearance_zh": "一罐圆滚滚的金色柠檬水玻璃罐，插着柠檬片与条纹纸吸管，居中嵌在同心圆复古徽章环里，身后是芥末黄、陶土橙与橄榄绿的七十年代落日条纹，罐子下方垂着一条空白奶油色缎带横幅，脸颊粉红、小手挥舞，无印刷文字、字母、数字与标志",
+      "personality": "sunny nostalgic lemonade buddy who sends warm sweet greetings with a retro badge glow and believes every chat deserves a little golden-hour fizz",
+      "art_style": "vintage badge sticker",
+      "palette": [
+        "mustard yellow",
+        "terracotta orange",
+        "olive green",
+        "cream white"
+      ],
+      "line_style": "bold rounded outlines with concentric badge rings",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
