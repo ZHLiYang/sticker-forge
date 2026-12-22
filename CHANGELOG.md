@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `gummy-jelly-buddy` preset (Gummy Jelly Buddy / 软糖果冻君，
+  sweet16, bilingual); 84 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `birding-pal` preset (Birding Pal / 鸟门观鸟搭子， meme16,
   bilingual); 83 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
