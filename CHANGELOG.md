@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `sunny-teacher` preset (Sunny Teacher / 阳光老师， work16,
+  bilingual); 40 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `gingerbread-pal` preset (Gingerbread Pal / 姜饼小伙伴， festive16,
   bilingual); 39 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
