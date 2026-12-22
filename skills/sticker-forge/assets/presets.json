@@ -1072,6 +1072,30 @@
       "background": "transparent background",
       "personality": "cheerful and dependable, races to deliver every order warm and on time and waves thanks with a big grin",
       "tested": []
+    },
+    {
+      "id": "reunion-hotpot",
+      "name_en": "Reunion Hotpot",
+      "name_zh": "团圆火锅君",
+      "character_type": "food",
+      "species_or_role": "twin-flavour hotpot",
+      "appearance": "a round twin-flavour hotpot character split down the middle, one side bubbling chili-red broth with dried peppers, the other creamy mushroom broth with jade-green herbs, curly steam swirls for hair, tiny ladle arms and rosy cheeks on the warm copper pot body",
+      "appearance_zh": "圆滚滚的鸳鸯火锅君，中间一分为二：一边是冒泡的辣椒红汤配干辣椒，一边是奶油菌菇汤配翡翠绿香草，蒸汽卷成头发，小汤勺手臂，暖铜色锅身带红晕脸颊",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "chili red",
+        "creamy ivory",
+        "jade green",
+        "warm copper"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm and hospitable, always bubbling with joy and inviting everyone to gather round the table together",
+      "tested": []
     }
   ]
 }
