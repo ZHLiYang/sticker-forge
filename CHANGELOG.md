@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `omikuji-fortune-pal` preset (Omikuji Fortune Pal / 御神签好运君，
+  daily16, bilingual); 134 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `botanical-snail-pal` preset (Botanical Snail Pal / 植物水彩小蜗牛君，
   sweet16, bilingual); 133 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
