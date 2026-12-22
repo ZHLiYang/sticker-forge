@@ -690,6 +690,29 @@
       "background": "transparent background",
       "personality": "loud, lucky and festive",
       "tested": []
+    },
+    {
+      "id": "axolotl-bubble",
+      "name_en": "Bubble Axolotl",
+      "name_zh": "泡泡六角恐龙",
+      "character_type": "animal",
+      "species_or_role": "pink axolotl",
+      "appearance": "a smiling pink axolotl with feathery coral-pink external gills, tiny front feet and one clear bubble on its head",
+      "appearance_zh": "微笑的粉色六角恐龙，珊瑚粉羽状外鳃，小小前脚，头顶一颗透明泡泡",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "soft pink",
+        "coral pink",
+        "aqua blue"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "gentle, shy and affectionate",
+      "tested": []
     }
   ]
 }
