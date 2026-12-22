@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `paper-cut-bunny` preset (Paper-Cut Bunny / 剪纸小兔君，
+  daily16, bilingual); 115 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `robot-trainer-pal` preset (Robot Trainer Pal / 机器人训练师小训，
   work16, bilingual); 114 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
