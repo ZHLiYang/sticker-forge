@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `strawberry-yogurt-mochi` preset (Strawberry Yogurt Mochi /
+  草莓酸奶糯米糍君， sweet16, bilingual); 95 presets total. Trend basis logged
+  in the internal trend log; `tested: []` (untested spec).
+
 - Add `kagami-mochi-buddy` preset (Kagami Mochi Buddy / 镜饼君， festive16,
   bilingual); 94 presets total. Trend basis logged in the internal trend
   log; `tested: []` (untested spec).
