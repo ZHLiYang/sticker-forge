@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-130 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 130 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+131 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 131 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -136,9 +136,10 @@
 | `typhoon-home-pal` | Typhoon Home Pal | 台风宅家平安君 | person | daily16 | bilingual |
 | `hang-bao-pal` | Hang Bao Pal | 夯爆了君 | object | meme16 | bilingual |
 | `eggnog-pal` | Eggnog Pal | 蛋奶酒君 | food | festive16 | bilingual |
+| `tempura-shrimp-pal` | Tempura Shrimp Pal | 天妇罗虾君 | food | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 32, 'food': 33, 'person': 32, 'object': 33}
-- By expression set: {'daily16': 26, 'meme16': 26, 'work16': 26, 'festive16': 27, 'sweet16': 25}
-- By text language: {'bilingual': 122, 'zh': 5, 'en': 3}
+- By type: {'animal': 32, 'food': 34, 'person': 32, 'object': 33}
+- By expression set: {'daily16': 26, 'meme16': 27, 'work16': 26, 'festive16': 27, 'sweet16': 25}
+- By text language: {'bilingual': 123, 'zh': 5, 'en': 3}
