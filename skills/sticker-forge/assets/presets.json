@@ -2008,6 +2008,25 @@
       "background": "transparent background",
       "personality": "warm quick-reply friend who makes OK, got it and thank you readable at a glance, answers elders and coworkers gently and never leaves a kind message hanging",
       "tested": []
+    },
+    {
+      "id": "twinkle-pine-buddy",
+      "name_en": "Twinkle Pine Buddy",
+      "name_zh": "闪闪松树君",
+      "character_type": "object",
+      "species_or_role": "cheerful little Christmas pine tree who hosts winter greetings and everyday replies",
+      "appearance": "a plump three-tier pine-green Christmas tree with a warm gold star on top, cranberry-red and cream baubles, a soft garland scarf, tiny branch arms holding a small gift, rosy cheeks and two stubby feet in cranberry boots beside a tiny wrapped present",
+      "appearance_zh": "一棵胖乎乎的三层松绿色圣诞小松树，头顶暖金色星星，挂着蔓越莓红和奶油色小球，围着柔软的花环围巾，两只树枝小手捧着小礼物，脸颊粉扑扑，两只小脚穿蔓越莓红靴子，脚边放着小小包装礼物",
+      "art_style": "storybook sticker",
+      "palette": ["pine green", "cranberry red", "warm gold", "cream white"],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "bright winter host who mixes merry Christmas and happy new year greetings with stay-warm, thank-you and good-night replies so the pack stays useful all winter",
+      "tested": []
     }
   ]
 }
