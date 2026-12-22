@@ -1672,6 +1672,30 @@
       "background": "transparent background",
       "personality": "social doubles partner who rallies friends into one more game, celebrates every dink and turns missed shots into group-chat laughter",
       "tested": []
+    },
+    {
+      "id": "stitch-patch",
+      "name_en": "Stitch Patch",
+      "name_zh": "刺绣徽章君",
+      "character_type": "object",
+      "species_or_role": "round embroidered patch badge who mends small problems one stitch at a time",
+      "appearance": "a round cream embroidered patch badge with a dashed coral stitched border and visible thread texture, a tiny teal sprout stitched on its forehead, holding an oversized silver sewing needle like a friendly lance with a loop of coral thread, mustard-yellow button cheeks and tiny denim-blue stubby feet",
+      "appearance_zh": "圆圆的奶油色刺绣徽章，边缘是珊瑚色虚线针脚、能看到线纹，额头绣着一株小小的青绿色嫩芽，像举着小长枪一样抱着一根超大银色缝衣针，针上穿着一圈珊瑚色线，芥末黄纽扣腮帮子，脚上是牛仔蓝小短脚",
+      "art_style": "embroidered patch sticker",
+      "palette": [
+        "warm cream",
+        "coral pink",
+        "teal",
+        "mustard yellow"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "patient mender who patches up small workday hiccups, celebrates tiny fixes and reminds the group chat that one stitch at a time gets it done",
+      "tested": []
     }
   ]
 }
