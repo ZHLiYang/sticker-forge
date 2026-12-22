@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `twinkle-pine-buddy` preset (Twinkle Pine Buddy / 闪闪松树君，
+  festive16, bilingual); 86 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `big-reply-toast` preset (Big Reply Toast / 大字回复吐司，
   work16, bilingual); 85 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
