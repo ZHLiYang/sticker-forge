@@ -1792,6 +1792,30 @@
       "background": "transparent background",
       "personality": "calm everyday ritual buddy who whisks slowly, savours the green layers and nudges friends to pause, sip and restart the afternoon gently",
       "tested": []
+    },
+    {
+      "id": "bouldering-pal",
+      "name_en": "Bouldering Pal",
+      "name_zh": "抱石搭子",
+      "character_type": "person",
+      "species_or_role": "cheerful indoor bouldering buddy who treats every short climbing problem as a tiny puzzle to retry with friends",
+      "appearance": "a cheerful young climber with a coral headband and chalk-dusted hands, wearing a teal tank top and mustard climbing shoes, a small cream chalk bag with a heart patch at the waist, one hand reaching for a big coral climbing hold shaped like a smiling heart",
+      "appearance_zh": "开朗的年轻攀岩者，戴珊瑚红发带、手上沾着镁粉，穿青绿背心和芥末黄攀岩鞋，腰间挂着带爱心补丁的奶油色粉袋，一只手正伸向一块像微笑爱心的珊瑚红大岩点",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "coral red",
+        "teal",
+        "mustard yellow",
+        "warm cream"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "encouraging climbing buddy who celebrates every attempt, reads the route out loud, cheers friends through the crux and always suggests one more try together",
+      "tested": []
     }
   ]
 }
