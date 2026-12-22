@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-47 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 47 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+48 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 48 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -51,9 +51,10 @@
 | `lucky-lamb` | Lucky Lamb | 好运小羊 | animal | festive16 | bilingual |
 | `speedy-rider` | Speedy Rider | 飞奔骑手 | person | work16 | bilingual |
 | `reunion-hotpot` | Reunion Hotpot | 团圆火锅君 | food | daily16 | bilingual |
+| `clay-strawberry` | Clay Strawberry | 黏土草莓君 | food | sweet16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 25, 'food': 7, 'person': 8, 'object': 7}
-- By expression set: {'daily16': 15, 'meme16': 10, 'work16': 7, 'festive16': 8, 'sweet16': 7}
-- By text language: {'bilingual': 39, 'zh': 5, 'en': 3}
+- By type: {'animal': 25, 'food': 8, 'person': 8, 'object': 7}
+- By expression set: {'daily16': 15, 'meme16': 10, 'work16': 7, 'festive16': 8, 'sweet16': 8}
+- By text language: {'bilingual': 40, 'zh': 5, 'en': 3}
