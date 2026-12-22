@@ -2896,6 +2896,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "no-heartburn-pal",
+      "name_en": "No-Heartburn Pal",
+      "name_zh": "不烧心君",
+      "character_type": "object",
+      "species_or_role": "calm little heart buddy who never burns you, the reliable no-regrets reply",
+      "appearance": "a plump soft coral-pink heart with stubby arms fanning itself with a big mint leaf, a tiny ice-blue cooling patch on its forehead, calm half-lidded eyes and a smug reassuring smile, small mint sparkles around it, no printed text, letters, numbers or logos",
+      "appearance_zh": "一颗圆润柔软的珊瑚粉小爱心，两只小短手举着一片大薄荷叶给自己扇风，额头贴着一小块冰蓝色清凉贴，眼睛半眯、带着得意又安心的微笑，周围飘着小小的薄荷色星光，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "coral pink",
+        "mint green",
+        "ice blue",
+        "cream white"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "the dependable friend who stays cool under pressure and never lets you down, sent to say this choice is safe, reliable and will not burn you",
+      "tested": []
     }
   ]
 }
