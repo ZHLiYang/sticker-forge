@@ -3112,6 +3112,30 @@
       "background": "transparent background",
       "personality": "theatrical but kind snack buddy who turns small annoyances into a shared joke, cools down fast and always offers the group chat a warm bite and a laugh",
       "tested": []
+    },
+    {
+      "id": "incense-artisan-pal",
+      "name_en": "Incense Artisan Pal",
+      "name_zh": "制香香艺师君",
+      "character_type": "person",
+      "species_or_role": "cheerful incense artisan crafting natural incense by hand",
+      "appearance": "an ageless chibi incense artisan in a sage-green work apron over a cream shirt, hair in a neat topknot held by a plain wooden pin, holding a small bundle of unlit incense sticks in one hand and a tiny mortar of ground natural aromatics in the other, a gentle curl of pale smoke swirling into a heart shape above, rosy cheeks, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位无年龄感的Q版制香香艺师，奶油色衬衫外系鼠尾草绿工装围裙，头发束成发髻别一根素木簪，一手拿一小束未点燃的线香，一手托着盛香粉的小研钵，一缕淡淡青烟在头顶旋成爱心形，脸颊粉红，无印刷文字、字母、数字与标志",
+      "art_style": "warm watercolour",
+      "palette": [
+        "sage green",
+        "sandalwood brown",
+        "cream white",
+        "soft apricot"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "patient craftsperson who blends natural aromatics by hand, calms the group chat with slow-work pride and answers rush jobs with a serene smile",
+      "tested": []
     }
   ]
 }
