@@ -16,7 +16,7 @@ or generation prompts for a consistent sticker set.
 
 - Install: `npx skills add ZHLiYang/sticker-forge`
 - Skill: `skills/sticker-forge/SKILL.md` (workflow + hard rules)
-- Presets (128 structured characters): `skills/sticker-forge/assets/presets.json`
+- Presets (129 structured characters): `skills/sticker-forge/assets/presets.json`
 - References: `skills/sticker-forge/references/{taxonomy,expressions,platforms}.md`
 
 ## CLI

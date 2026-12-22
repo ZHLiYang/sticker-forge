@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `hang-bao-pal` preset (Hang Bao Pal / 夯爆了君，
+  meme16, bilingual); 129 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `typhoon-home-pal` preset (Typhoon Home Pal / 台风宅家平安君，
   daily16, bilingual); 128 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
