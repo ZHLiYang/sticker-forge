@@ -1384,6 +1384,30 @@
       "background": "transparent background",
       "personality": "calm, brave and kind-hearted teammate who reminds everyone to stay safe, check in on each other and come home safe after every shift",
       "tested": []
+    },
+    {
+      "id": "holo-butterfly",
+      "name_en": "Holo Butterfly",
+      "name_zh": "镭射蝴蝶君",
+      "character_type": "object",
+      "species_or_role": "holographic chrome butterfly charm",
+      "appearance": "a plump rounded butterfly charm with liquid-chrome wings painted in shifting iridescent gradients of lilac, aqua and candy pink, tiny four-point sparkle stars on the wingtips, a glossy pearl-white body, curled antennae tipped with mini hearts, rosy cheeks and a joyful fluttering pose",
+      "appearance_zh": "圆润的蝴蝶挂件：液态铬质感的翅膀上是丁香紫、水蓝与糖果粉的虹彩渐变，翅尖缀着小小的四角星光，珍珠白的身体亮晶晶，卷曲触角顶端是小爱心，脸颊红扑扑，开心地扑扇着",
+      "art_style": "holographic chrome sticker",
+      "palette": [
+        "iridescent lilac",
+        "aqua blue",
+        "candy pink",
+        "pearl white"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "sparkly celebration-bringer who flutters in with congratulations, birthday wishes and good-luck sparkles for every party and milestone",
+      "tested": []
     }
   ]
 }
