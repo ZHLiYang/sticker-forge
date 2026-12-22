@@ -1648,6 +1648,30 @@
       "background": "transparent background",
       "personality": "gentle winter friend who shows up with something warm and sweet whenever the day feels dry, cold or a little too much",
       "tested": []
+    },
+    {
+      "id": "pickleball-pal",
+      "name_en": "Pickleball Pal",
+      "name_zh": "匹克球搭子",
+      "character_type": "person",
+      "species_or_role": "cheerful neighbourhood pickleball player and doubles partner",
+      "appearance": "a cheerful chibi pickleball player in a coral visor and court-green polo, hugging an oversized navy paddle with a cream heart on its face, a perforated lemon-yellow ball buddy perched on one shoulder and white court shoes with coral laces",
+      "appearance_zh": "开朗的Q版匹克球玩家，戴珊瑚色遮阳帽、穿球场绿Polo衫，抱着一把超大海军蓝球拍，拍面有一颗奶油色爱心，一颗柠檬黄多孔小球伙伴趴在肩上，白色球鞋系着珊瑚色鞋带",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "court green",
+        "lemon yellow",
+        "coral pink",
+        "navy blue"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "social doubles partner who rallies friends into one more game, celebrates every dink and turns missed shots into group-chat laughter",
+      "tested": []
     }
   ]
 }
