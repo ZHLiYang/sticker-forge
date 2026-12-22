@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `shoucuo-maker` preset (Shoucuo Maker / 手搓匠人， work16,
+  bilingual); 62 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `puffy-puffer` preset (Puffy Puffer / 鼓气河豚， meme16,
   bilingual); 61 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
