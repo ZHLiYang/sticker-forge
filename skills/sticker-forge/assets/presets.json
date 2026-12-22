@@ -1840,6 +1840,30 @@
       "background": "transparent background",
       "personality": "gentle handmade friend who hangs on your bag, cheers you on quietly, celebrates small finished things and believes every loop counts",
       "tested": []
+    },
+    {
+      "id": "akeome-postcard",
+      "name_en": "Akeome Postcard",
+      "name_zh": "新年明信片君",
+      "character_type": "object",
+      "species_or_role": "cheerful New Year greeting postcard who delivers first-of-the-year wishes to friends near and far",
+      "appearance": "a cream New Year greeting postcard with rounded corners, a coral-red rising-sun postage stamp in the top corner, a tiny pine sprig and gold bell tied with red string along one edge, rosy cheeks, small arms waving a blank greeting ribbon, and a soft postage-wave mark curling into a heart",
+      "appearance_zh": "圆角奶油色新年贺年明信片，右上角贴着珊瑚红初日邮票，边缘用红绳系着小松枝和金铃铛，脸颊泛红，小手挥着一条空白祝福丝带，邮戳波浪线在旁边卷成爱心",
+      "art_style": "storybook sticker",
+      "palette": [
+        "warm cream",
+        "coral red",
+        "pine green",
+        "bell gold"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "bright first-greeting friend who remembers everyone at New Year, sends warm wishes early, thanks people for the past year and cheers for a kind fresh start",
+      "tested": []
     }
   ]
 }
