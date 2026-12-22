@@ -1720,6 +1720,30 @@
       "background": "transparent background",
       "personality": "generous party host who cheers loudest for other people's wins, treats every prize as a shared celebration and keeps the year-end group chat hopeful",
       "tested": []
+    },
+    {
+      "id": "big-result-buddy",
+      "name_en": "Big Result Buddy",
+      "name_zh": "大结果搭子",
+      "character_type": "person",
+      "species_or_role": "cheerful young adult who celebrates everyday small wins like grand victories",
+      "appearance": "a cheerful chibi young adult in a sage-green cardigan and cream trousers hoisting an oversized golden trophy cup overhead with both hands, a tiny checklist card with one big coral tick pinned to the cardigan, a star hairclip, rosy cheeks and a sprinkle of confetti dots around the trophy rim",
+      "appearance_zh": "开朗的Q版年轻人，穿鼠尾草绿开衫和奶油色长裤，双手高举一只超大的金色奖杯，开衫上别着一张只有一个大珊瑚色对勾的小清单卡，戴星星发夹，脸颊红扑扑，奖杯边缘洒着五彩纸屑点",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "trophy gold",
+        "sage green",
+        "coral pink",
+        "warm cream"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm hype friend who treats leaving work on time, a good sleep or a caught train as a grand result worth a trophy, and cheers every small steady win",
+      "tested": []
     }
   ]
 }
