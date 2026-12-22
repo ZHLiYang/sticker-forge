@@ -2272,6 +2272,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "pocket-journal-pal",
+      "name_en": "Pocket Journal Pal",
+      "name_zh": "手账本君",
+      "character_type": "object",
+      "species_or_role": "cheerful pocket journal notebook that keeps everyday moments",
+      "appearance": "a chubby pocket journal with a sage-green cloth cover, cream dotted pages peeking out, a coral washi-tape strip across one corner, tiny pressed-flower and ticket-stub stickers on the cover, a mustard elastic band like a belt, a mini gel pen tucked in the side loop, rosy cheeks and a content smile",
+      "appearance_zh": "胖乎乎的口袋手账本，鼠尾草绿布面封面，露出奶油色点阵内页，一角贴着珊瑚色和纸胶带，封面点缀小压花与票根贴纸，芥末黄绑带像小腰带，侧边笔插里别着迷你中性笔，脸颊粉粉、笑得满足",
+      "personality": "slow-living friend who turns tickets, labels and tiny daily moments into a keepsake page",
+      "art_style": "storybook sticker",
+      "palette": [
+        "sage green",
+        "cream white",
+        "coral pink",
+        "mustard yellow"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
