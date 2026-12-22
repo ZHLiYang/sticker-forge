@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `puffy-vinyl-seal-pal` preset (Puffy Vinyl Seal Pal /
+  充气乙烯基小海豹君， sweet16, bilingual); 127 presets total. Trend basis
+  logged in the internal trend log; `tested: []` (untested spec).
+
 - Add `two-mode-office-pal` preset (Two-Mode Office Pal / 双面模式上班君，
   work16, bilingual); 126 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
