@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-121 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 121 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+122 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 122 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -127,9 +127,10 @@
 | `snow-leopard-pal` | Snow Leopard Pal | 雪豹伸爪君 | animal | daily16 | bilingual |
 | `agent-developer-pal` | Agent Developer Pal | 智能体开发君 | person | work16 | bilingual |
 | `vintage-badge-lemonade-pal` | Vintage Badge Lemonade Pal | 复古徽章柠檬水君 | food | sweet16 | bilingual |
+| `melting-potato-pal` | Melting Potato Pal | 熔化土豆君 | food | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 31, 'food': 29, 'person': 30, 'object': 31}
-- By expression set: {'daily16': 24, 'meme16': 24, 'work16': 24, 'festive16': 25, 'sweet16': 24}
-- By text language: {'bilingual': 113, 'zh': 5, 'en': 3}
+- By type: {'animal': 31, 'food': 30, 'person': 30, 'object': 31}
+- By expression set: {'daily16': 24, 'meme16': 25, 'work16': 24, 'festive16': 25, 'sweet16': 24}
+- By text language: {'bilingual': 114, 'zh': 5, 'en': 3}
