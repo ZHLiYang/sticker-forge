@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `medical-escort-pal` preset (Medical Escort Pal / 陪诊师小暖，
+  work16, bilingual); 102 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `dubai-crunch-bar` preset (Dubai Crunch Bar / 迪拜脆脆巧克力君，
   meme16, bilingual); 101 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
