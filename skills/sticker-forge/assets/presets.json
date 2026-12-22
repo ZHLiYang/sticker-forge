@@ -1888,6 +1888,30 @@
       "background": "transparent background",
       "personality": "capable solo founder who designs, replies, packs and ships with a smile, asks AI tools for a hand, rests on purpose and cheers fellow one-person companies on",
       "tested": []
+    },
+    {
+      "id": "ice-castle-buddy",
+      "name_en": "Ice Castle Buddy",
+      "name_zh": "冰雕城堡君",
+      "character_type": "object",
+      "species_or_role": "cheerful translucent ice-sculpture castle who glows warmly for winter travellers chasing snow",
+      "appearance": "a chubby translucent ice-blue castle carved from clear ice blocks with two round turrets capped in soft snow, a warm golden light glowing through its arched doorway and tiny windows, a coral-red knitted scarf wrapped around its middle tower, rosy cheeks on the gate arch, small mitten hands waving, and a tiny ice slide curling from one turret into a heart-shaped snowflake",
+      "appearance_zh": "圆滚滚的半透明冰蓝城堡，由清透冰砖雕成，两座圆塔顶着软软的雪帽，拱门和小窗透出暖金色灯光，中间塔身围着珊瑚红针织围巾，门拱上脸颊泛红，小手戴着连指手套挥手，一条小冰滑梯从塔边旋下，末端卷成爱心形雪花",
+      "art_style": "storybook sticker",
+      "palette": [
+        "ice blue",
+        "snow white",
+        "warm gold",
+        "coral red"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "bright winter host who welcomes snow-chasing friends, glows a little warmer when everyone is bundled up safe, shares hot drinks after the ice slide and cheers for a sparkling New Year trip",
+      "tested": []
     }
   ]
 }
