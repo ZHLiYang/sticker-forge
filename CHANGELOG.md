@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `lao-ji-buddy` preset (Old Self Buddy / 爱你老己， sweet16,
+  bilingual); 56 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `trying-goldfish` preset (Trying Goldfish / 努力小金鱼， work16,
   bilingual); 55 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
