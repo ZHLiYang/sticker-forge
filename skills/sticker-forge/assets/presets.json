@@ -2584,6 +2584,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "sound-bubble-pal",
+      "name_en": "Sound Bubble Pal",
+      "name_zh": "声音气泡君",
+      "character_type": "object",
+      "species_or_role": "cheerful tap-to-play sound sticker bubble",
+      "appearance": "a round mint-green speech-bubble character with a small speaker icon on its belly, three curved sound-wave arcs and tiny music notes floating from its mouth, one stubby arm raised in a tap-to-play gesture and a soft play-button badge on its cheek, no brand logos",
+      "appearance_zh": "一个圆滚滚的薄荷绿对话气泡君，肚子上有一个小喇叭图标，嘴边飘出三道弧形声波和小音符，一只小短手抬起做点按播放的手势，脸颊上贴着柔和的播放按钮徽章，无任何品牌标志",
+      "personality": "playful voice-note buddy who turns laughs, purrs and short hellos into tap-to-hear sticker moments, always cheerful and never noisy until tapped",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "mint green",
+        "cream white",
+        "coral pink",
+        "deep teal"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
