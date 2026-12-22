@@ -760,6 +760,30 @@
       "background": "transparent background",
       "personality": "sleepy, hungry and dramatically satisfied",
       "tested": []
+    },
+    {
+      "id": "cozy-snowman",
+      "name_en": "Cozy Snowman",
+      "name_zh": "暖围巾雪人",
+      "character_type": "object",
+      "species_or_role": "snowman with a knitted scarf",
+      "appearance": "a round two-tier snowman with a carrot nose, coal-button smile, tiny twig arms and a long red knitted scarf, holding a mug of hot cocoa",
+      "appearance_zh": "圆滚滚两层雪人，胡萝卜鼻子、煤球纽扣笑脸、细树枝小手，围着长长的红色针织围巾，捧着一杯热可可",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "snow white",
+        "ice blue",
+        "scarf red",
+        "carrot orange"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "cozy, cheerful and always offering a warm hug",
+      "tested": []
     }
   ]
 }
