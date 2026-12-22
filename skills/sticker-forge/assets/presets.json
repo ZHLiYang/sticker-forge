@@ -2560,6 +2560,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "doodle-crayon-pal",
+      "name_en": "Doodle Crayon Pal",
+      "name_zh": "手绘涂鸦蜡笔君",
+      "character_type": "object",
+      "species_or_role": "cheerful hand-drawn crayon doodle character",
+      "appearance": "a chunky coral-red crayon character drawn with wobbly imperfect hand-drawn outlines and visible crayon grain, wearing a torn notebook-paper scrap as a cape, surrounded by scribbled stars, hearts and a tiny sun, colouring slightly outside its own lines on purpose",
+      "appearance_zh": "一支粗壮的珊瑚红蜡笔君，带着歪歪扭扭的手绘线条和可见的蜡笔颗粒感，披着撕下来的笔记本纸片当披风，身边涂鸦着小星星、爱心和小太阳，故意把颜色涂出线外一点点",
+      "personality": "warm handmade-feeling buddy who celebrates imperfect doodles, cheers messy first drafts and reminds friends that a wobbly line still carries real feeling",
+      "art_style": "hand-drawn doodle sticker",
+      "palette": [
+        "coral red",
+        "notebook cream",
+        "pencil graphite",
+        "sky blue"
+      ],
+      "line_style": "wobbly hand-drawn outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
