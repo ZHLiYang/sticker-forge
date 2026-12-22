@@ -116,9 +116,10 @@
 | `doodle-crayon-pal` | Doodle Crayon Pal | 手绘涂鸦蜡笔君 | object | sweet16 | bilingual |
 | `sound-bubble-pal` | Sound Bubble Pal | 声音气泡君 | object | daily16 | bilingual |
 | `thousand-day-blanket-pal` | Thousand-Day Blanket Pal | 小被被君 | object | meme16 | bilingual |
+| `poinsettia-pal` | Poinsettia Pal | 一品红君 | object | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 26, 'person': 28, 'object': 29}
-- By expression set: {'daily16': 22, 'meme16': 23, 'work16': 22, 'festive16': 23, 'sweet16': 21}
-- By text language: {'bilingual': 103, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 26, 'person': 28, 'object': 30}
+- By expression set: {'daily16': 22, 'meme16': 23, 'work16': 22, 'festive16': 24, 'sweet16': 21}
+- By text language: {'bilingual': 104, 'zh': 5, 'en': 3}
