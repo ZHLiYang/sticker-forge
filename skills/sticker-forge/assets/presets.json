@@ -2944,6 +2944,30 @@
       "background": "transparent background",
       "personality": "the cosy host of the festive table who welcomes everyone in from the cold, sent for Christmas greetings, party invites and warm seasonal thanks",
       "tested": []
+    },
+    {
+      "id": "burger-cashier-pal",
+      "name_en": "Burger Cashier Pal",
+      "name_zh": "汉堡收银员君",
+      "character_type": "food",
+      "species_or_role": "cheerful hamburger who works the counter, pleading for an order one moment and ringing it up the next",
+      "appearance": "a round sesame-bun hamburger with lettuce frill, tomato slice and a drippy cheese layer, wearing a tiny blank cashier cap and holding a small blank order ticket, tiny stubby arms, wide pleading eyes and an eager grin, rosy cheeks, small sparkles around it, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只圆圆的芝麻面包汉堡，夹着生菜花边、番茄片与流淌的芝士层，戴着一顶空白小收银帽、手里举着一张空白小票，两只小短手，水汪汪的恳求大眼睛配上热切笑容，脸颊粉红，周围有小星光，无印刷文字、字母、数字与标志",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "sesame bun gold",
+        "lettuce green",
+        "tomato red",
+        "cheese yellow"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rectangular speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "the eager counter buddy who begs, orders and serves all at once, sent for lunch invites, takeout orders, shift jokes and please-and-thank-you replies",
+      "tested": []
     }
   ]
 }
