@@ -2128,6 +2128,30 @@
       "background": "transparent background",
       "personality": "patient flow-state crafter who builds a small world layer by layer, sharing quiet focus, tiny finished-scene pride and gentle encouragement to rest",
       "tested": []
+    },
+    {
+      "id": "torn-paper-note",
+      "name_en": "Torn Paper Note",
+      "name_zh": "撕纸便利贴君",
+      "character_type": "object",
+      "species_or_role": "cheerful torn-paper sticky note sending warm handwritten work replies",
+      "appearance": "a chibi sticky note made of layered torn cream and butter-yellow paper with softly curled corners, a mint washi-tape bow on top, tiny coral paper arms holding a pencil, and a small hand-drawn star and heart doodled on its face",
+      "appearance_zh": "一张Q版便利贴，由层叠的奶油色与黄油黄撕纸拼成，纸角微微卷起，头顶别着薄荷绿和纸胶带蝴蝶结，珊瑚色小纸手握着铅笔，脸上手绘着小星星和爱心",
+      "art_style": "torn-paper collage sticker",
+      "palette": [
+        "butter yellow",
+        "cream white",
+        "mint green",
+        "coral red"
+      ],
+      "line_style": "hand-torn paper edges with soft shadows",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rectangular speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm scrapbook-style note who turns quick work replies into small handmade kindnesses, cheering teammates on one torn-paper page at a time",
+      "tested": []
     }
   ]
 }
