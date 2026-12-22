@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `crochet-charm` preset (Crochet Charm / 钩针团子， sweet16,
+  bilingual); 78 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `bouldering-pal` preset (Bouldering Pal / 抱石搭子， meme16,
   bilingual); 77 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
