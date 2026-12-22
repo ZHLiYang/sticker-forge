@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-96 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 96 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+97 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 97 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -101,9 +101,10 @@
 | `kagami-mochi-buddy` | Kagami Mochi Buddy | 镜饼君 | food | festive16 | bilingual |
 | `strawberry-yogurt-mochi` | Strawberry Yogurt Mochi | 草莓酸奶糯米糍君 | food | sweet16 | bilingual |
 | `pet-sitter-pal` | Pet Sitter Pal | 上门喂养师 | person | work16 | bilingual |
+| `pocket-journal-pal` | Pocket Journal Pal | 手账本君 | object | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 23, 'person': 23, 'object': 22}
-- By expression set: {'daily16': 18, 'meme16': 19, 'work16': 19, 'festive16': 21, 'sweet16': 19}
-- By text language: {'bilingual': 88, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 23, 'person': 23, 'object': 23}
+- By expression set: {'daily16': 19, 'meme16': 19, 'work16': 19, 'festive16': 21, 'sweet16': 19}
+- By text language: {'bilingual': 89, 'zh': 5, 'en': 3}
