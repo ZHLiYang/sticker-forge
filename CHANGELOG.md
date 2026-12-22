@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `trying-goldfish` preset (Trying Goldfish / 努力小金鱼， work16,
+  bilingual); 55 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `pixel-gamepad` preset (Pixel Gamepad / 像素手柄君， meme16,
   bilingual) and the `pixel art` art style in the taxonomy; 54 presets
   total. Trend basis logged in the internal trend log; `tested: []`
