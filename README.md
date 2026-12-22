@@ -41,7 +41,7 @@ git clone https://github.com/ZHLiYang/sticker-forge.git
 ## Quick start
 
 ```bash
-python3 scripts/build_prompt.py --list                 # 87 character presets
+python3 scripts/build_prompt.py --list                 # 88 character presets
 python3 scripts/build_prompt.py --search 猫             # search EN/中文
 python3 scripts/build_prompt.py --preset office-cat --platform telegram
 python3 scripts/build_prompt.py --random --seed 42 --format json
@@ -53,7 +53,7 @@ the platform canvas/format spec.
 
 ## What's inside
 
-- **87 structured character presets** — cats, shiba, capybara, panda,
+- **88 structured character presets** — cats, shiba, capybara, panda,
   office cat, dev penguin, milk-tea cup, onigiri, seasonal characters…
   ([catalog](docs/preset-catalog.md))
 - **5 expression sets × 16** — daily 日常， work 工作摸鱼， festive 节日，

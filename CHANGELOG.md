@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `fukubukuro-buddy` preset (Fukubukuro Buddy / 新年福袋君，
+  festive16, bilingual); 88 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `serious-taster` preset (Serious Taster / 严肃品鉴君， meme16,
   bilingual); 87 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
