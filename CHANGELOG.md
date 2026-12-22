@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `token-pal` preset (Token Pal / 词元君，
+  meme16, bilingual); 117 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `mandarin-duck-duo` preset (Mandarin Duck Duo / 鸳鸯双双君，
   sweet16, bilingual); 116 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
