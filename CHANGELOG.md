@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `reunion-hotpot` preset (Reunion Hotpot / 团圆火锅君， daily16,
+  bilingual); 47 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `speedy-rider` preset (Speedy Rider / 飞奔骑手， work16,
   bilingual); 46 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
