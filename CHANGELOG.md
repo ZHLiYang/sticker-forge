@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `meringue-roll-buddy` preset (Meringue Roll Buddy / 脆脆蛋白霜卷君，
+  sweet16, bilingual); 89 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `fukubukuro-buddy` preset (Fukubukuro Buddy / 新年福袋君，
   festive16, bilingual); 88 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
