@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-30 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 30 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+31 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 31 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -34,9 +34,10 @@
 | `cactus-buddy` | Cactus Buddy | 仙人掌伙伴 | object | daily16 | en |
 | `halloween-ghost` | Halloween Ghost | 万圣节小幽灵 | object | festive16 | bilingual |
 | `newyear-lion` | New Year Lion | 新年舞狮 | animal | festive16 | zh |
+| `axolotl-bubble` | Bubble Axolotl | 泡泡六角恐龙 | animal | sweet16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 21, 'food': 3, 'person': 2, 'object': 4}
-- By expression set: {'daily16': 14, 'meme16': 6, 'work16': 3, 'festive16': 5, 'sweet16': 2}
-- By text language: {'bilingual': 22, 'zh': 5, 'en': 3}
+- By type: {'animal': 22, 'food': 3, 'person': 2, 'object': 4}
+- By expression set: {'daily16': 14, 'meme16': 6, 'work16': 3, 'festive16': 5, 'sweet16': 3}
+- By text language: {'bilingual': 23, 'zh': 5, 'en': 3}
