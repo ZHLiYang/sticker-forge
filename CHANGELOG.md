@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `roasted-sweet-potato` preset (Roasted Sweet Potato / 烤红薯君，
+  sweet16, bilingual); 58 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `peace-apple` preset (Peace Apple / 平安果君， festive16,
   bilingual); 57 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
