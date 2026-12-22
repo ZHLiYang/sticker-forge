@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `caring-nurse` preset (Caring Nurse / 暖心护士， work16,
+  bilingual); 32 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `axolotl-bubble` preset (Bubble Axolotl / 泡泡六角恐龙， sweet16,
   bilingual); 31 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
