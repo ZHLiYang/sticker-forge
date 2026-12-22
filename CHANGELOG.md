@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `axolotl-bubble` preset (Bubble Axolotl / 泡泡六角恐龙， sweet16,
+  bilingual); 31 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 ## [0.1.0] - 2026-12-22
 
 - Initial release: structured sticker-pack design skill （表情包）.
