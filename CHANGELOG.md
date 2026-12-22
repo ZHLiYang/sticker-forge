@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `stitch-patch` preset (Stitch Patch / 刺绣徽章君， work16,
+  bilingual); 72 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `pickleball-pal` preset (Pickleball Pal / 匹克球搭子， meme16,
   bilingual); 71 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
