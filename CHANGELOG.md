@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `peace-apple` preset (Peace Apple / 平安果君， festive16,
+  bilingual); 57 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `lao-ji-buddy` preset (Old Self Buddy / 爱你老己， sweet16,
   bilingual); 56 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
