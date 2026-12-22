@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `serious-taster` preset (Serious Taster / 严肃品鉴君， meme16,
+  bilingual); 87 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `twinkle-pine-buddy` preset (Twinkle Pine Buddy / 闪闪松树君，
   festive16, bilingual); 86 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
