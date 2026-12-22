@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `dubai-crunch-bar` preset (Dubai Crunch Bar / 迪拜脆脆巧克力君，
+  meme16, bilingual); 101 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `advent-calendar-buddy` preset (Advent Calendar Buddy /
   圣诞倒数日历君， festive16, bilingual); 100 presets total. Trend basis
   logged in the internal trend log; `tested: []` (untested spec).
