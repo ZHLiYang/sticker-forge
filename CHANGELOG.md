@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `mince-pie-pal` preset (Mince Pie Pal / 圣诞百果馅饼君，
+  festive16, bilingual); 124 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `no-heartburn-pal` preset (No-Heartburn Pal / 不烧心君，
   daily16, bilingual); 123 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
