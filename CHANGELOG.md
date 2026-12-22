@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Add `riso-roller` preset (Riso Roller / 油印滚筒君， festive16,
+  bilingual) and the `risograph print` art style in the taxonomy;
+  66 presets total. Trend basis logged in the internal trend log;
+  `tested: []` (untested spec).
+
 - Add `cozy-librarian` preset (Cozy Librarian / 暖心图书管理员， work16,
   bilingual); 65 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
