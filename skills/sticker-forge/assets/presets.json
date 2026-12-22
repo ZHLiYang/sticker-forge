@@ -2464,6 +2464,30 @@
       "outline": "thick white sticker outline",
       "background": "transparent background",
       "tested": []
+    },
+    {
+      "id": "odyssey-years-pal",
+      "name_en": "Odyssey Years Pal",
+      "name_zh": "奥德赛时期君",
+      "character_type": "person",
+      "species_or_role": "young adult drifting through the in-between years after graduation",
+      "appearance": "a chibi young adult traveller in a teal windbreaker and cream scarf, oversized backpack with a rolled map and water bottle, holding a brass compass and a blank boarding-pass-like ticket, tiny paper sailboat hat, dotted winding route and small stars swirling around the feet",
+      "appearance_zh": "Q版年轻旅人，穿青色防风外套、围奶油色围巾，背着大背包，包上插着卷起的地图和水壶，手持黄铜罗盘和一张空白票据，戴小纸船帽，脚边环绕虚线蜿蜒路线与小星星",
+      "personality": "hopeful wanderer in a long transition season, not yet arrived but still sailing, cheering friends through job hunts, moves and uncertain plans",
+      "art_style": "storybook sticker",
+      "palette": [
+        "deep teal",
+        "cream white",
+        "brass gold",
+        "coral red"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "cloud speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
