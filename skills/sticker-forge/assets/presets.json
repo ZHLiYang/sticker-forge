@@ -1216,6 +1216,30 @@
       "background": "transparent background",
       "personality": "calm, careful and reassuring, double-checks every label and reminds friends to read the instructions and rest well",
       "tested": []
+    },
+    {
+      "id": "spell-tanghulu",
+      "name_en": "Spell Tanghulu",
+      "name_zh": "咒语糖葫芦君",
+      "character_type": "food",
+      "species_or_role": "stacked candied hawthorn skewer",
+      "appearance": "a cheerful stacked tanghulu skewer character: glossy red hawthorn berries in a crackly clear sugar-glass shell layered with pastel taro paste, white mochi and a pistachio crumb cap, a tiny knitted winter scarf around the bamboo stick, sparkly sugar-shine highlights and rosy cheeks",
+      "appearance_zh": "乐呵呵的叠叠乐糖葫芦君：亮红山楂裹着透亮脆糖壳，层层叠着淡紫芋泥、白糯米糍，顶上撒开心果碎，竹签上围一条小针织围巾，糖衣闪着高光，脸颊红扑扑",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "hawthorn red",
+        "taro lavender",
+        "mochi cream",
+        "pistachio green"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "bright and generous, recites its own long layered name like a happy spell and shares a sweet bite to warm up cold days",
+      "tested": []
     }
   ]
 }
