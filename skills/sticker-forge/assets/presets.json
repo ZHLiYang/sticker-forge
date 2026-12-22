@@ -1168,6 +1168,30 @@
       "background": "transparent background",
       "personality": "an unstoppable hype buddy who rates everything top-tier and cheers friends on at full volume",
       "tested": []
+    },
+    {
+      "id": "countdown-host",
+      "name_en": "Countdown Host",
+      "name_zh": "跨年倒数员",
+      "character_type": "person",
+      "species_or_role": "New Year's Eve countdown host",
+      "appearance": "a cheerful chibi countdown host in a midnight-navy jacket with gold star confetti, a coral party hat tilted to one side, one hand holding a sparkling sparkler and the other pointing at a round clock badge on the chest with hands near midnight, rosy cheeks and a big grin",
+      "appearance_zh": "元气满满的跨年倒数员，午夜蓝外套洒着金色星星纸屑，珊瑚粉派对帽歪戴一边，一手举仙女棒、一手指着胸前指针将近午夜的圆形时钟徽章，脸颊红扑扑，咧嘴大笑",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "midnight navy",
+        "champagne gold",
+        "coral pink",
+        "warm cream"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "the friend who starts the group-chat countdown early, collects everyone's wishes and makes sure nobody misses the first greeting of the new year",
+      "tested": []
     }
   ]
 }
