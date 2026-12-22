@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `everyday-days-pal` preset (Everyday Days Pal / 纯过日子君，
+  daily16, bilingual); 99 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `reply-waiting-pal` preset (Reply-Waiting Pal / 等回复君，
   sweet16, bilingual); 98 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
