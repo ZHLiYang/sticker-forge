@@ -1504,6 +1504,30 @@
       "background": "transparent background",
       "personality": "warm-hearted winter snack who believes happiness is a paper bag of hot chestnuts shared on a cold street, one sweet crack at a time",
       "tested": []
+    },
+    {
+      "id": "cozy-librarian",
+      "name_en": "Cozy Librarian",
+      "name_zh": "暖心图书管理员",
+      "character_type": "person",
+      "species_or_role": "warm neighbourhood librarian",
+      "appearance": "a friendly librarian in a library-teal cardigan and round glasses, hugging a small stack of books with a coral bookmark ribbon, a date stamp tucked in the cardigan pocket and a mustard-yellow pencil behind one ear",
+      "appearance_zh": "穿图书馆青色开衫、戴圆眼镜的亲切图书管理员，怀抱一摞小书、夹着珊瑚粉书签带，开衫口袋里插着日期章，耳后别一支芥末黄铅笔",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "library teal",
+        "warm cream",
+        "mustard yellow",
+        "coral pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "quietly warm book lover who believes every reader has a story waiting on the right shelf, and every due date deserves a gentle reminder",
+      "tested": []
     }
   ]
 }
