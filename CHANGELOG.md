@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `mini-scene-crafter` preset (Mini Scene Crafter / 造景贴纸玩家，
+  daily16, bilingual); 90 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `meringue-roll-buddy` preset (Meringue Roll Buddy / 脆脆蛋白霜卷君，
   sweet16, bilingual); 89 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
