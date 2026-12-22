@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-65 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 65 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+66 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 66 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -69,9 +69,10 @@
 | `dongzhi-tangyuan` | Dongzhi Tangyuan | 冬至汤圆 | food | festive16 | bilingual |
 | `sugar-chestnut` | Sugar Chestnut | 糖炒栗子君 | food | sweet16 | bilingual |
 | `cozy-librarian` | Cozy Librarian | 暖心图书管理员 | person | work16 | bilingual |
+| `riso-roller` | Riso Roller | 油印滚筒君 | object | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 13, 'person': 14, 'object': 10}
-- By expression set: {'daily16': 15, 'meme16': 13, 'work16': 13, 'festive16': 12, 'sweet16': 12}
-- By text language: {'bilingual': 57, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 13, 'person': 14, 'object': 11}
+- By expression set: {'daily16': 15, 'meme16': 13, 'work16': 13, 'festive16': 13, 'sweet16': 12}
+- By text language: {'bilingual': 58, 'zh': 5, 'en': 3}
