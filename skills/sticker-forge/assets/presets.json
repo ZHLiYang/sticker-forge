@@ -952,6 +952,30 @@
       "background": "transparent background",
       "personality": "warm, homey and comforting, sends cozy reunion greetings and winter-solstice wishes",
       "tested": []
+    },
+    {
+      "id": "retro-cassette",
+      "name_en": "Retro Cassette",
+      "name_zh": "复古磁带君",
+      "character_type": "object",
+      "species_or_role": "retro cassette tape character",
+      "appearance": "a cheerful retro cassette tape character with two round reel eyes, a sunset-striped label in orange pink and teal, tiny stubby arms holding a pencil for rewinding, and musical notes floating above",
+      "appearance_zh": "乐呵呵的复古磁带君，两只圆滚滚的卷轴眼睛，橙粉青三色落日条纹标签，小短手抱着一支用来倒带的铅笔，头顶飘着音符",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "sunset orange",
+        "bubblegum pink",
+        "retro teal",
+        "warm cream"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "nostalgic, upbeat and music-loving, rewinds good moods and shares favourite-song reactions",
+      "tested": []
     }
   ]
 }
