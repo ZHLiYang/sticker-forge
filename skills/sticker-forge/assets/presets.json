@@ -2104,6 +2104,30 @@
       "background": "transparent background",
       "personality": "crisp outside and soft inside, a gentle dessert friend who shares sweet small moments and cozy afternoon-tea encouragement",
       "tested": []
+    },
+    {
+      "id": "mini-scene-crafter",
+      "name_en": "Mini Scene Crafter",
+      "name_zh": "造景贴纸玩家",
+      "character_type": "person",
+      "species_or_role": "cheerful young miniature-scene sticker crafter building a tiny layered world",
+      "appearance": "a chibi young crafter in a sage-green cardigan and cream apron with a tiny house-shaped hairpin, holding golden tweezers in one hand and a miniature layered sticker scene board with a tiny cafe, tree and lamppost in the other, a small pouch of sticker sheets at the waist",
+      "appearance_zh": "一位Q版年轻手作玩家，穿鼠尾草绿开衫和奶油色围裙，别着小房子发卡，一手拿金色镊子，一手托着微缩造景贴纸底板，板上有小咖啡屋、小树和路灯，腰间挂着装贴纸页的小布袋",
+      "art_style": "warm watercolour sticker",
+      "palette": [
+        "sage green",
+        "cream white",
+        "terracotta orange",
+        "soft sky blue"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rectangular speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "patient flow-state crafter who builds a small world layer by layer, sharing quiet focus, tiny finished-scene pride and gentle encouragement to rest",
+      "tested": []
     }
   ]
 }
