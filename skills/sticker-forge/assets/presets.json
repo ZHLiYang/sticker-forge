@@ -1360,6 +1360,30 @@
       "background": "transparent background",
       "personality": "warm-hearted winter comfort who shows up steaming hot on cold commutes and shares its heat with anyone having a long day",
       "tested": []
+    },
+    {
+      "id": "brave-firefighter",
+      "name_en": "Brave Firefighter",
+      "name_zh": "勇敢消防员",
+      "character_type": "person",
+      "species_or_role": "friendly neighbourhood firefighter",
+      "appearance": "a cheerful chibi firefighter in a navy turnout coat with silver-yellow reflective stripes, a glossy red helmet with a simple water-drop badge, a coiled cream hose looped over one shoulder like a scarf, sturdy boots, rosy cheeks and a reassuring thumbs-up",
+      "appearance_zh": "开朗的Q版消防员：藏青灭火服带银黄反光条，亮红头盔上有简洁的水滴徽章，奶油色水带像围巾一样搭在肩上，穿着结实的靴子，脸颊红扑扑，比着让人安心的点赞手势",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "fire-engine red",
+        "navy blue",
+        "reflective yellow",
+        "warm cream"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "calm, brave and kind-hearted teammate who reminds everyone to stay safe, check in on each other and come home safe after every shift",
+      "tested": []
     }
   ]
 }
