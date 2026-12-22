@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-127 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 127 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+128 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 128 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -133,9 +133,10 @@
 | `burger-cashier-pal` | Burger Cashier Pal | 汉堡收银员君 | food | work16 | bilingual |
 | `two-mode-office-pal` | Two-Mode Office Pal | 双面模式上班君 | person | work16 | bilingual |
 | `puffy-vinyl-seal-pal` | Puffy Vinyl Seal Pal | 充气乙烯基小海豹君 | animal | sweet16 | bilingual |
+| `typhoon-home-pal` | Typhoon Home Pal | 台风宅家平安君 | person | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 32, 'food': 32, 'person': 31, 'object': 32}
-- By expression set: {'daily16': 25, 'meme16': 25, 'work16': 26, 'festive16': 26, 'sweet16': 25}
-- By text language: {'bilingual': 119, 'zh': 5, 'en': 3}
+- By type: {'animal': 32, 'food': 32, 'person': 32, 'object': 32}
+- By expression set: {'daily16': 26, 'meme16': 25, 'work16': 26, 'festive16': 26, 'sweet16': 25}
+- By text language: {'bilingual': 120, 'zh': 5, 'en': 3}
