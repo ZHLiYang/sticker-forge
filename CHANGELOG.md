@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `gentle-pharmacist` preset (Gentle Pharmacist / 温柔药剂师， work16,
+  bilingual); 52 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `countdown-host` preset (Countdown Host / 跨年倒数员， festive16,
   bilingual); 51 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
