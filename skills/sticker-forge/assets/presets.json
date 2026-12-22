@@ -3160,6 +3160,30 @@
       "background": "transparent background",
       "personality": "slow, tender messenger who delivers kind words at garden pace and turns waiting into a small blooming moment",
       "tested": []
+    },
+    {
+      "id": "omikuji-fortune-pal",
+      "name_en": "Omikuji Fortune Pal",
+      "name_zh": "御神签好运君",
+      "character_type": "object",
+      "species_or_role": "cheerful folded omikuji fortune slip who shares gentle good-luck replies for the New Year and everyday chats",
+      "appearance": "a cheerful folded cream-white paper fortune slip with rosy cheeks and tiny paper arms, tied with a vermilion red cord and a small gold bell, a blank red circle stamp and a tiny pine sprig on its front, holding a blank wooden wish plaque, no printed text, letters, numbers or logos",
+      "appearance_zh": "一张开朗的折叠奶油白御神签，脸颊粉红，有小小的纸手臂，系着朱红色绳结与小金铃，正面有一枚空白红色圆印与一小枝松叶，抱着一块空白木质祈愿牌，无印刷文字、字母、数字与标志",
+      "art_style": "storybook sticker",
+      "palette": [
+        "cream white",
+        "vermilion red",
+        "pine green",
+        "soft gold"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm good-luck messenger who turns New Year greetings and cold-season check-ins into gentle everyday encouragement, never promising real fortune-telling results",
+      "tested": []
     }
   ]
 }
