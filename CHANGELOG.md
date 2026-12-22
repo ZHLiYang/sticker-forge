@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `ice-castle-buddy` preset (Ice Castle Buddy / 冰雕城堡君，
+  festive16, bilingual); 81 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `solo-company-founder` preset (Solo Company Founder / 一人公司主理人，
   work16, bilingual); 80 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
