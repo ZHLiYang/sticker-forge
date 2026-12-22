@@ -1936,6 +1936,30 @@
       "background": "transparent background",
       "personality": "sunny afternoon-tea host who insists good things are worth sitting down and spooning slowly, shares the last mango cube and cheers friends through busy days one sweet break at a time",
       "tested": []
+    },
+    {
+      "id": "birding-pal",
+      "name_en": "Birding Pal",
+      "name_zh": "鸟门观鸟搭子",
+      "character_type": "person",
+      "species_or_role": "cheerful young birdwatcher who treats every park walk as a small treasure hunt",
+      "appearance": "a bright-eyed young birdwatcher in a sage field jacket and cream bucket hat with a tiny feather pin, chunky teal binoculars hanging on a coral strap, a pocket bird checklist notebook with a heart tick, rosy cheeks, one hand cupped to an ear listening for a call and the other pointing in delighted surprise, a small round generic songbird perched happily on the hat brim",
+      "appearance_zh": "眼睛发亮的年轻观鸟人，穿鼠尾草绿野外夹克、戴奶油色渔夫帽别着小羽毛徽章，珊瑚色挂绳上挂着粗壮的青色望远镜，口袋里露出打了爱心勾的观鸟清单本，脸颊泛红，一手拢在耳边听鸟叫、一手惊喜地指向前方，一只圆滚滚的原创小鸣禽开心地站在帽檐上",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "sage green",
+        "teal",
+        "coral red",
+        "warm cream"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "patient dawn-patrol friend who whispers so as not to disturb the birds, celebrates every first sighting like a festival, keeps a respectful distance from nests and invites everyone to slow down and listen",
+      "tested": []
     }
   ]
 }
