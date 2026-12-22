@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `birding-pal` preset (Birding Pal / 鸟门观鸟搭子， meme16,
+  bilingual); 83 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `solid-mango-sago` preset (Solid Mango Sago / 挖着吃杨枝甘露君，
   daily16, bilingual); 82 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
