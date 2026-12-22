@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-60 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 60 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+61 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 61 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -64,9 +64,10 @@
 | `roasted-sweet-potato` | Roasted Sweet Potato | 烤红薯君 | food | sweet16 | bilingual |
 | `brave-firefighter` | Brave Firefighter | 勇敢消防员 | person | work16 | bilingual |
 | `holo-butterfly` | Holo Butterfly | 镭射蝴蝶君 | object | festive16 | bilingual |
+| `puffy-puffer` | Puffy Puffer | 鼓气河豚 | animal | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 27, 'food': 11, 'person': 12, 'object': 10}
-- By expression set: {'daily16': 15, 'meme16': 12, 'work16': 11, 'festive16': 11, 'sweet16': 11}
-- By text language: {'bilingual': 52, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 11, 'person': 12, 'object': 10}
+- By expression set: {'daily16': 15, 'meme16': 13, 'work16': 11, 'festive16': 11, 'sweet16': 11}
+- By text language: {'bilingual': 53, 'zh': 5, 'en': 3}
