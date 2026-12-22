@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-71 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 71 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+72 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 72 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -75,9 +75,10 @@
 | `wish-stocking` | Wish Stocking | 圣诞愿望袜 | object | festive16 | bilingual |
 | `cozy-pear-soup` | Cozy Pear Soup | 小吊梨汤君 | food | sweet16 | bilingual |
 | `pickleball-pal` | Pickleball Pal | 匹克球搭子 | person | meme16 | bilingual |
+| `stitch-patch` | Stitch Patch | 刺绣徽章君 | object | work16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 15, 'person': 15, 'object': 13}
-- By expression set: {'daily16': 15, 'meme16': 15, 'work16': 13, 'festive16': 14, 'sweet16': 14}
-- By text language: {'bilingual': 63, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 15, 'person': 15, 'object': 14}
+- By expression set: {'daily16': 15, 'meme16': 15, 'work16': 14, 'festive16': 14, 'sweet16': 14}
+- By text language: {'bilingual': 64, 'zh': 5, 'en': 3}
