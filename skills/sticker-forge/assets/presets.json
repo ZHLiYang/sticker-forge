@@ -3136,6 +3136,30 @@
       "background": "transparent background",
       "personality": "patient craftsperson who blends natural aromatics by hand, calms the group chat with slow-work pride and answers rush jobs with a serene smile",
       "tested": []
+    },
+    {
+      "id": "botanical-snail-pal",
+      "name_en": "Botanical Snail Pal",
+      "name_zh": "植物水彩小蜗牛君",
+      "character_type": "animal",
+      "species_or_role": "gentle garden snail with a fern-and-flower shell",
+      "appearance": "a gentle cream garden snail with rosy cheeks and two leaf-tipped feelers, its spiral shell painted as a tiny botanical garden of green fern fronds, blush wildflowers and dewdrops, carrying a small blank cream envelope on its back, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只温柔的奶油色花园小蜗牛，脸颊粉红，两根触角尖端像小叶片，螺旋壳绘成一座小小植物园：绿色蕨叶、粉色野花与露珠，背上驮着一只空白奶油色小信封，无印刷文字、字母、数字与标志",
+      "art_style": "botanical watercolour sticker",
+      "palette": [
+        "fern green",
+        "blush pink",
+        "cream white",
+        "soft apricot"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "leaf speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "slow, tender messenger who delivers kind words at garden pace and turns waiting into a small blooming moment",
+      "tested": []
     }
   ]
 }
