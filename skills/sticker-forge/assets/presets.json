@@ -2200,6 +2200,30 @@
       "background": "transparent background",
       "personality": "calm boundary-keeper who meets rush, awkwardness and drama with a smile and a sip of tea, happily helping friends without swallowing anyone else's pressure",
       "tested": []
+    },
+    {
+      "id": "kagami-mochi-buddy",
+      "name_en": "Kagami Mochi Buddy",
+      "name_zh": "镜饼君",
+      "character_type": "food",
+      "species_or_role": "cheerful kagami mochi New Year rice-cake stack welcoming good fortune",
+      "appearance": "two stacked round white mochi rice cakes with rosy cheeks on the larger bottom cake, a small daidai bitter orange with a green leaf perched on top like a hat, sitting on a small wooden stand with a red-and-white paper streamer, tiny arms raised in welcome, gentle smile",
+      "appearance_zh": "两块叠放的圆形白色镜饼，下层大镜饼脸颊粉扑扑，顶部戴着一颗带绿叶的小橙子像帽子，坐在小木台上，系着红白纸绳，小手举起迎客，笑容温和",
+      "personality": "warm, hopeful host who wishes everyone health, family harmony and a fresh start in the new year",
+      "art_style": "storybook sticker",
+      "palette": [
+        "mochi white",
+        "daidai orange",
+        "leaf green",
+        "vermillion red"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "tested": []
     }
   ]
 }
