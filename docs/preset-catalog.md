@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-40 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 40 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+41 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 41 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -44,9 +44,10 @@
 | `whimsy-maxxer` | Whimsy Maxxer | 快乐拉满君 | person | meme16 | bilingual |
 | `gingerbread-pal` | Gingerbread Pal | 姜饼小伙伴 | food | festive16 | bilingual |
 | `sunny-teacher` | Sunny Teacher | 阳光老师 | person | work16 | bilingual |
+| `cozy-dumpling` | Cozy Dumpling | 暖暖饺子君 | food | sweet16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 23, 'food': 5, 'person': 6, 'object': 6}
-- By expression set: {'daily16': 14, 'meme16': 8, 'work16': 6, 'festive16': 7, 'sweet16': 5}
-- By text language: {'bilingual': 32, 'zh': 5, 'en': 3}
+- By type: {'animal': 23, 'food': 6, 'person': 6, 'object': 6}
+- By expression set: {'daily16': 14, 'meme16': 8, 'work16': 6, 'festive16': 7, 'sweet16': 6}
+- By text language: {'bilingual': 33, 'zh': 5, 'en': 3}
