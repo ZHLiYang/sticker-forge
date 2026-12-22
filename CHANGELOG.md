@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `reply-waiting-pal` preset (Reply-Waiting Pal / 等回复君，
+  sweet16, bilingual); 98 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `pocket-journal-pal` preset (Pocket Journal Pal / 手账本君，
   daily16, bilingual); 97 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
