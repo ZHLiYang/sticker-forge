@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-83 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 83 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+86 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 86 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -89,9 +89,10 @@
 | `birding-pal` | Birding Pal | 鸟门观鸟搭子 | person | meme16 | bilingual |
 | `gummy-jelly-buddy` | Gummy Jelly Buddy | 软糖果冻君 | object | sweet16 | bilingual |
 | `big-reply-toast` | Big Reply Toast | 大字回复吐司 | food | work16 | bilingual |
+| `twinkle-pine-buddy` | Twinkle Pine Buddy | 闪闪松树君 | object | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 28, 'food': 19, 'person': 19, 'object': 19}
-- By expression set: {'daily16': 17, 'meme16': 17, 'work16': 17, 'festive16': 17, 'sweet16': 17}
-- By text language: {'bilingual': 77, 'zh': 5, 'en': 3}
+- By type: {'animal': 28, 'food': 19, 'person': 19, 'object': 20}
+- By expression set: {'daily16': 17, 'meme16': 17, 'work16': 17, 'festive16': 18, 'sweet16': 17}
+- By text language: {'bilingual': 78, 'zh': 5, 'en': 3}
