@@ -1240,6 +1240,30 @@
       "background": "transparent background",
       "personality": "bright and generous, recites its own long layered name like a happy spell and shares a sweet bite to warm up cold days",
       "tested": []
+    },
+    {
+      "id": "pixel-gamepad",
+      "name_en": "Pixel Gamepad",
+      "name_zh": "像素手柄君",
+      "character_type": "object",
+      "species_or_role": "retro pixel game controller",
+      "appearance": "a cheerful retro game controller character built from crisp square pixels, chunky lavender shell with a mint directional pad, coral and sunny-yellow round buttons, tiny pixel heart on its chest screen, stubby pixel arms giving a thumbs-up and rosy square cheeks",
+      "appearance_zh": "乐呵呵的复古像素游戏手柄君：由清晰方块像素拼成，淡紫色圆润外壳配薄荷绿十字键，珊瑚红与明黄色圆按钮，胸前小屏幕亮着像素爱心，短短的像素手臂竖起大拇指，脸颊是方块腮红",
+      "art_style": "pixel art sticker",
+      "palette": [
+        "lavender purple",
+        "mint green",
+        "coral red",
+        "sunny yellow"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "rectangular speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "upbeat gaming buddy who celebrates every small win like a level-up and invites friends to play one more round",
+      "tested": []
     }
   ]
 }
