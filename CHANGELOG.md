@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `dongzhi-tangyuan` preset (Dongzhi Tangyuan / 冬至汤圆， festive16,
+  bilingual); 63 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `shoucuo-maker` preset (Shoucuo Maker / 手搓匠人， work16,
   bilingual); 62 presets total. Trend basis logged in the internal
   trend log; `tested: []` (untested spec).
