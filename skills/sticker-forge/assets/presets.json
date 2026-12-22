@@ -1696,6 +1696,30 @@
       "background": "transparent background",
       "personality": "patient mender who patches up small workday hiccups, celebrates tiny fixes and reminds the group chat that one stitch at a time gets it done",
       "tested": []
+    },
+    {
+      "id": "lucky-raffle-wheel",
+      "name_en": "Lucky Raffle Wheel",
+      "name_zh": "幸运转盘君",
+      "character_type": "object",
+      "species_or_role": "cheerful year-end party prize wheel who celebrates every spin and every teammate",
+      "appearance": "a round year-end party prize wheel with coral-red, teal, mustard-yellow and warm-cream segments marked with tiny generic star, gift, heart and clover icons, a golden pointer arrow worn like a party hat at the top, a rosy round hub face in the centre, one tiny crank-handle arm waving, navy-blue tripod feet and a sprinkle of confetti dots around its rim",
+      "appearance_zh": "圆圆的年末派对幸运转盘，盘面是珊瑚红、青绿、芥末黄和暖奶油色扇区，上面画着小小的星星、礼物、爱心和四叶草图标，顶部金色指针像一顶派对帽，中央轮毂是红扑扑的圆脸，一只小摇柄手臂在挥手，深蓝色三脚架小脚，轮圈周围洒着五彩纸屑点",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "coral red",
+        "teal",
+        "mustard yellow",
+        "warm cream"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "generous party host who cheers loudest for other people's wins, treats every prize as a shared celebration and keeps the year-end group chat hopeful",
+      "tested": []
     }
   ]
 }
