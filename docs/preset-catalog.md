@@ -1,0 +1,42 @@
+# Preset Catalog / 预设目录
+
+30 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 30 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+
+| id | Name | 名称 | Type | Expression set | Text |
+|---|---|---|---|---|---|
+| `mochi-cat` | Mochi Cat | 麻薯猫 | animal | daily16 | bilingual |
+| `shiba-inu` | Shiba Inu | 柴犬 | animal | daily16 | bilingual |
+| `capybara-zen` | Zen Capybara | 佛系水豚 | animal | meme16 | bilingual |
+| `panda-bao` | Panda Bao | 熊猫包包 | animal | daily16 | bilingual |
+| `office-cat` | Office Cat | 上班族猫 | animal | work16 | bilingual |
+| `dev-penguin` | Dev Penguin | 程序员企鹅 | animal | work16 | bilingual |
+| `study-bunny` | Study Bunny | 学习兔 | animal | daily16 | zh |
+| `granny-cat` | Granny Cat | 奶奶猫 | animal | daily16 | zh |
+| `gym-dog` | Gym Dog | 健身狗 | animal | meme16 | bilingual |
+| `chef-bear` | Chef Bear | 厨师熊 | animal | daily16 | bilingual |
+| `astro-cat` | Astro Cat | 宇航员猫 | animal | meme16 | en |
+| `pirate-parrot` | Pirate Parrot | 海盗鹦鹉 | animal | daily16 | en |
+| `wizard-owl` | Wizard Owl | 巫师猫头鹰 | animal | daily16 | bilingual |
+| `christmas-reindeer` | Christmas Reindeer | 圣诞驯鹿 | animal | festive16 | bilingual |
+| `frog-rain` | Rainy Frog | 雨天青蛙 | animal | daily16 | bilingual |
+| `milk-tea-cup` | Milk Tea Cup | 奶茶杯 | food | sweet16 | bilingual |
+| `onigiri-kun` | Onigiri Kun | 饭团君 | food | daily16 | bilingual |
+| `peach-girl` | Peach Girl | 桃子姑娘 | person | sweet16 | zh |
+| `barista-boy` | Barista Boy | 咖啡师小哥 | person | work16 | bilingual |
+| `duck-boss` | Duck Boss | 鸭老板 | animal | meme16 | zh |
+| `hamster-hoard` | Hoarding Hamster | 囤货仓鼠 | animal | meme16 | bilingual |
+| `koala-nap` | Nap Koala | 瞌睡考拉 | animal | daily16 | bilingual |
+| `fox-mail` | Mail Fox | 邮差狐狸 | animal | daily16 | bilingual |
+| `turtle-slow` | Slow Turtle | 慢吞吞乌龟 | animal | meme16 | bilingual |
+| `birthday-cake` | Birthday Cake | 生日蛋糕 | food | festive16 | bilingual |
+| `lucky-daruma` | Lucky Daruma | 好运达摩 | object | festive16 | bilingual |
+| `cloud-rain` | Little Rain Cloud | 小雨云 | object | daily16 | bilingual |
+| `cactus-buddy` | Cactus Buddy | 仙人掌伙伴 | object | daily16 | en |
+| `halloween-ghost` | Halloween Ghost | 万圣节小幽灵 | object | festive16 | bilingual |
+| `newyear-lion` | New Year Lion | 新年舞狮 | animal | festive16 | zh |
+
+## Coverage / 覆盖统计
+
+- By type: {'animal': 21, 'food': 3, 'person': 2, 'object': 4}
+- By expression set: {'daily16': 14, 'meme16': 6, 'work16': 3, 'festive16': 5, 'sweet16': 2}
+- By text language: {'bilingual': 22, 'zh': 5, 'en': 3}
