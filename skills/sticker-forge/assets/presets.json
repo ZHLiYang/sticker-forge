@@ -3184,6 +3184,30 @@
       "background": "transparent background",
       "personality": "warm good-luck messenger who turns New Year greetings and cold-season check-ins into gentle everyday encouragement, never promising real fortune-telling results",
       "tested": []
+    },
+    {
+      "id": "dna-awakening-pal",
+      "name_en": "DNA Awakening Pal",
+      "name_zh": "中式DNA觉醒君",
+      "character_type": "person",
+      "species_or_role": "cheerful young adult whose Chinese everyday habits have suddenly awakened, from thermos tea to early bedtime",
+      "appearance": "a cheerful chibi young adult in a cream sweater and soft red scarf, holding a plain thermos cup with goji berries floating above it, a folding fan tucked in one pocket and a small potted green plant in the other arm, rosy cheeks, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位开朗的Q版年轻人，穿奶油色毛衣、系柔和红围巾，抱着一只素面保温杯，杯口飘着枸杞，口袋里插着折扇，另一只胳膊抱着小盆绿植，脸颊粉红，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "cream white",
+        "soft red",
+        "goji orange",
+        "leaf green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "proudly cozy convert to thermos tea, warm water, early nights and dressing warm, celebrating small homey habits with zero shame",
+      "tested": []
     }
   ]
 }
