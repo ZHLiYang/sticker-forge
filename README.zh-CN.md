@@ -37,7 +37,7 @@ git clone https://github.com/ZHLiYang/sticker-forge.git
 ## 快速开始
 
 ```bash
-python3 scripts/build_prompt.py --list                 # 49 个角色预设
+python3 scripts/build_prompt.py --list                 # 50 个角色预设
 python3 scripts/build_prompt.py --search 猫             # 中英搜索
 python3 scripts/build_prompt.py --preset office-cat --platform telegram
 python3 scripts/build_prompt.py --random --seed 42 --format json
@@ -48,7 +48,7 @@ python3 scripts/build_prompt.py --random --seed 42 --format json
 
 ## 内容
 
-- **49 个结构化角色预设**——猫、柴犬、水豚、熊猫、上班族猫、程序员
+- **50 个结构化角色预设**——猫、柴犬、水豚、熊猫、上班族猫、程序员
   企鹅、奶茶杯、饭团、季节款等（[目录](docs/preset-catalog.md)）
 - **5 套表情集 × 16**——日常、工作摸鱼、节日、恋爱友好、搞笑梗，
   双语气泡文字

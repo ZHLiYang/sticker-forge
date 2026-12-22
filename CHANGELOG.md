@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `hang-bao-rammer` preset (Hang-Bao Rammer / 夯爆小夯锤， meme16,
+  bilingual); 50 presets total. Trend basis logged in the internal
+  trend log; `tested: []` (untested spec).
+
 - Add `felt-hedgehog` preset (Felt Hedgehog / 羊毛毡小刺猬， work16,
   bilingual) and the `needle-felt` art style in the taxonomy; 49 presets
   total. Trend basis logged in the internal trend log; `tested: []`
