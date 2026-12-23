@@ -3424,6 +3424,30 @@
       "background": "transparent background",
       "personality": "patient home-safety designer who listens to everyday habits first, rounds every sharp corner, checks the handrail height and night lighting twice, and keeps every home feeling like home rather than a ward",
       "tested": []
+    },
+    {
+      "id": "linocut-pomegranate-pal",
+      "name_en": "Linocut Pomegranate Pal",
+      "name_zh": "版画石榴君",
+      "character_type": "food",
+      "species_or_role": "cheerful pomegranate rendered as a hand-carved linocut print",
+      "appearance": "a round chibi pomegranate with a small crown-shaped calyx and one wedge opening to show ruby seed jewels, printed in two flat inks with visible hand-carved gouge marks and white chatter lines in the rind, a carved leaf sprig beside it, rosy carved cheeks and a bright smile, no printed text, letters, numbers or logos",
+      "appearance_zh": "一颗圆润Q版石榴，头顶小皇冠状花萼，一角打开露出红宝石般的籽粒，以两种平涂油墨印制，果皮带手工雕刻的凿痕与白色刻线，身旁有雕刻叶枝，脸颊带刻痕红晕、笑容明亮，无印刷文字、字母、数字与标志",
+      "art_style": "linocut print sticker",
+      "palette": [
+        "pomegranate red",
+        "cream white",
+        "leaf green",
+        "ink black"
+      ],
+      "line_style": "hand-carved gouge marks",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm handmade-print friend who shares good news seed by seed, keeps everyday greetings bright and tactile, and turns small daily moments into keepsake prints",
+      "tested": []
     }
   ]
 }
