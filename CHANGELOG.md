@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `cuddle-polar-bear-pal` preset (Cuddle Polar Bear Pal / 抱抱北极熊君，
+  sweet16, bilingual); 156 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `osechi-jubako-pal` preset (Osechi Jubako Pal / 御节重箱君，
   festive16, bilingual); 155 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
