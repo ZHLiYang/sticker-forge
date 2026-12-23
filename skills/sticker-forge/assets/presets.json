@@ -3232,6 +3232,30 @@
       "background": "transparent background",
       "personality": "proud little guardian of holiday snacks who cracks every walnut with ceremony and wishes everyone a warm, sweet celebration",
       "tested": []
+    },
+    {
+      "id": "contemplative-opossum-pal",
+      "name_en": "Contemplative Opossum Pal",
+      "name_zh": "背手沉思负鼠君",
+      "character_type": "animal",
+      "species_or_role": "calm opossum pausing to think things through with paws tucked behind its back",
+      "appearance": "a round original cartoon opossum with soft grey fur, a cream face, pink nose and round ears, wearing a mustard-yellow cardigan and a sage-green scarf, standing upright with both front paws tucked behind its back beside a tiny potted sprout, long pink tail curled neatly, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只原创圆润卡通负鼠，毛色柔和灰色、奶油色脸、粉色鼻子与圆耳朵，穿芥末黄开衫、围鼠尾草绿围巾，直立站着、两只前爪背在身后，旁边一盆小芽，长长的粉色尾巴整齐卷起，无印刷文字、字母、数字与标志",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "soft grey",
+        "cream white",
+        "mustard yellow",
+        "sage green"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "quietly philosophical friend who pauses, thinks it over, and answers with gentle self-aware humour and steady encouragement",
+      "tested": []
     }
   ]
 }
