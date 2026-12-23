@@ -3496,6 +3496,30 @@
       "background": "transparent background",
       "personality": "bright-eared everyday friend who always hears a hello first, answers with a warm wave and turns ordinary greetings, thanks and goodbyes into a little burst of sunshine",
       "tested": []
+    },
+    {
+      "id": "santa-elf-helper-pal",
+      "name_en": "Santa Elf Helper Pal",
+      "name_zh": "圣诞小精灵帮手君",
+      "character_type": "person",
+      "species_or_role": "cheerful little holiday elf helper carrying an armful of wish-list scrolls",
+      "appearance": "a cheerful chibi holiday elf helper with pointy ears, a tall mint-green pointed hat with a cream pompom, a coral-red tunic with cream trim and a soft gold bell, rosy cheeks and a proud grin, hugging an oversized blank cream wish-list scroll that curls at both ends, a small sack of plain wrapped gift boxes on one shoulder, tiny curled-toe boots, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位开朗的Q版圣诞小精灵帮手，尖耳朵，戴薄荷绿尖顶帽配奶油色绒球，穿珊瑚红上衣配奶油色镶边与柔金色小铃铛，脸颊粉红、自豪咧嘴笑，怀抱一卷两端卷曲的超大素面奶油色心愿单卷轴，肩上背一小袋素面包装的礼物盒，穿翘头小靴，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "mint green",
+        "coral red",
+        "cream white",
+        "soft gold"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "proud little helper who is happily in demand all season, carries everyone's wishes with care and turns busy holiday greetings into warm, cheerful celebrations",
+      "tested": []
     }
   ]
 }
