@@ -3640,6 +3640,30 @@
       "background": "transparent background",
       "personality": "openly affectionate little whale who says the sweet thing straight away, blows heart bubbles when happy, shy or missing someone, and turns everyday replies into warm hugs",
       "tested": []
+    },
+    {
+      "id": "mood-swing-note-pal",
+      "name_en": "Mood-Swing Note Pal",
+      "name_zh": "三变小音符君",
+      "character_type": "object",
+      "species_or_role": "cheerful musical note who flips through three moods on the beat",
+      "appearance": "a plump coral-red eighth-note character with a round note-head belly, a curved flag like a swoosh of hair, tiny stubby arms and feet, and a cream headband holding three small round mood badges showing a sulky face, a teary pleading face and a big grin, no printed text, letters, numbers or logos",
+      "appearance_zh": "一个圆滚滚的珊瑚红八分音符君，圆圆的音符头肚子，弯弯的符尾像一缕翘起的头发，小小的短手短脚，奶油色发带上别着三枚小圆徽章，分别是气鼓鼓脸、含泪委屈脸和大笑脸，无印刷文字、字母、数字与标志",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "coral red",
+        "cream white",
+        "sky blue",
+        "sunny yellow"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "quick-change-of-heart little note who sulks, wilts and then bursts into a grin within one nonsense tune, turning sudden mood flips into a joke everyone can send",
+      "tested": []
     }
   ]
 }
