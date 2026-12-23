@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `friendly-type-pal` preset (Friendly-Type Pal / 友好型君，
+  meme16, bilingual); 141 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `shimaenaga-pal` preset (Shimaenaga Pal / 雪精灵山雀君，
   daily16, bilingual); 140 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
