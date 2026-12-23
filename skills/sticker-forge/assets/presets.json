@@ -3472,6 +3472,30 @@
       "background": "transparent background",
       "personality": "bouncy music-loving friend who turns everyday hellos into a little dance break, wobbles back up after every bump and shares a favourite tune with anyone having a flat day",
       "tested": []
+    },
+    {
+      "id": "fennec-fox-pal",
+      "name_en": "Fennec Fox Pal",
+      "name_zh": "耳廓狐日常君",
+      "character_type": "animal",
+      "species_or_role": "cheerful baby fennec fox who hears every everyday chat with oversized ears",
+      "appearance": "a tiny sand-beige baby fennec fox with two enormous upright ears lined in cream fluff, a pointed cream muzzle, big dark round eyes, rosy cheeks and a cheerful open smile, wearing a small teal neckerchief knotted at one side, a fluffy cream-tipped tail curled around its feet, one front paw raised in a friendly wave, no costume, text, letters, numbers or logos",
+      "appearance_zh": "一只小巧的沙米色耳廓狐幼崽，两只巨大的竖耳内衬奶油色绒毛，尖尖的奶油色口鼻，大而圆的深色眼睛，脸颊泛红、开心张口笑，脖子一侧系着小小的青绿色三角巾，蓬松的奶油色尾尖尾巴环绕脚边，一只前爪举起友好挥手，无服装扮、无文字、字母、数字与标志",
+      "art_style": "warm watercolour sticker",
+      "palette": [
+        "sand beige",
+        "cream white",
+        "teal green",
+        "terracotta"
+      ],
+      "line_style": "soft textured outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "sun speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "bright-eared everyday friend who always hears a hello first, answers with a warm wave and turns ordinary greetings, thanks and goodbyes into a little burst of sunshine",
+      "tested": []
     }
   ]
 }
