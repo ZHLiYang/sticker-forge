@@ -3616,6 +3616,30 @@
       "background": "transparent background",
       "personality": "loud cheerful colour-changer who treats every mood as a new print run, reacts big and instantly, and turns surprise, delight and mock shock into bold comic expressions",
       "tested": []
+    },
+    {
+      "id": "bubble-whale-pal",
+      "name_en": "Bubble Whale Pal",
+      "name_zh": "泡泡小鲸君",
+      "character_type": "animal",
+      "species_or_role": "cheerful baby whale who blows heart-shaped bubbles",
+      "appearance": "a cheerful chibi baby whale with a periwinkle-blue rounded body, a cream ribbed belly, tiny side flippers, a small coral starfish hairpin beside one eye, and a spout of three translucent heart-shaped bubbles rising from its blowhole, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只开朗的Q版小鲸鱼，长春花蓝的圆润身体，奶油色条纹肚皮，小小的侧鳍，一只眼睛旁别着珊瑚色小海星发夹，喷水孔冒出三颗半透明爱心泡泡，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "periwinkle blue",
+        "cream white",
+        "coral pink",
+        "seafoam green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "openly affectionate little whale who says the sweet thing straight away, blows heart bubbles when happy, shy or missing someone, and turns everyday replies into warm hugs",
+      "tested": []
     }
   ]
 }
