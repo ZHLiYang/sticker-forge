@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `croissant-pal` preset (Croissant Pal / 酥酥可颂君，
+  sweet16, bilingual); 150 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `oliebollen-pal` preset (Oliebollen Pal / 跨年油球君，
   festive16, bilingual); 149 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
