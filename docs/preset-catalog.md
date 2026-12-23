@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-149 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 149 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+150 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 150 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -155,9 +155,10 @@
 | `fennec-fox-pal` | Fennec Fox Pal | 耳廓狐日常君 | animal | daily16 | bilingual |
 | `santa-elf-helper-pal` | Santa Elf Helper Pal | 圣诞小精灵帮手君 | person | festive16 | bilingual |
 | `oliebollen-pal` | Oliebollen Pal | 跨年油球君 | food | festive16 | bilingual |
+| `croissant-pal` | Croissant Pal | 酥酥可颂君 | food | sweet16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 37, 'food': 37, 'person': 38, 'object': 37}
-- By expression set: {'daily16': 30, 'work16': 29, 'festive16': 31, 'sweet16': 29, 'meme16': 30}
-- By text language: {'bilingual': 141, 'zh': 5, 'en': 3}
+- By type: {'animal': 37, 'food': 38, 'person': 38, 'object': 37}
+- By expression set: {'daily16': 30, 'work16': 29, 'festive16': 31, 'sweet16': 30, 'meme16': 30}
+- By text language: {'bilingual': 142, 'zh': 5, 'en': 3}
