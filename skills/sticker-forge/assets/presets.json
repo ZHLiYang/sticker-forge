@@ -3448,6 +3448,30 @@
       "background": "transparent background",
       "personality": "warm handmade-print friend who shares good news seed by seed, keeps everyday greetings bright and tactile, and turns small daily moments into keepsake prints",
       "tested": []
+    },
+    {
+      "id": "jelly-ghost-pal",
+      "name_en": "Jelly Ghost Pal",
+      "name_zh": "果冻幽灵君",
+      "character_type": "object",
+      "species_or_role": "cheerful translucent jelly ghost who floats through everyday chats to a favourite tune",
+      "appearance": "a plump translucent lavender jelly ghost with a wavy scalloped hem and glossy inflated volume, wearing clear transparent Y2K over-ear headphones with visible mint inner rings, a tiny silver star charm dangling from one ear cup, cream bubble sparkles floating inside its body, rosy cheeks, bright round eyes and a cheerful open smile, two stubby jelly arms raised mid-bounce, no text, letters, numbers or logos",
+      "appearance_zh": "一只胖乎乎的半透明薰衣草紫果冻幽灵，下摆是波浪扇贝边，身体膨润发亮，戴着透明Y2K头戴式耳机、透出薄荷绿内圈，一侧耳罩垂着小银星吊坠，体内漂浮着奶油色气泡亮点，脸颊泛红、圆眼睛明亮、开心张口笑，两只短短的果冻小手举起正弹跳，无文字、字母、数字与标志",
+      "art_style": "gummy jelly sticker",
+      "palette": [
+        "lavender purple",
+        "mint green",
+        "silver grey",
+        "cream white"
+      ],
+      "line_style": "soft glossy outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "bouncy music-loving friend who turns everyday hellos into a little dance break, wobbles back up after every bump and shares a favourite tune with anyone having a flat day",
+      "tested": []
     }
   ]
 }
