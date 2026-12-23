@@ -3592,6 +3592,30 @@
       "background": "transparent background",
       "personality": "warm pet-bakery maker who believes furry family members deserve their own birthday ritual, checks every ingredient twice and celebrates each small paw with a cake made just for them",
       "tested": []
+    },
+    {
+      "id": "popart-chameleon-pal",
+      "name_en": "Pop-Art Chameleon Pal",
+      "name_zh": "波普变色龙君",
+      "character_type": "animal",
+      "species_or_role": "cheerful chameleon rendered as a pop-art halftone comic print",
+      "appearance": "a cheerful chibi chameleon with a curled spiral tail and two independently swivelling turret eyes, its body shaded with large countable Ben-Day halftone dots in flat primary red, canary yellow and cobalt blue, thick even-weight black comic outlines, slightly off-register print edges, a tiny plain starburst shape beside one raised foot, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只开朗的Q版变色龙，尾巴卷成螺旋，两只可独立转动的炮塔眼，身体以大颗可数的本戴半调网点上色，平涂原色红、金丝雀黄与钴蓝，粗细均匀的黑色漫画轮廓线，印刷边缘略微套印错位，抬起的一只脚旁有一枚素面星爆形，无印刷文字、字母、数字与标志",
+      "art_style": "pop-art halftone sticker",
+      "palette": [
+        "primary red",
+        "canary yellow",
+        "cobalt blue",
+        "ink black"
+      ],
+      "line_style": "thick bold outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "loud cheerful colour-changer who treats every mood as a new print run, reacts big and instantly, and turns surprise, delight and mock shock into bold comic expressions",
+      "tested": []
     }
   ]
 }
