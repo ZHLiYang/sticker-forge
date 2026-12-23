@@ -3376,6 +3376,30 @@
       "background": "transparent background",
       "personality": "steadfast little gatekeeper of the new year who stands by the door wishing everyone longevity, steady growth and a warm welcome home, and politely reminds friends to rest before the year turns",
       "tested": []
+    },
+    {
+      "id": "twirly-pasta-pal",
+      "name_en": "Twirly Pasta Pal",
+      "name_zh": "卷卷意面君",
+      "character_type": "food",
+      "species_or_role": "cheerful twirled spaghetti nest character",
+      "appearance": "a round chibi nest of golden spaghetti twirled into a tall soft swirl like curly hair, dotted with three glossy cherry tomatoes and two basil leaves, a tiny fork tucked in one side like a hairpin with a single noodle strand curling into a heart, small stubby arms giving a warm hug, rosy cheeks and a gentle smile, no printed text, letters, numbers or logos",
+      "appearance_zh": "一团圆滚滚的Q版金黄色意大利面，面条卷成高高软软的漩涡像一头卷发，点缀三颗亮晶晶的小番茄与两片罗勒叶，一把小叉子像发夹一样别在一侧，一根面条弯成爱心形状，小短手张开热情拥抱，脸颊粉扑扑、笑容温和，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "golden yellow",
+        "tomato red",
+        "basil green",
+        "cream white"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm little comfort-food friend who twirls worries into a neat nest, shares the last cherry tomato, and reminds everyone to eat slowly and enjoy a cozy meal together",
+      "tested": []
     }
   ]
 }
