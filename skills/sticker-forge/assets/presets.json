@@ -3400,6 +3400,30 @@
       "background": "transparent background",
       "personality": "warm little comfort-food friend who twirls worries into a neat nest, shares the last cherry tomato, and reminds everyone to eat slowly and enjoy a cozy meal together",
       "tested": []
+    },
+    {
+      "id": "age-friendly-home-designer-pal",
+      "name_en": "Age-Friendly Home Designer Pal",
+      "name_zh": "适老改造设计师君",
+      "character_type": "person",
+      "species_or_role": "cheerful age-friendly home renovation designer",
+      "appearance": "an ageless chibi age-friendly home designer in a warm terracotta cardigan over a cream shirt, holding a rolled blank floor-plan scroll under one arm and a small rounded-corner house model with a gentle step-free ramp and a curved wall handrail in the other hand, a tiny potted sprout and a soft round night-light glowing beside them, rosy cheeks and a kind smile, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位无年龄感的Q版适老化改造设计师，奶油色衬衫外穿暖陶土色开衫，一侧腋下夹着卷起的空白户型图，另一只手托着圆角小屋模型，模型带平缓无台阶坡道与弯曲墙面扶手，身旁有小盆栽与柔和发光的圆形小夜灯，脸颊粉红、笑容亲切，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "terracotta orange",
+        "cream white",
+        "sage green",
+        "warm wood brown"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "patient home-safety designer who listens to everyday habits first, rounds every sharp corner, checks the handrail height and night lighting twice, and keeps every home feeling like home rather than a ward",
+      "tested": []
     }
   ]
 }
