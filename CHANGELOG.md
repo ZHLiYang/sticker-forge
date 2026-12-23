@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `contemplative-opossum-pal` preset (Contemplative Opossum Pal /
+  背手沉思负鼠君， meme16, bilingual); 137 presets total. Trend basis
+  logged in the internal trend log; `tested: []` (untested spec).
+
 - Add `nutcracker-pal` preset (Nutcracker Pal / 胡桃夹子君，
   festive16, bilingual); 136 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
