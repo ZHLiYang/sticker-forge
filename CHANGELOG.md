@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `mood-swing-note-pal` preset (Mood-Swing Note Pal / 三变小音符君，
+  daily16, bilingual); 154 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `bubble-whale-pal` preset (Bubble Whale Pal / 泡泡小鲸君，
   sweet16, bilingual); 153 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
