@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `bubble-whale-pal` preset (Bubble Whale Pal / 泡泡小鲸君，
+  sweet16, bilingual); 153 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `popart-chameleon-pal` preset (Pop-Art Chameleon Pal /
   波普变色龙君， meme16, bilingual); 152 presets total. Trend basis
   logged in the internal trend log; `tested: []` (untested spec).
