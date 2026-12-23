@@ -3520,6 +3520,30 @@
       "background": "transparent background",
       "personality": "proud little helper who is happily in demand all season, carries everyone's wishes with care and turns busy holiday greetings into warm, cheerful celebrations",
       "tested": []
+    },
+    {
+      "id": "oliebollen-pal",
+      "name_en": "Oliebollen Pal",
+      "name_zh": "跨年油球君",
+      "character_type": "food",
+      "species_or_role": "cheerful Dutch New Year's Eve oliebollen fried dough ball dusted with powdered sugar",
+      "appearance": "a cheerful chibi round golden-brown fried dough ball with a slightly rough craggy crust, a snowy cap of powdered sugar, a few dark raisins peeking from the surface, rosy cheeks and a joyful grin, tiny arms holding a small paper cone of plain mini dough balls, a tiny sparkler with soft gold star sparks in one hand, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位开朗的Q版荷兰跨年油炸面团球，圆滚滚的金棕色粗糙酥皮，头顶一层雪白糖粉，表面露出几颗深色葡萄干，脸颊粉红、咧嘴欢笑，小手抱着一小纸锥素面迷你面团球，另一手举着冒柔金色星火的小仙女棒，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "golden brown",
+        "powdered sugar white",
+        "raisin plum",
+        "soft gold"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "warm New Year's Eve host who shares a fresh batch with every visitor, turns countdown greetings into cozy, sugary celebrations and believes good luck is best served warm",
+      "tested": []
     }
   ]
 }
