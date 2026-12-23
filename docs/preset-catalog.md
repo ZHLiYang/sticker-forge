@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-141 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 141 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+142 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 142 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -147,9 +147,10 @@
 | `stained-glass-hummingbird-pal` | Stained-Glass Hummingbird Pal | 彩绘玻璃蜂鸟君 | animal | sweet16 | bilingual |
 | `shimaenaga-pal` | Shimaenaga Pal | 雪精灵山雀君 | animal | daily16 | bilingual |
 | `friendly-type-pal` | Friendly-Type Pal | 友好型君 | person | meme16 | bilingual |
+| `kadomatsu-pal` | Kadomatsu Pal | 门松迎新君 | object | festive16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 36, 'food': 34, 'person': 36, 'object': 35}
-- By expression set: {'daily16': 28, 'meme16': 30, 'work16': 28, 'festive16': 28, 'sweet16': 27}
-- By text language: {'bilingual': 133, 'zh': 5, 'en': 3}
+- By type: {'animal': 36, 'food': 34, 'person': 36, 'object': 36}
+- By expression set: {'daily16': 28, 'meme16': 30, 'work16': 28, 'festive16': 29, 'sweet16': 27}
+- By text language: {'bilingual': 134, 'zh': 5, 'en': 3}
