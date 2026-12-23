@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Add `age-friendly-home-designer-pal` preset (Age-Friendly Home
+  Designer Pal / 适老改造设计师君， work16, bilingual); 144 presets
+  total. Trend basis logged in the internal trend log; `tested: []`
+  (untested spec).
+
 - Add `twirly-pasta-pal` preset (Twirly Pasta Pal / 卷卷意面君，
   sweet16, bilingual); 143 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
