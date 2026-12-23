@@ -3760,6 +3760,30 @@
       "background": "transparent background",
       "personality": "bold little street artist who turns every blank moment into a splash of colour, tags only kind words and heart shapes, and believes a thick outline makes any feeling readable at a glance",
       "tested": []
+    },
+    {
+      "id": "sentinel-meerkat-pal",
+      "name_en": "Sentinel Meerkat Pal",
+      "name_zh": "哨兵狐獴君",
+      "character_type": "animal",
+      "species_or_role": "cheerful meerkat who stands tall on lookout for the whole chat",
+      "appearance": "a cheerful chibi meerkat standing upright on its hind legs like a tiny sentinel, sandy-tan fur with soft brown back stripes and dark eye patches, cream belly, one paw shading its eyes as it scans the horizon, the other waving hello, a small mint-green leaf parasol tucked behind one ear, rosy cheeks and a bright alert grin, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只开朗的Q版狐獴，像小哨兵一样用后腿直立站岗，沙黄色毛发、背部有柔和的棕色条纹、眼周有深色眼斑，奶油色肚皮，一只爪子搭在额前远眺，另一只爪子挥手打招呼，耳后别着一片小小的薄荷绿叶子当遮阳伞，脸颊粉红、笑容机灵明亮，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "sandy tan",
+        "cream white",
+        "soft brown",
+        "mint green"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "alert, warm and reassuring little lookout who pops up first with good mornings, got-its and all-clear updates, and makes everyday check-ins feel watched over",
+      "tested": []
     }
   ]
 }
