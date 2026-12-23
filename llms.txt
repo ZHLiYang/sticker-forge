@@ -16,7 +16,7 @@ Repository: https://github.com/ZHLiYang/sticker-forge
 - Parameter taxonomy (bilingual): skills/sticker-forge/references/taxonomy.md
 - Expression sets (daily/work/festive/sweet/meme × 16): skills/sticker-forge/references/expressions.md
 - Platform specs (Telegram 512x512, WhatsApp 512x512 WebP ≤100KB, LINE ≤370x320): skills/sticker-forge/references/platforms.md
-- 151 structured character presets (JSON): skills/sticker-forge/assets/presets.json
+- 152 structured character presets (JSON): skills/sticker-forge/assets/presets.json
 - Deterministic pack builder CLI: scripts/build_prompt.py
   (--list, --search, --preset ID --platform telegram|whatsapp|line,
    --random --seed N, --format text|json)

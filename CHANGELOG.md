@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `popart-chameleon-pal` preset (Pop-Art Chameleon Pal /
+  波普变色龙君， meme16, bilingual); 152 presets total. Trend basis
+  logged in the internal trend log; `tested: []` (untested spec).
+
 - Add `pet-baker-pal` preset (Pet Baker Pal / 宠物烘焙师君，
   work16, bilingual); 151 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
