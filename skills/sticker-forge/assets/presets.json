@@ -3304,6 +3304,30 @@
       "background": "transparent background",
       "personality": "bright little messenger of good news who hovers in with a compliment, glows warmer when friends are happy, and always leaves a flower a little sweeter than it found it",
       "tested": []
+    },
+    {
+      "id": "shimaenaga-pal",
+      "name_en": "Shimaenaga Pal",
+      "name_zh": "雪精灵山雀君",
+      "character_type": "animal",
+      "species_or_role": "round fluffy shimaenaga long-tailed tit, the Hokkaido snow fairy",
+      "appearance": "a perfectly round snow-white shimaenaga long-tailed tit with a tiny triangular beak, bead-black eyes, soft blush-pink cheeks and a long charcoal-grey tail, wearing pale mint-green knitted earmuffs and carrying a miniature pinecone satchel, one small wing raised in a polite wave, no printed text, letters, numbers or logos",
+      "appearance_zh": "一只圆滚滚的雪白银喉长尾山雀，小小的三角喙、乌黑豆豆眼、柔和粉色脸颊与长长的炭灰色尾羽，戴着浅薄荷绿针织耳罩，背着一只迷你松果小挎包，一只小翅膀礼貌地挥手打招呼，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "snow white",
+        "charcoal grey",
+        "mint green",
+        "blush pink"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "daily16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "polite little snow fairy who delivers warm everyday greetings and gentle check-ins, fluffs up rounder the colder the chat feels, and always thanks friends before fluttering off",
+      "tested": []
     }
   ]
 }
