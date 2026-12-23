@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `old-object-restorer-pal` preset (Old-Object Restorer Pal / 旧物修复师君，
+  work16, bilingual); 157 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `cuddle-polar-bear-pal` preset (Cuddle Polar Bear Pal / 抱抱北极熊君，
   sweet16, bilingual); 156 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
