@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-145 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 145 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+146 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 146 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -151,9 +151,10 @@
 | `twirly-pasta-pal` | Twirly Pasta Pal | 卷卷意面君 | food | sweet16 | bilingual |
 | `age-friendly-home-designer-pal` | Age-Friendly Home Designer Pal | 适老改造设计师君 | person | work16 | bilingual |
 | `linocut-pomegranate-pal` | Linocut Pomegranate Pal | 版画石榴君 | food | daily16 | bilingual |
+| `jelly-ghost-pal` | Jelly Ghost Pal | 果冻幽灵君 | object | sweet16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 36, 'food': 36, 'person': 37, 'object': 36}
-- By expression set: {'daily16': 29, 'work16': 29, 'festive16': 29, 'sweet16': 28, 'meme16': 30}
-- By text language: {'bilingual': 137, 'zh': 5, 'en': 3}
+- By type: {'animal': 36, 'food': 36, 'person': 37, 'object': 37}
+- By expression set: {'daily16': 29, 'work16': 29, 'festive16': 29, 'sweet16': 29, 'meme16': 30}
+- By text language: {'bilingual': 138, 'zh': 5, 'en': 3}
