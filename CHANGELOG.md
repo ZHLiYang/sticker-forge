@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `osechi-jubako-pal` preset (Osechi Jubako Pal / 御节重箱君，
+  festive16, bilingual); 155 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `mood-swing-note-pal` preset (Mood-Swing Note Pal / 三变小音符君，
   daily16, bilingual); 154 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
