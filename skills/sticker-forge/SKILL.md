@@ -21,7 +21,7 @@ character. Never free-form each sticker independently.
    type, species/role, appearance, art style, palette, line style,
    outline, background, personality. Fill sensible defaults and state them.
 2. **Check the library first.** If `assets/presets.json` has a close
-   preset (138 structured characters), start from it and say what changed.
+   preset (139 structured characters), start from it and say what changed.
 3. **Pick an expression set** (`references/expressions.md`): `daily16`,
    `work16`, `festive16`, `sweet16`, or `meme16`. Match the set to the
    audience (office chat → work16, couples → sweet16, holidays → festive16).
@@ -64,4 +64,4 @@ character. Never free-form each sticker independently.
 - `references/taxonomy.md` — parameter system + bilingual glossary
 - `references/expressions.md` — expression categories and bubble text
 - `references/platforms.md` — Telegram / WhatsApp / LINE specs
-- `assets/presets.json` — 138 structured character presets
+- `assets/presets.json` — 139 structured character presets
