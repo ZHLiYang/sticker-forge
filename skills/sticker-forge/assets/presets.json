@@ -3664,6 +3664,30 @@
       "background": "transparent background",
       "personality": "quick-change-of-heart little note who sulks, wilts and then bursts into a grin within one nonsense tune, turning sudden mood flips into a joke everyone can send",
       "tested": []
+    },
+    {
+      "id": "osechi-jubako-pal",
+      "name_en": "Osechi Jubako Pal",
+      "name_zh": "御节重箱君",
+      "character_type": "food",
+      "species_or_role": "cheerful Japanese New Year osechi stacked lacquer box",
+      "appearance": "a plump three-tier vermilion lacquer jubako box character with its lid tipped up like a hat, pink-and-white kamaboko slices, glossy black beans and a golden chestnut sweet peeking from the top tier, a small pine sprig tucked at one corner, tiny stubby arms and feet, no printed text, letters, numbers or logos",
+      "appearance_zh": "一个圆滚滚的三层朱红漆器重箱君，箱盖像帽子一样掀起一角，顶层探出粉白鱼糕片、亮黑豆和金黄栗子甜品，角落别着一小枝松枝，小小的短手短脚，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "vermilion red",
+        "lacquer black",
+        "kamaboko pink",
+        "soft gold"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "festive16",
+      "text_language": "bilingual",
+      "bubble_style": "star speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "good-things-pile-up little New Year box who pops a lid to share a lucky bite, wishes everyone a year stacked with health and happiness, and never lets anyone cook on the first morning",
+      "tested": []
     }
   ]
 }
