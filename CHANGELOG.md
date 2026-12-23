@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `pet-baker-pal` preset (Pet Baker Pal / 宠物烘焙师君，
+  work16, bilingual); 151 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `croissant-pal` preset (Croissant Pal / 酥酥可颂君，
   sweet16, bilingual); 150 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
