@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-137 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 137 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+138 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 138 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -143,9 +143,10 @@
 | `dna-awakening-pal` | DNA Awakening Pal | 中式DNA觉醒君 | person | meme16 | bilingual |
 | `nutcracker-pal` | Nutcracker Pal | 胡桃夹子君 | object | festive16 | bilingual |
 | `contemplative-opossum-pal` | Contemplative Opossum Pal | 背手沉思负鼠君 | animal | meme16 | bilingual |
+| `low-altitude-logistics-pal` | Low-Altitude Logistics Pal | 低空物流员君 | person | work16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 34, 'food': 34, 'person': 34, 'object': 35}
-- By expression set: {'daily16': 27, 'meme16': 29, 'work16': 27, 'festive16': 28, 'sweet16': 26}
-- By text language: {'bilingual': 129, 'zh': 5, 'en': 3}
+- By type: {'animal': 34, 'food': 34, 'person': 35, 'object': 35}
+- By expression set: {'daily16': 27, 'meme16': 29, 'work16': 28, 'festive16': 28, 'sweet16': 26}
+- By text language: {'bilingual': 130, 'zh': 5, 'en': 3}
