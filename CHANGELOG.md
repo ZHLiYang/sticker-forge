@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `sentinel-meerkat-pal` preset (Sentinel Meerkat Pal / 哨兵狐獴君，
+  daily16, bilingual); 159 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `graffiti-spray-pal` preset (Graffiti Spray Pal / 涂鸦喷罐君，
   meme16, bilingual); 158 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
