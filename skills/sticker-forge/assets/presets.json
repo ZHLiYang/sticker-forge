@@ -3544,6 +3544,30 @@
       "background": "transparent background",
       "personality": "warm New Year's Eve host who shares a fresh batch with every visitor, turns countdown greetings into cozy, sugary celebrations and believes good luck is best served warm",
       "tested": []
+    },
+    {
+      "id": "croissant-pal",
+      "name_en": "Croissant Pal",
+      "name_zh": "酥酥可颂君",
+      "character_type": "food",
+      "species_or_role": "cheerful golden croissant pastry with flaky layered crescent shape",
+      "appearance": "a cheerful chibi golden-brown croissant with a plump crescent body, clearly layered flaky ridges curling to two tapered tips, a light dusting of powdered sugar on top, rosy cheeks and a gentle closed-eye smile, tiny arms hugging a small plain butter pat, tiny dangling feet, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位开朗的Q版金棕色可颂，胖乎乎的弯月形身体，层层酥皮纹路卷向两端尖角，顶部轻撒一层糖粉，脸颊粉红、闭眼微笑，小手抱着一小块素面黄油，小脚丫轻轻晃荡，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "golden brown",
+        "butter yellow",
+        "powdered sugar white",
+        "soft peach"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "sweet16",
+      "text_language": "bilingual",
+      "bubble_style": "heart speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "cozy bakery-morning companion who turns slow breakfasts into warm little celebrations, offers a hug with every flaky layer and believes good days start gently",
+      "tested": []
     }
   ]
 }
