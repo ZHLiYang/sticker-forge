@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `graffiti-spray-pal` preset (Graffiti Spray Pal / 涂鸦喷罐君，
+  meme16, bilingual); 158 presets total. Trend basis logged in
+  the internal trend log; `tested: []` (untested spec).
+
 - Add `old-object-restorer-pal` preset (Old-Object Restorer Pal / 旧物修复师君，
   work16, bilingual); 157 presets total. Trend basis logged in
   the internal trend log; `tested: []` (untested spec).
