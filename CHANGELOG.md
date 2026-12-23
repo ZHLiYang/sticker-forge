@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `twirly-pasta-pal` preset (Twirly Pasta Pal / 卷卷意面君，
+  sweet16, bilingual); 143 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `kadomatsu-pal` preset (Kadomatsu Pal / 门松迎新君，
   festive16, bilingual); 142 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
