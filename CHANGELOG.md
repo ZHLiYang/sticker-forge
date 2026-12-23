@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `shimaenaga-pal` preset (Shimaenaga Pal / 雪精灵山雀君，
+  daily16, bilingual); 140 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `stained-glass-hummingbird-pal` preset (Stained-Glass Hummingbird
   Pal / 彩绘玻璃蜂鸟君， sweet16, bilingual); 139 presets total. Trend
   basis logged in the internal trend log; `tested: []` (untested spec).
