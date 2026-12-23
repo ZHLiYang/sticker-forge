@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-155 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 155 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+156 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 156 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -161,9 +161,10 @@
 | `bubble-whale-pal` | Bubble Whale Pal | 泡泡小鲸君 | animal | sweet16 | bilingual |
 | `mood-swing-note-pal` | Mood-Swing Note Pal | 三变小音符君 | object | daily16 | bilingual |
 | `osechi-jubako-pal` | Osechi Jubako Pal | 御节重箱君 | food | festive16 | bilingual |
+| `cuddle-polar-bear-pal` | Cuddle Polar Bear Pal | 抱抱北极熊君 | animal | sweet16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 39, 'food': 39, 'person': 39, 'object': 38}
-- By expression set: {'daily16': 31, 'work16': 30, 'festive16': 32, 'sweet16': 31, 'meme16': 31}
-- By text language: {'bilingual': 147, 'zh': 5, 'en': 3}
+- By type: {'animal': 40, 'food': 39, 'person': 39, 'object': 38}
+- By expression set: {'daily16': 31, 'work16': 30, 'festive16': 32, 'sweet16': 32, 'meme16': 31}
+- By text language: {'bilingual': 148, 'zh': 5, 'en': 3}
