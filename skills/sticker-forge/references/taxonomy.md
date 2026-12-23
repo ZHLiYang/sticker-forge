@@ -11,7 +11,7 @@ sticker in the pack reuses it through the consistency anchor.
 | `character_type` | 角色类型 | `animal` 动物 · `person` 人物 · `food` 食物拟人 · `object` 物品拟人 |
 | `species_or_role` | 物种/职业 | cat, shiba inu, office worker cat, programmer penguin… |
 | `appearance` | 外观（锚点核心） | one sentence: species + colours + signature item 一句话：物种+配色+标志物 |
-| `art_style` | 画风 | soft chibi / flat vector / minimal flat / bold flat / warm watercolour / storybook / 3D clay / needle-felt / pixel art / holographic chrome / risograph print / embroidered patch / crochet amigurumi / gummy jelly / torn-paper collage / hand-drawn doodle / layered paper-cut / vintage badge / 3D puffy vinyl / botanical watercolour / stained glass / linocut print / pop-art halftone |
+| `art_style` | 画风 | soft chibi / flat vector / minimal flat / bold flat / warm watercolour / storybook / 3D clay / needle-felt / pixel art / holographic chrome / risograph print / embroidered patch / crochet amigurumi / gummy jelly / torn-paper collage / hand-drawn doodle / layered paper-cut / vintage badge / 3D puffy vinyl / botanical watercolour / stained glass / linocut print / pop-art halftone / neo-graffiti tattoo flash |
 | `palette` | 配色 | 2-4 named colours, fixed for the whole pack 全套固定 2-4 色 |
 | `line_style` | 线条 | smooth rounded / bold clean / soft thin / thick bold / soft textured outlines |
 | `expression_set` | 表情集 | `daily16` 日常 · `work16` 工作摸鱼 · `festive16` 节日 · `sweet16` 恋爱友好 · `meme16` 搞笑梗 |
