@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `stained-glass-hummingbird-pal` preset (Stained-Glass Hummingbird
+  Pal / 彩绘玻璃蜂鸟君， sweet16, bilingual); 139 presets total. Trend
+  basis logged in the internal trend log; `tested: []` (untested spec).
+
 - Add `low-altitude-logistics-pal` preset (Low-Altitude Logistics Pal /
   低空物流员君， work16, bilingual); 138 presets total. Trend basis
   logged in the internal trend log; `tested: []` (untested spec).
