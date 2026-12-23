@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `santa-elf-helper-pal` preset (Santa Elf Helper Pal /
+  圣诞小精灵帮手君， festive16, bilingual); 148 presets total. Trend
+  basis logged in the internal trend log; `tested: []` (untested spec).
+
 - Add `fennec-fox-pal` preset (Fennec Fox Pal / 耳廓狐日常君，
   daily16, bilingual); 147 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
