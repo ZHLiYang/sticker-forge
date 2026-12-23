@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `jelly-ghost-pal` preset (Jelly Ghost Pal / 果冻幽灵君，
+  sweet16, bilingual); 146 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `linocut-pomegranate-pal` preset (Linocut Pomegranate Pal /
   版画石榴君， daily16, bilingual); 145 presets total. Trend basis
   logged in the internal trend log; `tested: []` (untested spec).
