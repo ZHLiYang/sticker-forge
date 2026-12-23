@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-139 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 139 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+140 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 140 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -145,9 +145,10 @@
 | `contemplative-opossum-pal` | Contemplative Opossum Pal | 背手沉思负鼠君 | animal | meme16 | bilingual |
 | `low-altitude-logistics-pal` | Low-Altitude Logistics Pal | 低空物流员君 | person | work16 | bilingual |
 | `stained-glass-hummingbird-pal` | Stained-Glass Hummingbird Pal | 彩绘玻璃蜂鸟君 | animal | sweet16 | bilingual |
+| `shimaenaga-pal` | Shimaenaga Pal | 雪精灵山雀君 | animal | daily16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 35, 'food': 34, 'person': 35, 'object': 35}
-- By expression set: {'daily16': 27, 'meme16': 29, 'work16': 28, 'festive16': 28, 'sweet16': 27}
-- By text language: {'bilingual': 131, 'zh': 5, 'en': 3}
+- By type: {'animal': 36, 'food': 34, 'person': 35, 'object': 35}
+- By expression set: {'daily16': 28, 'meme16': 29, 'work16': 28, 'festive16': 28, 'sweet16': 27}
+- By text language: {'bilingual': 132, 'zh': 5, 'en': 3}
