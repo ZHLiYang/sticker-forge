@@ -3712,6 +3712,30 @@
       "background": "transparent background",
       "personality": "warm-hearted little polar bear who melts winter blues with big soft hugs, shares hot cocoa on cold days, and always saves the coziest spot for friends",
       "tested": []
+    },
+    {
+      "id": "old-object-restorer-pal",
+      "name_en": "Old-Object Restorer Pal",
+      "name_zh": "旧物修复师君",
+      "character_type": "person",
+      "species_or_role": "cheerful old-object restorer who brings worn furniture and keepsakes back to life",
+      "appearance": "a cheerful chibi old-object restorer in a walnut-brown canvas apron with tool pockets and a moss-green rolled-up shirt, gently sanding a small vintage wooden chair with one freshly restored glossy leg, a soft brush and a plain jar of wood wax beside the chair, rosy cheeks and a patient proud smile, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位开朗的Q版旧物修复师，穿胡桃木棕色帆布工具围裙、苔藓绿卷袖衬衫，正轻柔打磨一把小小复古木椅，椅子一条腿已修复得光亮如新，旁放软毛刷与一罐素面木蜡，脸颊粉红、笑容耐心自豪，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "walnut brown",
+        "moss green",
+        "cream white",
+        "brass gold"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "patient craftsperson who believes every scratched chair and faded keepsake carries a family story worth saving, repairs slowly, matches the original wood grain and celebrates the moment an old piece shines again",
+      "tested": []
     }
   ]
 }
