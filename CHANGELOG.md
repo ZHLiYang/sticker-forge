@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `kadomatsu-pal` preset (Kadomatsu Pal / 门松迎新君，
+  festive16, bilingual); 142 presets total. Trend basis logged in the
+  internal trend log; `tested: []` (untested spec).
+
 - Add `friendly-type-pal` preset (Friendly-Type Pal / 友好型君，
   meme16, bilingual); 141 presets total. Trend basis logged in the
   internal trend log; `tested: []` (untested spec).
