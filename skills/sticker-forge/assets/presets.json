@@ -3328,6 +3328,30 @@
       "background": "transparent background",
       "personality": "polite little snow fairy who delivers warm everyday greetings and gentle check-ins, fluffs up rounder the colder the chat feels, and always thanks friends before fluttering off",
       "tested": []
+    },
+    {
+      "id": "friendly-type-pal",
+      "name_en": "Friendly-Type Pal",
+      "name_zh": "友好型君",
+      "character_type": "person",
+      "species_or_role": "welcoming community host who makes every space fit everyone",
+      "appearance": "a chibi young adult host with a short chestnut bob and a sunflower hairpin, wearing a sage-green cardigan over a cream tee, holding a blank rounded welcome sign with a big coral heart, a tiny potted sprout and a folded step-free ramp mat tucked under one arm, other hand waving everyone in, warm smile and rosy cheeks, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位栗色短波波头、别着向日葵发夹的Q版年轻接待者，穿鼠尾草绿开衫配奶油色T恤，手举一块画着大颗珊瑚色爱心的空白圆角欢迎牌，腋下夹着一盆小绿芽和一张折叠的无台阶坡道垫，另一只手热情招呼大家进来，笑容温暖、脸颊粉扑扑，无印刷文字、字母、数字与标志",
+      "art_style": "soft chibi sticker",
+      "palette": [
+        "sage green",
+        "cream white",
+        "coral pink",
+        "sunflower yellow"
+      ],
+      "line_style": "smooth rounded outlines",
+      "expression_set": "meme16",
+      "text_language": "bilingual",
+      "bubble_style": "burst speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "cheerful host who declares every plan friendly-type: checks that nobody is left out, adds a seat, a ramp or a quiet corner before anyone has to ask, and celebrates small kindnesses like big wins",
+      "tested": []
     }
   ]
 }
