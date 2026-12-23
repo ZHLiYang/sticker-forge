@@ -3256,6 +3256,30 @@
       "background": "transparent background",
       "personality": "quietly philosophical friend who pauses, thinks it over, and answers with gentle self-aware humour and steady encouragement",
       "tested": []
+    },
+    {
+      "id": "low-altitude-logistics-pal",
+      "name_en": "Low-Altitude Logistics Pal",
+      "name_zh": "低空物流员君",
+      "character_type": "person",
+      "species_or_role": "cheerful low-altitude logistics operator guiding a parcel drone",
+      "appearance": "an ageless chibi low-altitude logistics operator in a sky-blue safety vest over a cream shirt and a plain navy cap, holding a simple two-stick flight controller with both hands, a small generic white quadcopter drone hovering beside them carrying a plain unmarked parcel box on a short strap, a dotted sky-blue route loop curling into a small heart above, rosy cheeks, no printed text, letters, numbers or logos",
+      "appearance_zh": "一位无年龄感的Q版低空物流员，奶油色衬衫外穿天蓝安全背心、戴素色藏青帽，双手握着简洁的双摇杆飞行控制器，身旁一架小型通用白色四旋翼无人机悬停、用短吊带挂着无标记的素色包裹盒，一条天蓝色虚线航线在头顶旋成小爱心，脸颊粉红，无印刷文字、字母、数字与标志",
+      "art_style": "bold flat sticker",
+      "palette": [
+        "sky blue",
+        "navy blue",
+        "cream white",
+        "coral orange"
+      ],
+      "line_style": "bold clean outlines",
+      "expression_set": "work16",
+      "text_language": "bilingual",
+      "bubble_style": "rounded speech bubble",
+      "outline": "thick white sticker outline",
+      "background": "transparent background",
+      "personality": "calm sky-route dispatcher who checks the weather, the battery and the landing pad twice, celebrates every parcel that lands gently, and answers delays with a steady thumbs-up",
+      "tested": []
     }
   ]
 }
