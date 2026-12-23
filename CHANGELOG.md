@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add `linocut-pomegranate-pal` preset (Linocut Pomegranate Pal /
+  版画石榴君， daily16, bilingual); 145 presets total. Trend basis
+  logged in the internal trend log; `tested: []` (untested spec).
+
 - Add `age-friendly-home-designer-pal` preset (Age-Friendly Home
   Designer Pal / 适老改造设计师君， work16, bilingual); 144 presets
   total. Trend basis logged in the internal trend log; `tested: []`
