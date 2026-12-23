@@ -1,6 +1,6 @@
 # Preset Catalog / 预设目录
 
-157 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 157 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
+158 structured character presets. `tested` is empty until a real rendering with model + seed is contributed. / 158 个结构化角色预设；`tested` 在有真实渲染（模型+种子）贡献前保持为空。
 
 | id | Name | 名称 | Type | Expression set | Text |
 |---|---|---|---|---|---|
@@ -163,9 +163,10 @@
 | `osechi-jubako-pal` | Osechi Jubako Pal | 御节重箱君 | food | festive16 | bilingual |
 | `cuddle-polar-bear-pal` | Cuddle Polar Bear Pal | 抱抱北极熊君 | animal | sweet16 | bilingual |
 | `old-object-restorer-pal` | Old-Object Restorer Pal | 旧物修复师君 | person | work16 | bilingual |
+| `graffiti-spray-pal` | Graffiti Spray Pal | 涂鸦喷罐君 | object | meme16 | bilingual |
 
 ## Coverage / 覆盖统计
 
-- By type: {'animal': 40, 'food': 39, 'person': 40, 'object': 38}
-- By expression set: {'daily16': 31, 'work16': 31, 'festive16': 32, 'sweet16': 32, 'meme16': 31}
-- By text language: {'bilingual': 149, 'zh': 5, 'en': 3}
+- By type: {'animal': 40, 'food': 39, 'person': 40, 'object': 39}
+- By expression set: {'daily16': 31, 'work16': 31, 'festive16': 32, 'sweet16': 32, 'meme16': 32}
+- By text language: {'bilingual': 150, 'zh': 5, 'en': 3}
